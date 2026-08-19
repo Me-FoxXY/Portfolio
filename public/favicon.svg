@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="primary-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4d3a" />
+      <stop offset="100%" stop-color="#ff7b5a" />
+    </linearGradient>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#222121" />
+      <stop offset="100%" stop-color="#111111" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Dark glass squircle base -->
+  <rect width="64" height="64" rx="16" fill="url(#bg-grad)" stroke="rgba(255, 77, 58, 0.4)" stroke-width="1.8" />
+
+  <!-- Monogram R with accent geometry -->
+  <g filter="url(#glow)">
+    <!-- Vertical stem -->
+    <line x1="20" y1="18" x2="20" y2="46" stroke="url(#primary-grad)" stroke-width="5" stroke-linecap="round" />
+    
+    <!-- Upper loop -->
+    <path d="M 20 18 H 32 C 38.5 18 38.5 32 32 32 H 20" fill="none" stroke="url(#primary-grad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <!-- Diagonal kick -->
+    <path d="M 30.5 32 L 40 46" fill="none" stroke="url(#primary-grad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <!-- Accent beacon dot -->
+    <circle cx="45" cy="20" r="3.2" fill="#ff4d3a" />
+    <circle cx="45" cy="20" r="1.5" fill="#ffffff" />
+  </g>
+</svg>
