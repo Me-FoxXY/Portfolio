@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 
 const links = [
   { href: "#work", label: "Work" },
+  { href: "#intro-lab", label: "Intro Lab" },
   { href: "#stack", label: "Stack" },
   { href: "#about", label: "About" },
   { href: "#contact", label: "Contact" },
@@ -10,6 +11,7 @@ const links = [
 const curtainLinks = [
   { href: "#home", label: "Home" },
   { href: "#work", label: "Work" },
+  { href: "#intro-lab", label: "Intro Lab" },
   { href: "#stack", label: "Stack" },
   { href: "#about", label: "Archive" },
   { href: "#contact", label: "Contact" },

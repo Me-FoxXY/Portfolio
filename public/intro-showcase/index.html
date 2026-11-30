@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080a0e"><title>Portfolio Intro Collection</title>
+<style>
+:root{color-scheme:dark;--bg:#080a0e;--panel:#10141b;--line:#27303b;--ink:#ecf0f5;--muted:#9aa5b2;--mint:#62f2d4;--purple:#c9a2ff}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}.shell{min-height:100vh;display:grid;grid-template-columns:360px minmax(0,1fr)}aside{height:100vh;position:sticky;top:0;overflow:auto;padding:24px 20px;border-right:1px solid var(--line);background:linear-gradient(150deg,#10151d,#080a0e)}.brand{display:flex;align-items:center;gap:12px;padding-bottom:18px;border-bottom:1px solid var(--line)}.mark{width:34px;height:34px;display:grid;place-items:center;border:1px solid #41645f;border-radius:9px;color:var(--mint);font:700 12px monospace}.eyebrow,.tag,.serial{font:10px monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mint)}h1{font:500 28px/1 Georgia,serif;letter-spacing:-.04em;margin:22px 0 10px}.lead{color:var(--muted);font-size:12px;margin:0 0 20px}.family{padding:13px 0;border-top:1px solid #202731}.family h2{font:10px monospace;letter-spacing:.12em;text-transform:uppercase;color:#84919f;margin:0 0 8px}.concept-button{width:100%;display:flex;align-items:center;justify-content:space-between;text-align:left;padding:9px 10px;margin:2px 0;border:1px solid transparent;border-radius:8px;background:transparent;color:#c4cdd6;cursor:pointer}.concept-button:hover,.concept-button[aria-pressed=true]{border-color:#31564f;background:#15221f;color:#f2f7f5}.concept-button small{color:#778492;font:9px monospace}.download{display:block;margin-top:17px;padding:12px;border:1px solid #31564f;border-radius:9px;color:var(--mint);text-align:center;text-decoration:none;font-size:12px}.main{display:grid;grid-template-rows:56px minmax(0,1fr);min-width:0;min-height:100vh}.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 22px;border-bottom:1px solid var(--line);font:10px monospace;letter-spacing:.1em;text-transform:uppercase;color:#93a0ad}.current{color:var(--mint)}.preview{position:relative;min-height:0}.preview iframe{display:block;width:100%;height:calc(100vh - 56px);border:0;background:#080a0e;pointer-events:none}.preview-copy{position:absolute;z-index:2;left:7%;top:48%;transform:translateY(-50%);pointer-events:none}.preview-copy small{display:block;margin-bottom:18px;color:#62f2d4;font:10px monospace;letter-spacing:.16em;text-transform:uppercase}.preview-copy strong{display:block;color:#ecf0f5;font:500 clamp(54px,8vw,112px)/.95 Georgia,serif;letter-spacing:-.06em}.preview-copy span{display:block;margin-top:20px;color:#c5cdd2;font:12px monospace;letter-spacing:.08em}.hint{position:absolute;right:18px;bottom:16px;padding:8px 11px;border:1px solid #35414b;border-radius:999px;background:#0b0e13d9;color:#aab4bf;font:9px monospace;pointer-events:none}.mobile-list{display:none}@media(max-width:800px){.shell{grid-template-columns:1fr;grid-template-rows:auto minmax(60vh,1fr)}aside{height:auto;position:relative;padding:16px;border-right:0;border-bottom:1px solid var(--line)}h1{font-size:24px;margin:14px 0 7px}.lead{margin-bottom:12px}.families{display:flex;gap:10px;overflow:auto}.family{flex:0 0 220px}.download{margin-top:9px}.main{grid-template-rows:44px minmax(60vh,1fr);min-height:60vh}.preview iframe{height:70vh;min-height:520px}.hint{display:none}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside>
+  <div class="brand"><span class="mark">IX</span><div><div class="eyebrow">Standalone collection</div><div style="font:10px monospace;color:#a1acb8;margin-top:3px">PORTFOLIO INTRO STUDIES</div></div></div>
+  <h1>Choose an opening.</h1>
+  <p class="lead">Five individual interactive concepts. Select a family, choose one of its modes, and preview that source directly.</p>
+  <div class="families" id="families"></div>
+  <a class="download" href="../downloads/portfolio-intro-showcase.zip" download>Download this complete collection ↓</a>
+</aside>
+<main class="main">
+  <div class="bar"><span id="concept-name">NEURAL SYSTEMS / CYBERNETIC NEURAL</span><span class="current">LIVE CONCEPT PREVIEW</span></div>
+  <div class="preview"><iframe id="preview" title="Selected portfolio intro visual effect" allow="autoplay"></iframe><div class="preview-copy"><small>FULL STACK DEVELOPER &amp; FRONTEND DESIGNER</small><strong>Rahul R.M.</strong></div><div class="hint">LIVE INTRO EFFECT · PORTFOLIO IDENTITY RETAINED</div></div>
+</main>
+</div>
+<script>
+const base="stitch_portfolio_intro_concepts_showcase/";
+const concepts=[
+{id:"neural-systems",name:"Neural Systems",family:"GEN 01 · NETWORK FIELDS",path:"immersive_interactive_portfolio_intros_5_generative_concepts/code.html",modes:[["Cybernetic Neural",0],["ASCII Phosphor",1],["Chromatic Warp",2],["Liquid Terrain",3],["Magnetic Monolith",4]]},
+{id:"field-forms",name:"Field Forms",family:"GEN 02 · PARTICLE SYSTEMS",path:"immersive_portfolio_intros_5_new_generative_themes/code.html",modes:[["Solar Plasma",0],["Synth Horizon",1],["Cyber Calligraphy",2]]},
+{id:"spatial-dynamics",name:"Spatial Dynamics",family:"GEN 03 · SPATIAL MOTION",path:"immersive_portfolio_intros_chrono_lattice_ferrofluid_themes/code.html",modes:[["Chrono Lattice",0],["Dark Matter",1],["Aurora Plasma",2],["Ferrofluid",3]]},
+{id:"quantum-states",name:"Quantum States",family:"GEN 04 · QUANTUM FIELDS",path:"immersive_portfolio_intros_quantum_monolithic_themes/code.html",modes:[["Superposition",0],["Mycelium",1],["Mercury",2],["Kanji Rain",3]]},
+{id:"nebula-singularity",name:"Nebula & Singularity",family:"GEN 05 · COSMIC FIELDS",path:"immersive_portfolio_intros_nebula_singularity_themes/code.html",modes:[["Cybernetic Nebula",0],["Gravitational Singularity",1],["Chromatic Prism Array",2],["Hyper-topological Lattice",3],["Superluminal Raymarch",4]]}
+];
+const families=document.getElementById("families"), frame=document.getElementById("preview"), label=document.getElementById("concept-name");let active=null;
+function isolateCanvas(){const d=frame.contentDocument;if(!d||d.head.querySelector("style[data-portfolio-intro-layer]"))return;const style=d.createElement("style");style.dataset.portfolioIntroLayer="true";style.textContent="html,body{width:100%!important;height:100%!important;min-height:0!important;margin:0!important;overflow:hidden!important;background:transparent!important}body *{visibility:hidden!important}body canvas{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;display:block!important;visibility:visible!important;background:transparent!important;pointer-events:none!important}";d.head.append(style)}
+frame.addEventListener("load",isolateCanvas);
+window.addEventListener("pointermove",event=>{const d=frame.contentDocument,w=d&&d.defaultView;if(!d||!w)return;const r=frame.getBoundingClientRect(),init={clientX:event.clientX-r.left,clientY:event.clientY-r.top,bubbles:true};d.dispatchEvent(new w.MouseEvent("mousemove",init));w.dispatchEvent(new w.MouseEvent("mousemove",init));d.dispatchEvent(new w.PointerEvent("pointermove",init));w.dispatchEvent(new w.PointerEvent("pointermove",init))});
+function select(concept,mode){active={concept,mode};label.textContent=concept.name.toUpperCase()+" / "+mode[0].toUpperCase();frame.src=base+concept.path+"?embed=1&theme="+mode[1]+"&effect=1";document.querySelectorAll(".concept-button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.id===concept.id)));}
+for(const c of concepts){const group=document.createElement("section");group.className="family";const h=document.createElement("h2");h.textContent=c.family;group.append(h);for(const [i,mode] of c.modes.entries()){const b=document.createElement("button");b.className="concept-button";b.dataset.id=c.id;b.type="button";b.setAttribute("aria-pressed","false");b.innerHTML="<span>"+mode[0]+"</span><small>"+String(i+1).padStart(2,"0")+"</small>";b.addEventListener("click",()=>select(c,mode));group.append(b)}families.append(group)}
+select(concepts[0],concepts[0].modes[0]);
+</script>
+</body>
+</html>

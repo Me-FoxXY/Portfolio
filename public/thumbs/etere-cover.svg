@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">ÉTÈRE — Fashion, in proportion.</title>
+  <desc id="desc">An ivory and burgundy editorial cover with the ÉTÈRE wordmark, a line drawing from the original Proportion Map, and the words Discover, Compose, Operate.</desc>
+  <rect width="1280" height="560" fill="#FDF8F6"/>
+  <rect x="824" width="456" height="560" fill="#3E0213"/>
+  <rect x="24.5" y="24.5" width="1231" height="511" stroke="#D9C1C3" stroke-opacity=".45"/>
+  <path d="M56 113.5H768M56 455.5H768" stroke="#D9C1C3"/>
+  <g transform="translate(44 52) scale(.78)" fill="#3E0213">
+    <path d="M26.5 4.5L38 1V4L28 9H26.5V4.5Z M14 12H44V16H18.5V23H37V26.5H18.5V34H46V38H14V12Z"/>
+    <path d="M60 12H104V16H84.5V38H80V16H60V12Z"/>
+    <path d="M141 4.5L129.5 1V4L139.5 9H141V4.5Z M124 12H154V16H128.5V23H147V26.5H128.5V34H156V38H124V12Z"/>
+    <path d="M174 12H198C206.5 12 212 16.5 212 23C212 28 207.5 31.8 201 32.5L213.5 38H207.5L196 33H178.5V38H174V12ZM178.5 15.8V29.2H197C203.2 29.2 207.2 26.5 207.2 22.5C207.2 18.5 203.2 15.8 197 15.8H178.5Z"/>
+    <path d="M232 12H262V16H236.5V23H255V26.5H236.5V34H264V38H232V12Z"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#3E0213">
+    <text x="768" y="75" text-anchor="end" font-size="13" letter-spacing="2.8">FORME &amp; MOVEMENT</text>
+    <text x="56" y="160" font-size="12" letter-spacing="2.4">AN EDITORIAL FASHION EXPERIENCE</text>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#3E0213" font-size="86" letter-spacing="-3">
+    <text x="52" y="263">Fashion, in</text>
+    <text x="52" y="355" font-style="italic">proportion.</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#625E5A" font-size="18">
+    <text x="56" y="408">The showroom, the styling, and the atelier behind it.</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#3E0213" font-size="12" letter-spacing="1.8">
+    <text x="56" y="497">01 / DISCOVER</text>
+    <text x="304" y="497">02 / COMPOSE</text>
+    <text x="556" y="497">03 / OPERATE</text>
+  </g>
+  <g stroke="#D9C1C3" stroke-opacity=".16">
+    <path d="M864 137H1215M864 214H1215M864 291H1215M864 368H1215M864 445H1215"/>
+    <path d="M914 106V462M989 106V462M1064 106V462M1139 106V462"/>
+    <ellipse cx="1045" cy="290" rx="148" ry="195"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#FDF8F6" font-size="11" letter-spacing="2">
+    <text x="866" y="76">THE PROPORTION STUDY</text>
+    <text x="1214" y="497" text-anchor="end">ANATOMY / VOLUME / DRAPE</text>
+  </g>
+  <!-- Silhouette geometry from the showroom's original Proportion Map. -->
+  <g transform="translate(947 95) scale(1.22)" stroke="#F1DFDA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="80" cy="30" rx="13" ry="18"/>
+    <path d="M76 48C76 56 74 60 72 66M84 48C84 56 86 60 88 66"/>
+    <path d="M72 66C56 70 38 75 32 84C30 90 34 100 42 114L50 134M88 66C104 70 122 75 128 84C130 90 126 100 118 114L110 134"/>
+    <path d="M46 102C60 110 72 110 80 106C88 110 100 110 114 102" stroke-dasharray="2 2" opacity=".6"/>
+    <path d="M50 134C58 144 60 156 50 182C44 200 44 224 48 258L50 298M110 134C102 144 100 156 110 182C116 200 116 224 112 258L110 298"/>
+    <path d="M80 66V294" stroke-dasharray="3 3" opacity=".4"/>
+  </g>
+  <g fill="#3E0213" stroke="#F1DFDA" stroke-width="1.2">
+    <circle cx="1044.6" cy="177" r="5"/><circle cx="1044.6" cy="224" r="5"/>
+    <circle cx="1044.6" cy="278" r="5"/><circle cx="1044.6" cy="329" r="5"/>
+    <circle cx="1044.6" cy="423" r="5"/>
+  </g>
+  <circle cx="1044.6" cy="278" r="12" stroke="#F1DFDA" stroke-opacity=".35"/>
+  <circle cx="1044.6" cy="278" r="4" fill="#FDF8F6"/>
+  <path d="M1063 278H1156" stroke="#F1DFDA" stroke-opacity=".6"/>
+  <text x="1167" y="282" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="1.4" fill="#FDF8F6">FORME</text>
+</svg>

@@ -1,0 +1,497 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Metrophobic&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"tertiary-container":"#ffcacd","background":"#131317","primary-container":"#0df2c9","on-tertiary-container":"#bc003c","primary-fixed-dim":"#00e0b9","on-secondary-fixed":"#2d0050","on-error-container":"#ffdad6","surface-container-lowest":"#0e0e12","on-secondary-container":"#d4a5ff","on-background":"#e4e1e8","surface-variant":"#353439","outline":"#84948e","on-tertiary-fixed-variant":"#91002d","on-primary":"#00382d","tertiary":"#fff0f0","surface-container-low":"#1b1b20","on-surface":"#e4e1e8","secondary-fixed":"#f1dbff","on-secondary":"#4a007f","on-primary-fixed":"#002019","surface-container-high":"#2a292e","on-primary-fixed-variant":"#005142","surface-container":"#1f1f24","on-tertiary":"#67001d","secondary-container":"#6b13af","surface-bright":"#39393e","surface-container-highest":"#353439","inverse-primary":"#006b58","surface":"#131317","on-tertiary-fixed":"#40000f","on-error":"#690005","on-surface-variant":"#b9cac3","inverse-surface":"#e4e1e8","primary-fixed":"#31fed4","tertiary-fixed-dim":"#ffb2b8","surface-dim":"#131317","secondary":"#deb7ff","tertiary-fixed":"#ffdadb","error":"#ffb4ab","on-primary-container":"#006a56","surface-tint":"#00e0b9","primary":"#c7ffec","error-container":"#93000a","on-secondary-fixed-variant":"#680eac","outline-variant":"#3a4a45","secondary-fixed-dim":"#deb7ff","inverse-on-surface":"#303035"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-md":"1rem","margin-desktop":"4rem","space-xl":"3.5rem","gutter-desktop":"3rem","margin":"1.25rem","space-sm":"0.5rem","space-xs":"0.25rem","gutter":"1.5rem","space-2xl":"6rem","space-lg":"2rem"},"fontFamily":{"label-lg":["Space Mono"],"body-sm":["Metrophobic"],"display-hero-mobile":["Bodoni Moda"],"headline-sm":["Metrophobic"],"label-micro":["Space Mono"],"body-lg":["Metrophobic"],"headline-lg-mobile":["Bodoni Moda"],"display-hero":["Bodoni Moda"],"body-md":["Metrophobic"],"headline-md":["Metrophobic"],"label-md":["Space Mono"],"headline-lg":["Bodoni Moda"]},"fontSize":{"label-lg":["14px",{"lineHeight":"18px","letterSpacing":"0.08em","fontWeight":"400"}],"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0.02em","fontWeight":"400"}],"display-hero-mobile":["52px",{"lineHeight":"54px","letterSpacing":"-0.03em","fontWeight":"400"}],"headline-sm":["22px",{"lineHeight":"30px","letterSpacing":"0.02em","fontWeight":"400"}],"label-micro":["9px",{"lineHeight":"12px","letterSpacing":"0.22em","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"0.01em","fontWeight":"400"}],"headline-lg-mobile":["36px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"400"}],"display-hero":["112px",{"lineHeight":"104px","letterSpacing":"-0.04em","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0.01em","fontWeight":"400"}],"headline-md":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"400"}],"label-md":["11px",{"lineHeight":"16px","letterSpacing":"0.14em","fontWeight":"400"}],"headline-lg":["64px",{"lineHeight":"68px","letterSpacing":"-0.02em","fontWeight":"400"}]}}}};</script><script>const introQuery=new URLSearchParams(location.search);if(introQuery.has('embed'))document.documentElement.classList.add('embed-mode');if(introQuery.has('effect')){const effectStyle=document.createElement('style');effectStyle.dataset.portfolioIntroLayer='true';effectStyle.textContent='html,body{width:100%!important;height:100%!important;min-height:0!important;margin:0!important;overflow:hidden!important;background:transparent!important}body *{visibility:hidden!important}body canvas{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;display:block!important;visibility:visible!important;background:transparent!important;pointer-events:none!important}';document.head.append(effectStyle)}</script>
+<style>
+html.embed-mode,html.embed-mode body{overflow:hidden!important;min-height:100vh!important}
+html.embed-mode body>header{display:none!important}
+html.embed-mode main{padding-top:0!important;min-height:100vh!important}
+html.embed-mode main [class*="min-h-"]{min-height:100vh!important}
+html.embed-mode #local-theme-switcher{display:none!important}
+</style>
+</head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-2xl"><div class="h-20 w-full px-margin md:px-margin-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm group" data-path="index" href="#"><span class="w-2.5 h-2.5 bg-primary-fixed shadow-[0_0_12px_rgba(13,242,201,0.6)] rounded-none group-hover:rotate-45 transition-transform duration-500"></span><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface group-hover:text-primary transition-colors">KINESIS//ARCHIVE</span></a><div class="hidden xl:flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-low rounded-DEFAULT"><span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span><span class="font-label-micro text-label-micro text-on-surface-variant uppercase tracking-widest">SIMULATION ACTIVE [60 FPS]</span></div></div><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-bold"><a aria-current="page" class="uppercase transition-colors tracking-widest text-primary font-bold" data-path="index" href="#">INDEX</a><a class="font-label-md text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors tracking-widest" data-path="repositories" href="#">REPOSITORIES</a><a class="font-label-md text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors tracking-widest" data-path="manifesto" href="#">MANIFESTO</a><a class="font-label-md text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors tracking-widest" data-path="inquiry" href="#">INQUIRY</a></nav><div class="flex items-center gap-space-md"><button class="flex items-center justify-center w-9 h-9 rounded-DEFAULT bg-surface-container-low text-on-surface-variant hover:text-primary hover:bg-surface-container transition-all group" title="Audio Frequency Visualizer" type="button"><span class="material-symbols-outlined text-[18px] group-hover:scale-110 transition-transform">graphic_eq</span></button><div class="flex items-center p-1 bg-surface-container-low rounded-DEFAULT gap-1"><button class="px-2 py-0.5 rounded-DEFAULT bg-surface-container-high text-primary font-label-micro text-label-micro transition-colors" type="button">OBSIDIAN</button><button class="px-2 py-0.5 rounded-DEFAULT text-on-surface-variant hover:text-on-surface font-label-micro text-label-micro transition-colors" type="button">SPECTRUM</button></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full relative select-none overflow-hidden">
+<!-- Interactive Generative Physics Engine Canvas -->
+<div class="fixed inset-0 w-full h-full pointer-events-none z-0">
+<canvas class="w-full h-full block" id="generative-stage" width="1280" height="1100"></canvas>
+<div class="absolute inset-0 bg-gradient-to-b from-surface-container-lowest/60 via-transparent to-surface-container-lowest/90 pointer-events-none"></div>
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,rgba(14,14,18,0.75)_100%)] pointer-events-none"></div>
+</div>
+<!-- Foreground Interactive Content Flow -->
+<div class="relative z-10 w-full flex flex-col justify-between min-h-[calc(100vh-5rem)] px-margin md:px-margin-desktop py-space-md">
+<!-- Top Telemetry & Theme Switcher Bar -->
+<section class="w-full flex flex-col xl:flex-row items-start xl:items-center justify-between gap-space-md pt-space-xs">
+<!-- Live Theme Selector Pill Bar -->
+<div id="local-theme-switcher" class="flex items-center flex-wrap gap-1 p-1 bg-surface-container-lowest/70 backdrop-blur-2xl rounded-full shadow-xl">
+<button class="theme-btn px-space-md py-1.5 rounded-full font-label-micro text-label-micro tracking-widest uppercase transition-all duration-300 text-on-surface-variant" data-theme-index="0" type="button">
+          01 NEBULA
+        </button>
+<button class="theme-btn px-space-md py-1.5 rounded-full font-label-micro text-label-micro tracking-widest uppercase transition-all duration-300 hover:text-on-surface hover:bg-surface-container-high/60 text-on-surface-variant" data-theme-index="1" type="button">
+          02 SINGULARITY
+        </button>
+<button class="theme-btn px-space-md py-1.5 rounded-full font-label-micro text-label-micro tracking-widest uppercase transition-all duration-300 hover:text-on-surface hover:bg-surface-container-high/60 text-on-surface-variant" data-theme-index="2" type="button">
+          03 PRISMS
+        </button>
+<button class="theme-btn px-space-md py-1.5 rounded-full font-label-micro text-label-micro tracking-widest uppercase transition-all duration-300 hover:text-on-surface hover:bg-surface-container-high/60 text-on-surface-variant" data-theme-index="3" type="button">
+          04 HYPERCUBE
+        </button>
+<button class="theme-btn px-space-md py-1.5 rounded-full font-label-micro text-label-micro tracking-widest uppercase transition-all duration-300 hover:text-on-surface hover:bg-surface-container-high/60 active-theme bg-primary-container text-on-primary font-bold shadow-[0_0_24px_rgba(13,242,201,0.4)]" data-theme-index="4" type="button">
+          05 SUPERLUMINAL
+        </button>
+</div>
+<!-- Live Computational Telemetry HUD -->
+<div class="flex items-center flex-wrap gap-space-md px-space-md py-2 bg-surface-container-lowest/60 backdrop-blur-xl rounded-lg">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">FPS</span>
+<span class="font-label-micro text-label-micro text-primary-container font-bold" id="hud-fps">60.0</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">PTR</span>
+<span class="font-label-micro text-label-micro text-on-surface font-mono" id="hud-pointer">1205, 0174</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">ENTROPY</span>
+<span class="font-label-micro text-label-micro text-secondary font-bold" id="hud-entropy">0.106</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-fixed shadow-[0_0_8px_#31fed4] animate-ping"></span>
+<span class="font-label-micro text-label-micro text-primary uppercase tracking-widest" id="hud-status">FIELD_STABLE</span>
+</div>
+</div>
+</section>
+<!-- Monumental Center Hero Showcase -->
+<div class="w-full my-auto py-space-xl flex flex-col items-center text-center max-w-6xl mx-auto">
+<!-- Speculative Badge -->
+<div class="inline-flex items-center gap-space-sm px-space-md py-1 mb-space-md bg-surface-container/70 backdrop-blur-xl rounded-full">
+<span class="w-2 h-2 rounded-none bg-primary-container rotate-45"></span>
+<span class="font-label-micro text-label-micro tracking-widest uppercase text-primary" id="hero-tag">SIMULATION // 05 • HYPERSPACE WARP TUNNEL RELATIVITY</span>
+<span class="font-label-micro text-label-micro text-outline">// REF: 884-Z</span>
+</div>
+<!-- Monumental Editorial Typography -->
+<div class="relative w-full">
+<h1 class="font-display-hero text-display-hero md:text-[140px] lg:text-[180px] leading-none uppercase tracking-tighter text-on-surface bg-clip-text text-transparent bg-gradient-to-b from-primary via-on-surface to-surface-variant drop-shadow-[0_12px_48px_rgba(13,242,201,0.18)]">
+          RAHUL<br>RM</h1>
+</div>
+<!-- Conceptual Subtitle -->
+<p class="font-label-lg text-label-lg tracking-[0.28em] text-primary-container uppercase mt-space-sm mb-space-md drop-shadow-[0_0_16px_rgba(13,242,201,0.3)]">
+        [ ARCHITECTURAL COGNITION // COMPUTATIONAL SCENOGRAPHY ]
+      </p>
+<!-- Literary Mathematical Manifesto -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-space-xl leading-relaxed" id="hero-manifesto">Accelerating computational viewpoint vectors past superluminal threshold, tracing an infinite neon subterranean horizon trench.</p>
+<!-- Action Triggers -->
+<div class="flex flex-col sm:flex-row items-center justify-center gap-space-md w-full sm:w-auto">
+<button class="group relative px-space-xl py-4 bg-primary-container text-on-primary font-label-lg text-label-lg uppercase tracking-widest rounded-full shadow-[0_0_36px_rgba(13,242,201,0.35)] hover:shadow-[0_0_54px_rgba(13,242,201,0.65)] hover:bg-primary-fixed transition-all duration-300 flex items-center gap-space-sm overflow-hidden" type="button">
+<span class="relative z-10 font-bold">ENTER EXHIBITION</span>
+<span class="material-symbols-outlined text-[18px] relative z-10 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">north_east</span>
+<div class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+</button>
+<button class="px-space-xl py-4 bg-surface-container-high/50 hover:bg-surface-container-highest/80 text-on-surface font-label-lg text-label-lg uppercase tracking-widest rounded-full backdrop-blur-xl transition-all duration-300 flex items-center gap-space-sm hover:text-primary" type="button">
+<span class="">INITIALIZE DIALOGUE</span>
+<span class="material-symbols-outlined text-[16px] text-outline group-hover:text-primary">terminal</span>
+</button>
+</div>
+</div>
+<!-- Bottom HUD Telemetry & Spectral Analysis Bar -->
+<div class="w-full flex flex-col lg:flex-row items-end lg:items-center justify-between gap-space-md pb-space-xs pt-space-md">
+<!-- Live Equalizer Visualization Component -->
+<div class="flex items-center gap-space-md bg-surface-container-lowest/80 backdrop-blur-xl px-space-md py-2.5 rounded-lg">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">AUDIO RESONANCE</span>
+<span class="font-label-micro text-label-micro text-primary">432.09 HZ</span>
+</div>
+<!-- 16-bar Reactive Spectrum Sparkline -->
+<div class="flex items-end gap-1 h-5 w-28" id="spectrum-bars">
+<span class="w-1 bg-primary-container/80 rounded-full h-2 animate-pulse" style="height: 17px;"></span>
+<span class="w-1 bg-primary-container/90 rounded-full h-4 animate-pulse" style="height: 7px;"></span>
+<span class="w-1 bg-primary rounded-full h-1" style="height: 6px;"></span>
+<span class="w-1 bg-primary rounded-full h-5 animate-pulse" style="height: 9px;"></span>
+<span class="w-1 bg-secondary rounded-full h-3" style="height: 16px;"></span>
+<span class="w-1 bg-secondary rounded-full h-4 animate-pulse" style="height: 15px;"></span>
+<span class="w-1 bg-primary-fixed rounded-full h-2" style="height: 15px;"></span>
+<span class="w-1 bg-primary-container rounded-full h-5 animate-pulse" style="height: 6px;"></span>
+<span class="w-1 bg-secondary-fixed rounded-full h-3" style="height: 5px;"></span>
+<span class="w-1 bg-primary rounded-full h-1" style="height: 5px;"></span>
+<span class="w-1 bg-primary-container rounded-full h-4 animate-pulse" style="height: 11px;"></span>
+<span class="w-1 bg-primary-container rounded-full h-2" style="height: 16px;"></span>
+</div>
+</div>
+<!-- Center Dimensional Coordinates -->
+<div class="hidden xl:flex items-center gap-space-lg px-space-lg py-2.5 bg-surface-container-lowest/60 backdrop-blur-lg rounded-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[14px] text-primary">public</span>
+<span class="font-label-micro text-label-micro text-on-surface-variant">40.7128° N, 74.0060° W</span>
+</div>
+<div class="w-1 h-1 rounded-full bg-outline"></div>
+<div class="flex items-center gap-2">
+<span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">LATENCY</span>
+<span class="font-label-micro text-label-micro text-primary-fixed">0.04 MS</span>
+</div>
+<div class="w-1 h-1 rounded-full bg-outline"></div>
+<div class="flex items-center gap-2">
+<span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">TOPOLOGY</span>
+<span class="font-label-micro text-label-micro text-on-surface font-bold" id="hud-particles">4,000 WARP STREAKS</span>
+</div>
+</div>
+<!-- Controls & Projection Toggle -->
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-space-xs px-space-md py-2 bg-surface-container-low hover:bg-surface-container text-on-surface font-label-micro text-label-micro tracking-widest uppercase rounded-lg transition-colors group" id="toggle-camera" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary group-hover:rotate-90 transition-transform duration-500">videocam</span>
+<span class="">CAM: ORTHO</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-2 bg-surface-container-low hover:bg-surface-container text-on-surface font-label-micro text-label-micro tracking-widest uppercase rounded-lg transition-colors group" id="toggle-audio-feed" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary group-hover:scale-110 transition-transform">waves</span>
+<span class="">FLUID AUDIO</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+(() => {
+  const canvas = document.getElementById('generative-stage');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+
+  // DOM Elements for Telemetry HUD
+  const elFps = document.getElementById('hud-fps');
+  const elPtr = document.getElementById('hud-pointer');
+  const elEntropy = document.getElementById('hud-entropy');
+  const elTag = document.getElementById('hero-tag');
+  const elManifesto = document.getElementById('hero-manifesto');
+  const elNodes = document.getElementById('hud-particles');
+  const themeBtns = document.querySelectorAll('.theme-btn');
+  const spectrumContainer = document.getElementById('spectrum-bars');
+
+  let width = (canvas.width = window.innerWidth);
+  let height = (canvas.height = window.innerHeight);
+
+  let mouse = { x: width / 2, y: height / 2, targetX: width / 2, targetY: height / 2, speed: 0 };
+  let lastMouse = { x: width / 2, y: height / 2 };
+  let currentTheme = 0;
+  let frameCount = 0;
+  let lastTime = performance.now();
+  let fps = 60;
+
+  const THEMES = [
+    {
+      name: "01 // CYBERNETIC NEBULA",
+      tag: "SIMULATION // 01 • CYBERNETIC NEBULA DYNAMICS",
+      manifesto: "Synthesizing deep mathematical topologies, relativistic light corridors, and neural kinetic fields into definitive spatial artifacts.",
+      nodesLabel: "2,400 NODES",
+      accent: "#0df2c9",
+      accentSecondary: "#deb7ff",
+      particles: 1400,
+      type: "nebula"
+    },
+    {
+      name: "02 // GRAVITATIONAL SINGULARITY",
+      tag: "SIMULATION // 02 • EVENT HORIZON & ACCRETION MATRIX",
+      manifesto: "Collapsing spatial dimensions along infinite curvatures; matter accelerates past optical escape velocity into a singular obsidian continuum.",
+      nodesLabel: "3,200 SINGULAR VECTORS",
+      accent: "#ffb2b8",
+      accentSecondary: "#0df2c9",
+      particles: 1600,
+      type: "singularity"
+    },
+    {
+      name: "03 // CHROMATIC PRISM ARRAY",
+      tag: "SIMULATION // 03 • MONOLITHIC SPECTRAL DISPERSION",
+      manifesto: "Refracting monochromatic vacuum light into acute wavelength dispersions, iridescent caustic geometries, and crystalline optics.",
+      nodesLabel: "1,800 SPECTRAL FACETS",
+      accent: "#deb7ff",
+      accentSecondary: "#0df2c9",
+      particles: 1000,
+      type: "prisms"
+    },
+    {
+      name: "04 // HYPER-TOPOLOGICAL LATTICE",
+      tag: "SIMULATION // 04 • 4D TESSERACT HYPER-PROJECTION",
+      manifesto: "Projecting four-dimensional non-Euclidean manifolds onto interactive planar envelopes through recursive rotational geometry.",
+      nodesLabel: "960 HYPER-VERTICES",
+      accent: "#31fed4",
+      accentSecondary: "#6b13af",
+      particles: 800,
+      type: "hypercube"
+    },
+    {
+      name: "05 // SUPERLUMINAL RAYMARCH",
+      tag: "SIMULATION // 05 • HYPERSPACE WARP TUNNEL RELATIVITY",
+      manifesto: "Accelerating computational viewpoint vectors past superluminal threshold, tracing an infinite neon subterranean horizon trench.",
+      nodesLabel: "4,000 WARP STREAKS",
+      accent: "#c7ffec",
+      accentSecondary: "#d4a5ff",
+      particles: 1800,
+      type: "superluminal"
+    }
+  ];
+
+  // Particle Class with variable physics
+  class KineticNode {
+    constructor() {
+      this.reset();
+    }
+    reset() {
+      this.x = (Math.random() - 0.5) * width * 1.5;
+      this.y = (Math.random() - 0.5) * height * 1.5;
+      this.z = Math.random() * 1200 + 10;
+      this.radius = Math.random() * 1.8 + 0.6;
+      this.baseAngle = Math.random() * Math.PI * 2;
+      this.angularSpeed = (Math.random() - 0.5) * 0.015;
+      this.dist = Math.random() * (Math.min(width, height) * 0.65) + 30;
+      this.hueShift = Math.random();
+      this.tail = [];
+    }
+  }
+
+  const nodes = [];
+  for (let i = 0; i < 2000; i++) {
+    nodes.push(new KineticNode());
+  }
+
+  // Handle Resize
+  window.addEventListener('resize', () => {
+    width = canvas.width = window.innerWidth;
+    height = canvas.height = window.innerHeight;
+  });
+
+  // Track Mouse Movement
+  window.addEventListener('mousemove', (e) => {
+    mouse.targetX = e.clientX;
+    mouse.targetY = e.clientY;
+    const dx = mouse.targetX - lastMouse.x;
+    const dy = mouse.targetY - lastMouse.y;
+    mouse.speed = Math.sqrt(dx * dx + dy * dy);
+    lastMouse.x = mouse.targetX;
+    lastMouse.y = mouse.targetY;
+
+    if (elPtr) {
+      elPtr.textContent = `${String(Math.round(e.clientX)).padStart(4, '0')}, ${String(Math.round(e.clientY)).padStart(4, '0')}`;
+    }
+  });
+
+  // Theme Switching Event Listeners
+  themeBtns.forEach((btn, index) => {
+    btn.addEventListener('click', () => {
+      currentTheme = index;
+      themeBtns.forEach((b) => {
+        b.classList.remove('active-theme', 'bg-primary-container', 'text-on-primary', 'font-bold', 'shadow-[0_0_24px_rgba(13,242,201,0.4)]');
+        b.classList.add('text-on-surface-variant');
+      });
+      btn.classList.add('active-theme', 'bg-primary-container', 'text-on-primary', 'font-bold', 'shadow-[0_0_24px_rgba(13,242,201,0.4)]');
+      btn.classList.remove('text-on-surface-variant');
+
+      const data = THEMES[index];
+      if (elTag) elTag.textContent = data.tag;
+      if (elManifesto) elManifesto.textContent = data.manifesto;
+      if (elNodes) elNodes.textContent = data.nodesLabel;
+    });
+  });
+
+  // Spectrum Visualizer Simulation
+  function updateEqualizer() {
+    if (!spectrumContainer) return;
+    const bars = spectrumContainer.children;
+    for (let i = 0; i < bars.length; i++) {
+      const h = Math.floor(Math.random() * 16) + 3;
+      bars[i].style.height = `${h}px`;
+    }
+  }
+  setInterval(updateEqualizer, 110);
+
+  // Main Render Loop
+  function render(time) {
+    frameCount++;
+    if (time - lastTime >= 500) {
+      fps = Math.round((frameCount * 1000) / (time - lastTime));
+      if (elFps) elFps.textContent = fps.toFixed(1);
+      frameCount = 0;
+      lastTime = time;
+    }
+
+    // Smooth Mouse Coordinates Lerp
+    mouse.x += (mouse.targetX - mouse.x) * 0.08;
+    mouse.y += (mouse.targetY - mouse.y) * 0.08;
+
+    // Dynamic HUD Entropy updates
+    if (elEntropy && frameCount % 6 === 0) {
+      const entropy = (0.12 + Math.sin(time * 0.002) * 0.04 + (mouse.speed * 0.005)).toFixed(3);
+      elEntropy.textContent = entropy;
+    }
+
+    ctx.fillStyle = '#0e0e12';
+    ctx.fillRect(0, 0, width, height);
+
+    const cx = width / 2;
+    const cy = height / 2;
+    const mode = THEMES[currentTheme].type;
+
+    // Render Engine by Theme
+    if (mode === 'nebula') {
+      // 01 // CYBERNETIC NEBULA
+      const pointerFactorX = (mouse.x - cx) * 0.0006;
+      const pointerFactorY = (mouse.y - cy) * 0.0006;
+
+      for (let i = 0; i < 1400; i++) {
+        const n = nodes[i];
+        n.baseAngle += n.angularSpeed * (1 + mouse.speed * 0.04);
+        const dynamicDist = n.dist + Math.sin(time * 0.0015 + n.hueShift * 10) * 25;
+        const px = cx + Math.cos(n.baseAngle + pointerFactorX) * dynamicDist;
+        const py = cy + Math.sin(n.baseAngle + pointerFactorY) * dynamicDist * 0.65;
+
+        const isCyan = n.hueShift > 0.45;
+        ctx.fillStyle = isCyan ? 'rgba(13, 242, 201, 0.7)' : 'rgba(222, 183, 255, 0.65)';
+        ctx.shadowColor = isCyan ? '#0df2c9' : '#deb7ff';
+        ctx.shadowBlur = 10;
+        ctx.beginPath();
+        ctx.arc(px, py, n.radius, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.shadowBlur = 0;
+
+    } else if (mode === 'singularity') {
+      // 02 // GRAVITATIONAL SINGULARITY
+      ctx.save();
+      ctx.translate(cx, cy);
+
+      // Event Horizon Core Shadow
+      const grad = ctx.createRadialGradient(0, 0, 15, 0, 0, 240);
+      grad.addColorStop(0, '#000000');
+      grad.addColorStop(0.2, '#000000');
+      grad.addColorStop(0.35, 'rgba(255, 178, 184, 0.7)');
+      grad.addColorStop(0.7, 'rgba(13, 242, 201, 0.25)');
+      grad.addColorStop(1, 'transparent');
+
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(0, 0, 260, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Accretion Disk Swirl
+      for (let i = 0; i < 1200; i++) {
+        const n = nodes[i];
+        n.baseAngle += 0.03 * (260 / (n.dist + 30));
+        n.dist -= 0.6;
+        if (n.dist < 20) n.dist = Math.random() * 320 + 70;
+
+        const x = Math.cos(n.baseAngle) * n.dist;
+        const y = Math.sin(n.baseAngle) * (n.dist * 0.32);
+
+        ctx.fillStyle = n.dist < 90 ? 'rgba(255, 178, 184, 0.85)' : 'rgba(13, 242, 201, 0.5)';
+        ctx.fillRect(x, y, 1.6, 1.6);
+      }
+      ctx.restore();
+
+    } else if (mode === 'prisms') {
+      // 03 // CHROMATIC PRISM ARRAY
+      ctx.save();
+      ctx.translate(cx, cy);
+      const angle = time * 0.0006 + (mouse.x - cx) * 0.001;
+
+      for (let j = 0; j < 6; j++) {
+        const rad = 110 + j * 42;
+        ctx.strokeStyle = j % 2 === 0 ? 'rgba(222, 183, 255, 0.35)' : 'rgba(13, 242, 201, 0.45)';
+        ctx.lineWidth = 1.2;
+        ctx.beginPath();
+        for (let a = 0; a < 3; a++) {
+          const theta = angle * (j % 2 === 0 ? 1 : -1) + (a * (Math.PI * 2)) / 3;
+          const px = Math.cos(theta) * rad;
+          const py = Math.sin(theta) * rad;
+          if (a === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.closePath();
+        ctx.stroke();
+      }
+
+      // Specular Light Points
+      for (let i = 0; i < 400; i++) {
+        const n = nodes[i];
+        const px = Math.sin(n.baseAngle + angle) * n.dist;
+        const py = Math.cos(n.baseAngle + angle) * n.dist * 0.8;
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.7)';
+        ctx.fillRect(px, py, 1.4, 1.4);
+      }
+      ctx.restore();
+
+    } else if (mode === 'hypercube') {
+      // 04 // HYPER-TOPOLOGICAL LATTICE
+      ctx.save();
+      ctx.translate(cx, cy);
+      const rot = time * 0.0008;
+
+      // 4D projection simulation: double nested rotating cubes
+      const size1 = 120 + Math.sin(rot * 2) * 20;
+      const size2 = 220 + Math.cos(rot * 2) * 30;
+
+      const getPoints = (s, r) => [
+        { x: -s * Math.cos(r) - s * Math.sin(r), y: -s * Math.sin(r) + s * Math.cos(r) },
+        { x: s * Math.cos(r) - s * Math.sin(r), y: s * Math.sin(r) + s * Math.cos(r) },
+        { x: s * Math.cos(r) + s * Math.sin(r), y: s * Math.sin(r) - s * Math.cos(r) },
+        { x: -s * Math.cos(r) + s * Math.sin(r), y: -s * Math.sin(r) - s * Math.cos(r) }
+      ];
+
+      const p1 = getPoints(size1, rot);
+      const p2 = getPoints(size2, -rot * 0.8);
+
+      ctx.strokeStyle = 'rgba(49, 254, 212, 0.65)';
+      ctx.lineWidth = 1;
+
+      // Connect inner to outer vertices
+      for (let i = 0; i < 4; i++) {
+        ctx.beginPath();
+        ctx.moveTo(p1[i].x, p1[i].y);
+        ctx.lineTo(p2[i].x, p2[i].y);
+        ctx.stroke();
+
+        ctx.fillStyle = '#deb7ff';
+        ctx.beginPath();
+        ctx.arc(p1[i].x, p1[i].y, 3, 0, Math.PI * 2);
+        ctx.arc(p2[i].x, p2[i].y, 3, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      ctx.restore();
+
+    } else if (mode === 'superluminal') {
+      // 05 // SUPERLUMINAL RAYMARCH
+      const speed = 18 + mouse.speed * 0.15;
+      ctx.save();
+      ctx.translate(cx, cy);
+
+      for (let i = 0; i < 1200; i++) {
+        const n = nodes[i];
+        n.z -= speed;
+        if (n.z <= 1) {
+          n.z = 1200;
+          n.x = (Math.random() - 0.5) * width * 1.5;
+          n.y = (Math.random() - 0.5) * height * 1.5;
+        }
+
+        const k = 340 / n.z;
+        const px = n.x * k;
+        const py = n.y * k;
+        const prevK = 340 / (n.z + speed * 1.6);
+        const prevPx = n.x * prevK;
+        const prevPy = n.y * prevK;
+
+        ctx.strokeStyle = n.hueShift > 0.5 ? 'rgba(199, 255, 236, 0.85)' : 'rgba(212, 165, 255, 0.75)';
+        ctx.lineWidth = Math.min(2.5, k * 1.2);
+        ctx.beginPath();
+        ctx.moveTo(prevPx, prevPy);
+        ctx.lineTo(px, py);
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    requestAnimationFrame(render);
+  }
+
+  requestAnimationFrame(render);
+})();
+</script></main><footer class="w-full bg-surface-container-lowest/90 backdrop-blur-xl"><div class="w-full px-margin md:px-margin-desktop py-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-wrap items-center gap-space-md md:gap-space-lg"><div class="flex items-center gap-space-xs"><span class="font-label-micro text-label-micro text-outline uppercase">COORD</span><span class="font-label-micro text-label-micro text-on-surface-variant">40.7128° N, 74.0060° W</span></div><div class="flex items-center gap-space-xs"><span class="font-label-micro text-label-micro text-outline uppercase">SYNC</span><span class="font-label-micro text-label-micro text-on-surface-variant">00:24:19 UTC // NODE.01</span></div></div><div class="flex items-center gap-space-lg"><a class="font-label-micro text-label-micro text-on-surface-variant hover:text-primary transition-colors tracking-widest" href="#">GITHUB</a><a class="font-label-micro text-label-micro text-on-surface-variant hover:text-primary transition-colors tracking-widest" href="#">LAB</a><a class="font-label-micro text-label-micro text-on-surface-variant hover:text-primary transition-colors tracking-widest" href="#">ARE.NA</a><a class="font-label-micro text-label-micro text-on-surface-variant hover:text-primary transition-colors tracking-widest" href="#">SHADERTOY</a></div></div></footer>
+
+<script>
+if(new URLSearchParams(location.search).has('embed')){
+  const selectedTheme=Number(new URLSearchParams(location.search).get('theme')||0);
+  requestAnimationFrame(()=>document.querySelectorAll('[data-theme-index]').item(selectedTheme)?.click());
+}
+</script>
+</body></html>

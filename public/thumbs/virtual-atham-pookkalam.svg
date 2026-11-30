@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">Virtual Atham collaborative pookkalam</title><desc id="desc">A layered geometric floral carpet in saffron, coral, teal, violet and cream on a deep green ground.</desc>
+<defs>
+ <radialGradient id="ground"><stop stop-color="#22372f"/><stop offset="1" stop-color="#09120f"/></radialGradient>
+ <linearGradient id="petal" x2="0" y2="1"><stop stop-color="#ffe79a"/><stop offset=".55" stop-color="#e98248"/><stop offset="1" stop-color="#a84153"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="16"/></filter>
+ <g id="petalShape"><ellipse cy="-91" rx="35" ry="75" fill="url(#petal)" stroke="#ffe3a6" stroke-opacity=".75" stroke-width="2"/><ellipse cy="-83" rx="11" ry="46" fill="#fff2ca" fill-opacity=".45"/></g>
+</defs>
+<rect width="1200" height="700" fill="url(#ground)"/>
+<circle cx="600" cy="350" r="236" fill="#23d9b2" opacity=".12" filter="url(#glow)"/>
+<g transform="translate(600 350)">
+ <circle r="212" fill="#0a1512" stroke="#d4ab62" stroke-width="2"/>
+ <circle r="193" fill="none" stroke="#74d8b6" stroke-opacity=".8" stroke-width="3" stroke-dasharray="2 11"/>
+ <g opacity=".95">''' + ''.join(f'<use href="#petalShape" transform="rotate({i*30})"/>' for i in range(12)) + '''</g>
+ <circle r="112" fill="#c34f54" stroke="#f4ca82" stroke-width="6"/>
+ <g fill="#ffd88a" stroke="#fff0c4" stroke-width="2">''' + ''.join(f'<circle cx="0" cy="-80" r="22" transform="rotate({i*45})"/>' for i in range(8)) + '''</g>
+ <circle r="54" fill="#12251e" stroke="#44c7a5" stroke-width="5"/>
+ <circle r="22" fill="#f7d68b"/>
+</g>
+<g fill="#9fb9a6" font-family="monospace" letter-spacing="5"><text x="70" y="82" font-size="16">ONE COMMUNITY / ONE SHARED BLOOM</text><text x="70" y="640" font-size="14">VIRTUAL ATHAM · DISCORD × 3D</text></g>
+<path d="M70 110H1130M70 602H1130" stroke="#90bda5" stroke-opacity=".25"/>
+</svg>

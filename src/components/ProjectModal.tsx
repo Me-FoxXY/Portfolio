@@ -130,6 +130,11 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                     <span className="arr">↗</span>
                   </a>
                 )}
+                {project.additionalCode?.map((source) => (
+                  <a key={source.url} href={source.url} target="_blank" rel="noopener noreferrer" className="modal-action-btn is-secondary hov">
+                    <span>{source.label}</span><span className="arr">↗</span>
+                  </a>
+                ))}
               </div>
             </div>
 
@@ -196,6 +201,11 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                     <span className="arr">↗</span>
                   </a>
                 )}
+                {project.additionalCode?.map((source) => (
+                  <a key={source.url} href={source.url} target="_blank" rel="noopener noreferrer" className="modal-action-btn is-secondary hov">
+                    <span>{source.label}</span><span className="arr">↗</span>
+                  </a>
+                ))}
               </div>
             </div>
           </div>

@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@100..900&family=Metrophobic:wght@100..900&family=Space+Mono:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"secondary-fixed-dim":"#deb7ff","on-secondary-fixed-variant":"#680eac","primary-container":"#0df2c9","inverse-on-surface":"#303035","on-error-container":"#ffdad6","surface-container-highest":"#353439","on-primary":"#00382d","on-secondary":"#4a007f","on-error":"#690005","tertiary-fixed":"#ffdadb","surface":"#131317","on-primary-fixed-variant":"#005142","background":"#131317","on-secondary-fixed":"#2d0050","on-background":"#e4e1e8","error":"#ffb4ab","inverse-surface":"#e4e1e8","surface-container-high":"#2a292e","surface-container-low":"#1b1b20","on-surface":"#e4e1e8","tertiary-container":"#ffcacd","on-tertiary-fixed-variant":"#91002d","primary-fixed":"#31fed4","surface-container-lowest":"#0e0e12","outline-variant":"#3a4a45","secondary-fixed":"#f1dbff","primary-fixed-dim":"#00e0b9","error-container":"#93000a","surface-container":"#1f1f24","inverse-primary":"#006b58","surface-tint":"#00e0b9","surface-bright":"#39393e","on-tertiary-container":"#bc003c","on-primary-fixed":"#002019","surface-dim":"#131317","on-tertiary":"#67001d","on-surface-variant":"#b9cac3","secondary":"#deb7ff","outline":"#84948e","tertiary":"#fff0f0","on-primary-container":"#006a56","primary":"#c7ffec","secondary-container":"#6b13af","on-tertiary-fixed":"#40000f","surface-variant":"#353439","on-secondary-container":"#d4a5ff","tertiary-fixed-dim":"#ffb2b8"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{"space-xl":"3.5rem","space-sm":"0.5rem","gutter-desktop":"3rem",margin:"1.25rem","margin-desktop":"4rem","space-2xl":"6rem","space-xs":"0.25rem","space-lg":"2rem","space-md":"1rem",gutter:"1.5rem"},fontFamily:{"headline-md":["Metrophobic"],"body-md":["Metrophobic"],"label-micro":["Space Mono"],"display-hero":["Bodoni Moda"],"body-sm":["Metrophobic"],"headline-lg-mobile":["Bodoni Moda"],"headline-sm":["Metrophobic"],"label-md":["Space Mono"],"headline-lg":["Bodoni Moda"],"label-lg":["Space Mono"],"display-hero-mobile":["Bodoni Moda"],"body-lg":["Metrophobic"]},fontSize:{"headline-md":["32px",{lineHeight:"40px",letterSpacing:"-0.01em",fontWeight:"400"}],"body-md":["15px",{lineHeight:"24px",letterSpacing:"0.01em",fontWeight:"400"}],"label-micro":["9px",{lineHeight:"12px",letterSpacing:"0.22em",fontWeight:"400"}],"display-hero":["112px",{lineHeight:"104px",letterSpacing:"-0.04em",fontWeight:"400"}],"body-sm":["13px",{lineHeight:"20px",letterSpacing:"0.02em",fontWeight:"400"}],"headline-lg-mobile":["36px",{lineHeight:"40px",letterSpacing:"-0.01em",fontWeight:"400"}],"headline-sm":["22px",{lineHeight:"30px",letterSpacing:"0.02em",fontWeight:"400"}],"label-md":["11px",{lineHeight:"16px",letterSpacing:"0.14em",fontWeight:"400"}],"headline-lg":["64px",{lineHeight:"68px",letterSpacing:"-0.02em",fontWeight:"400"}],"label-lg":["14px",{lineHeight:"18px",letterSpacing:"0.08em",fontWeight:"400"}],"display-hero-mobile":["52px",{lineHeight:"54px",letterSpacing:"-0.03em",fontWeight:"400"}],"body-lg":["18px",{lineHeight:"28px",letterSpacing:"0.01em",fontWeight:"400"}]}}}};</script><script>const introQuery=new URLSearchParams(location.search);if(introQuery.has('embed'))document.documentElement.classList.add('embed-mode');if(introQuery.has('effect')){const effectStyle=document.createElement('style');effectStyle.dataset.portfolioIntroLayer='true';effectStyle.textContent='html,body{width:100%!important;height:100%!important;min-height:0!important;margin:0!important;overflow:hidden!important;background:transparent!important}body *{visibility:hidden!important}body canvas{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;display:block!important;visibility:visible!important;background:transparent!important;pointer-events:none!important}';document.head.append(effectStyle)}</script>
+<style>
+html.embed-mode,html.embed-mode body{overflow:hidden!important}
+html.embed-mode body>header{display:none!important}
+html.embed-mode main{padding-top:0!important;min-height:100vh!important}
+html.embed-mode #local-theme-switcher{display:none!important}
+</style>
+</head><body class="bg-background font-body-md text-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col justify-between"><header class="fixed top-0 left-0 w-full z-50 pointer-events-none"><div class="w-full px-gutter-desktop mx-auto"><div class="h-20 flex items-center justify-between pointer-events-auto"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-xs font-label-lg text-label-lg tracking-widest text-primary uppercase" data-path="experience" href="#"><span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span><span>[Æ//00]</span></a></div><nav class="hidden md:flex items-center gap-space-xl" data-active-classes="text-primary border-b border-primary-container"><a aria-current="page" class="font-label-md uppercase transition-colors py-space-xs text-primary border-b border-primary-container" data-path="experience" href="#">Experience</a><a class="font-label-md text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors py-space-xs" data-path="exhibitions" href="#">Exhibitions</a><a class="font-label-md text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors py-space-xs" data-path="computational-archive" href="#">Archive</a><a class="font-label-md text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors py-space-xs" data-path="monograph" href="#">Monograph</a><a class="font-label-md text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors py-space-xs" data-path="colophon" href="#">Colophon</a></nav><div class="flex items-center gap-space-md"><div class="flex items-center bg-surface-container-lowest/80 backdrop-blur-md px-space-md py-space-xs rounded-full gap-space-md"><button aria-label="Theme Concept Switcher" class="flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined text-[16px]">palette</span></button><div class="w-[1px] h-3 bg-outline-variant/40"></div><button aria-label="Spatial Audio Toggle" class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors font-label-micro text-label-micro uppercase" type="button"><span class="material-symbols-outlined text-[16px]">graphic_eq</span><span>48KHz</span></button></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-20 flex-1 relative bg-surface-dim"><div class="flex flex-col w-full relative select-none overflow-hidden">
+<!-- Interactive WebGL/Canvas Generative Core -->
+<div class="fixed inset-0 w-full h-full pointer-events-auto z-0">
+<canvas class="w-full h-full block" id="generative-stage"></canvas>
+<div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-surface-dim via-transparent to-surface-dim/40 opacity-80 transition-opacity duration-1000" id="vignette-overlay"></div>
+<div class="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_center,transparent_0%,rgba(19,19,23,0.85)_100%)]"></div>
+</div>
+<!-- HUD Control Bar: 3 Generative Archetypes -->
+<header class="relative z-30 w-full px-gutter-desktop pt-space-lg flex flex-col items-center">
+<div class="w-full max-w-7xl flex flex-col lg:flex-row items-center justify-between gap-space-md">
+<!-- Live Protocol Badge -->
+<div class="flex items-center gap-space-sm bg-surface-container-lowest/80 backdrop-blur-2xl px-space-md py-space-xs rounded-full shadow-xl">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<span class="font-label-micro text-label-micro uppercase tracking-widest text-primary-container">AUTONOMOUS REALM // LIVE RENDERING</span>
+<span class="text-outline-variant font-label-micro text-label-micro">|</span>
+<span class="font-label-micro text-label-micro text-on-surface-variant font-mono" id="fps-counter">60.0 FPS</span>
+</div>
+<!-- 3-Theme Switcher Glass Strip -->
+<div id="local-theme-switcher" class="flex items-center p-1 bg-surface-container-lowest/90 backdrop-blur-3xl rounded-full shadow-2xl overflow-x-auto max-w-full">
+<button class="theme-btn active group relative px-space-md py-space-xs rounded-full flex items-center gap-space-xs transition-all duration-300 bg-primary-container text-on-primary-container" data-theme="0" type="button">
+<span class="font-label-micro text-label-micro font-bold tracking-widest">01</span>
+<span class="font-label-micro text-label-micro tracking-wider uppercase whitespace-nowrap">Solar Plasma</span>
+</button>
+
+<button class="theme-btn group relative px-space-md py-space-xs rounded-full flex items-center gap-space-xs transition-all duration-300 text-on-surface-variant hover:text-on-surface" data-theme="1" type="button">
+<span class="font-label-micro text-label-micro font-bold tracking-widest">02</span>
+<span class="font-label-micro text-label-micro tracking-wider uppercase whitespace-nowrap">Synth Horizon</span>
+</button>
+<button class="theme-btn group relative px-space-md py-space-xs rounded-full flex items-center gap-space-xs transition-all duration-300 text-on-surface-variant hover:text-on-surface" data-theme="2" type="button">
+<span class="font-label-micro text-label-micro font-bold tracking-widest">03</span>
+<span class="font-label-micro text-label-micro tracking-wider uppercase whitespace-nowrap">Cyber Calligraphy</span>
+</button>
+
+</div>
+<!-- Live Node Telemetry Readout -->
+<div class="hidden xl:flex items-center gap-space-md bg-surface-container-lowest/80 backdrop-blur-2xl px-space-md py-space-xs rounded-full">
+<div class="flex items-center gap-space-xs font-label-micro text-label-micro text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px] text-primary">grain</span>
+<span class="text-on-surface" id="particle-counter">3,840</span>
+<span>NODES</span>
+</div>
+<div class="w-[1px] h-3 bg-surface-container-highest"></div>
+<div class="flex items-center gap-space-xs font-label-micro text-label-micro text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px] text-secondary">explore</span>
+<span class="text-on-surface" id="velocity-tracker">V: 0.00 PX/S</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Monumental Hero Composition -->
+<div class="relative z-20 w-full min-h-[calc(100vh-14rem)] flex flex-col justify-between px-gutter-desktop py-space-xl">
+<!-- Top Sub-Grid / Practice Taxonomy -->
+<div class="w-full flex flex-col md:flex-row md:items-start justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-md">
+<div class="inline-flex items-center gap-space-xs bg-surface-container-high/60 backdrop-blur-xl px-space-md py-space-xs rounded-full w-max shadow-sm">
+<span class="material-symbols-outlined text-primary text-[14px]">terminal</span>
+<span class="font-label-micro text-label-micro uppercase tracking-widest text-primary">SYSTEM ARCHITECT</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-space-sm font-light">
+          Principal Creative Technologist & Generative Systems Director
+        </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Pioneering mathematical dynamics, sensory spatial design, and non-linear synthetic ecosystems across high-fidelity interactive media.
+        </p>
+</div>
+<!-- Right Column: Micro-Cartography & Coordinates -->
+<div class="flex flex-col items-start md:items-end text-left md:text-right gap-space-xs">
+<span class="font-label-micro text-label-micro text-primary-container tracking-widest uppercase">[RESEARCH STATION: KYO//TYO]</span>
+<span class="font-label-micro text-label-micro text-on-surface-variant font-mono">35.6762° N, 139.6503° E</span>
+<div class="mt-space-sm flex items-center gap-space-sm bg-surface-container-lowest/70 backdrop-blur-xl px-space-md py-space-xs rounded-full">
+<span class="font-label-micro text-label-micro text-outline tracking-wider">SPECTRAL MODE:</span>
+<span class="font-label-micro text-label-micro text-primary uppercase font-bold tracking-widest" id="theme-descriptor">SOLAR FLARE VORTEX</span>
+</div>
+</div>
+</div>
+<!-- Monumental Typography Statement -->
+<div class="w-full my-auto py-space-xl flex flex-col items-center justify-center text-center">
+<div class="relative inline-block w-full">
+<!-- Backlit Ambient Aura -->
+<div class="absolute -inset-10 bg-primary-container/10 blur-3xl rounded-full opacity-60 pointer-events-none transition-all duration-700" id="hero-aura"></div>
+<p class="font-label-lg text-label-lg tracking-[0.3em] uppercase text-on-surface-variant mb-space-sm opacity-90">
+          SELECTED CODEX • 2020—2025
+        </p>
+<h1 class="font-display-hero text-display-hero tracking-tighter text-on-surface drop-shadow-2xl relative select-none">
+<span class="bg-gradient-to-b from-white via-on-surface to-on-surface/40 bg-clip-text text-transparent">
+            KAIROS VEX
+          </span>
+</h1>
+</div>
+<!-- Kinetic Manifesto Text -->
+<div class="max-w-2xl mt-space-md text-center">
+<p class="font-body-lg text-body-lg text-on-surface-variant font-light leading-relaxed">
+          Architecting synthetic dimensions, kinetic intelligence, and computational beauty. Translating fluid physics and neural models into high-touch perceptual art.
+        </p>
+</div>
+<!-- Primary Action Gateway -->
+<div class="mt-space-xl flex flex-wrap items-center justify-center gap-space-lg">
+<a class="group relative px-space-xl py-space-md rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-widest font-semibold overflow-hidden transition-all duration-300 hover:scale-105 shadow-xl flex items-center gap-space-sm" data-path="experience" href="#">
+<span>Explore Live Archive</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<button class="group px-space-lg py-space-md rounded-full bg-surface-container-high/80 backdrop-blur-2xl text-on-surface font-label-md text-label-md uppercase tracking-wider flex items-center gap-space-md hover:bg-surface-container-highest transition-all duration-300 shadow-md" id="audio-synthesizer-toggle" type="button">
+<div class="flex items-center gap-[2px] h-3">
+<span class="eq-bar w-[2px] h-2 bg-primary animate-pulse"></span>
+<span class="eq-bar w-[2px] h-3 bg-primary animate-pulse delay-75"></span>
+<span class="eq-bar w-[2px] h-1.5 bg-primary animate-pulse delay-150"></span>
+<span class="eq-bar w-[2px] h-3 bg-primary animate-pulse delay-100"></span>
+</div>
+<span id="audio-label">Ambient Synth: Silent</span>
+</button>
+</div>
+</div>
+<!-- Bottom Matrix: Real-time Telemetry & Micro Indicators -->
+<div class="w-full flex flex-col md:flex-row items-end justify-between gap-space-lg pt-space-lg">
+<!-- Left: Research Metrics Mosaic -->
+<div class="flex items-center gap-space-lg bg-surface-container-lowest/80 backdrop-blur-xl p-space-md rounded-xl shadow-lg">
+<div class="flex flex-col">
+<span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">CALC ENGINE</span>
+<span class="font-label-sm text-on-surface font-mono">RK4 DYNAMICS</span>
+</div>
+<div class="w-[1px] h-8 bg-surface-container-highest"></div>
+<div class="flex flex-col">
+<span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">PRECISION</span>
+<span class="font-label-sm text-primary-container font-mono">64-BIT FLOAT</span>
+</div>
+<div class="w-[1px] h-8 bg-surface-container-highest"></div>
+<div class="flex flex-col">
+<span class="font-label-micro text-label-micro text-outline uppercase tracking-widest">DISPERSION</span>
+<span class="font-label-sm text-secondary font-mono" id="dispersion-readout">0.822 μm</span>
+</div>
+</div>
+<!-- Right: Direct Digital Networks -->
+<div class="flex items-center gap-space-md bg-surface-container-lowest/80 backdrop-blur-xl px-space-lg py-space-sm rounded-full shadow-lg">
+<span class="font-label-micro text-label-micro text-outline uppercase tracking-widest mr-space-xs">INDEX NETWORKS:</span>
+<a class="font-label-micro text-label-micro uppercase text-on-surface-variant hover:text-primary transition-colors tracking-widest" href="https://github.com" rel="noreferrer" target="_blank">GH//LABS</a>
+<span class="text-surface-container-highest">•</span>
+<a class="font-label-micro text-label-micro uppercase text-on-surface-variant hover:text-primary transition-colors tracking-widest" href="https://shadertoy.com" rel="noreferrer" target="_blank">SHADERTOY</a>
+<span class="text-surface-container-highest">•</span>
+<a class="font-label-micro text-label-micro uppercase text-on-surface-variant hover:text-primary transition-colors tracking-widest" href="https://are.na" rel="noreferrer" target="_blank">ARE.NA</a>
+<span class="text-surface-container-highest">•</span>
+<a class="font-label-micro text-label-micro uppercase text-on-surface-variant hover:text-primary transition-colors tracking-widest" href="https://substack.com" rel="noreferrer" target="_blank">SUBSTACK</a>
+</div>
+</div>
+</div>
+</div>
+<script>
+(() => {
+  const canvas = document.getElementById('generative-stage');
+  const ctx = canvas.getContext('2d');
+  
+  // HUD Elements
+  const fpsEl = document.getElementById('fps-counter');
+  const velEl = document.getElementById('velocity-tracker');
+  const nodesEl = document.getElementById('particle-counter');
+  const themeDescEl = document.getElementById('theme-descriptor');
+  const auraEl = document.getElementById('hero-aura');
+  const themeButtons = document.querySelectorAll('.theme-btn');
+  const synthBtn = document.getElementById('audio-synthesizer-toggle');
+  const audioLabel = document.getElementById('audio-label');
+
+  let width = (canvas.width = window.innerWidth);
+  let height = (canvas.height = window.innerHeight);
+
+  let currentTheme = 0; // 0: Solar, 1: Synthwave, 2: Calligraphy
+  
+  // Mouse Dynamics
+  let mouse = { x: width * 0.5, y: height * 0.5, prevX: width * 0.5, prevY: height * 0.5, vx: 0, vy: 0, speed: 0, down: false };
+  let lastTime = performance.now();
+  let frameCount = 0;
+  let fpsTimer = performance.now();
+
+  const THEME_NAMES = [
+    "01 // SOLAR PLASMA VORTEX",
+    "02 // SYNTHWAVE VECTOR HORIZON",
+    "03 // CYBERNETIC CALLIGRAPHY"
+  ];
+
+  const THEME_AURAS = [
+    "rgba(255, 140, 0, 0.18)",
+    "rgba(13, 242, 201, 0.18)",
+    "rgba(222, 183, 255, 0.22)",
+    "rgba(199, 255, 236, 0.25)",
+    "rgba(240, 240, 255, 0.15)"
+  ];
+
+  window.addEventListener('resize', () => {
+    width = canvas.width = window.innerWidth;
+    height = canvas.height = window.innerHeight;
+    initThemeEntities();
+  });
+
+  window.addEventListener('mousemove', (e) => {
+    mouse.x = e.clientX;
+    mouse.y = e.clientY;
+  });
+
+  window.addEventListener('mousedown', () => mouse.down = true);
+  window.addEventListener('mouseup', () => mouse.down = false);
+
+  // -------------------------------------------------------------
+  // THEME ENTITY SYSTEMS
+  // -------------------------------------------------------------
+
+  // Theme 0: Solar Plasma Particles
+  let solarParticles = [];
+  const SOLAR_COUNT = 1600;
+
+  // Theme 1: Synthwave Grid & Starfield
+  let gridOffset = 0;
+  let synthStars = [];
+
+  // Theme 2: Cybernetic Calligraphy Ribbons
+  let strokes = [];
+  const MAX_STROKES = 38;
+
+  function initThemeEntities() {
+    // 0: Solar
+    solarParticles = [];
+    for (let i = 0; i < SOLAR_COUNT; i++) {
+      const angle = Math.random() * Math.PI * 2;
+      const radius = 60 + Math.random() * (Math.min(width, height) * 0.45);
+      solarParticles.push({
+        angle,
+        radius,
+        baseRadius: radius,
+        speed: (0.003 + Math.random() * 0.009) * (Math.random() > 0.5 ? 1 : -1),
+        size: Math.random() * 2.2 + 0.6,
+        temp: Math.random(), // 0: amber, 1: gold/white
+        flareOffset: Math.random() * 100
+      });
+    }
+
+    // 1: Synthwave
+    synthStars = [];
+    for (let i = 0; i < 400; i++) {
+      synthStars.push({
+        x: Math.random() * width,
+        y: Math.random() * height * 0.55,
+        size: Math.random() * 1.5,
+        alpha: Math.random()
+      });
+    }
+
+    // 2: Calligraphy
+    strokes = [];
+    for (let i = 0; i < MAX_STROKES; i++) {
+      const sx = Math.random() * width;
+      const sy = Math.random() * height;
+      strokes.push({
+        points: [{ x: sx, y: sy }],
+        maxPoints: 24 + Math.floor(Math.random() * 32),
+        width: 1.5 + Math.random() * 4.5,
+        color: Math.random() > 0.5 ? '#c7ffec' : '#deb7ff',
+        vx: (Math.random() - 0.5) * 2,
+        vy: (Math.random() - 0.5) * 2,
+        curveSpeed: 0.03 + Math.random() * 0.05,
+        angle: Math.random() * Math.PI * 2
+      });
+    }
+
+
+  }
+
+  initThemeEntities();
+
+  // -------------------------------------------------------------
+  // RENDER MODES
+  // -------------------------------------------------------------
+
+  function renderSolarTheme(t) {
+    // Solar center gravitates towards center with soft mouse lag
+    const coreX = width * 0.5 + (mouse.x - width * 0.5) * 0.12;
+    const coreY = height * 0.5 + (mouse.y - height * 0.5) * 0.12;
+
+    // Background Dark Radiant Void
+    const bgGrad = ctx.createRadialGradient(coreX, coreY, 20, coreX, coreY, Math.max(width, height) * 0.8);
+    bgGrad.addColorStop(0, 'rgba(40, 14, 2, 0.9)');
+    bgGrad.addColorStop(0.3, 'rgba(20, 6, 2, 0.7)');
+    bgGrad.addColorStop(1, 'rgba(10, 8, 12, 1)');
+    ctx.fillStyle = bgGrad;
+    ctx.fillRect(0, 0, width, height);
+
+    // Coronal solar core
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(coreX, coreY, 90, 0, Math.PI * 2);
+    const coreGlow = ctx.createRadialGradient(coreX, coreY, 10, coreX, coreY, 140);
+    coreGlow.addColorStop(0, 'rgba(255, 240, 200, 0.95)');
+    coreGlow.addColorStop(0.3, 'rgba(255, 120, 10, 0.6)');
+    coreGlow.addColorStop(0.7, 'rgba(200, 40, 0, 0.2)');
+    coreGlow.addColorStop(1, 'transparent');
+    ctx.fillStyle = coreGlow;
+    ctx.fill();
+    ctx.restore();
+
+    // Prominence & Coronal loops
+    ctx.lineWidth = 1.2;
+    for (let i = 0; i < 18; i++) {
+      const loopAng = (i / 18) * Math.PI * 2 + t * 0.0003;
+      const reach = 140 + Math.sin(t * 0.002 + i) * 60;
+      const px = coreX + Math.cos(loopAng) * reach;
+      const py = coreY + Math.sin(loopAng) * reach;
+
+      ctx.beginPath();
+      ctx.strokeStyle = `rgba(255, ${80 + i * 8}, 20, ${0.15 + Math.sin(t * 0.003 + i) * 0.08})`;
+      ctx.moveTo(coreX + Math.cos(loopAng - 0.2) * 85, coreY + Math.sin(loopAng - 0.2) * 85);
+      ctx.quadraticCurveTo(px + mouse.vx * 2, py + mouse.vy * 2, coreX + Math.cos(loopAng + 0.2) * 85, coreY + Math.sin(loopAng + 0.2) * 85);
+      ctx.stroke();
+    }
+
+    // Solar particle vortex
+    ctx.save();
+    for (let p of solarParticles) {
+      p.angle += p.speed;
+      
+      // Mouse magnetic wake
+      const dx = mouse.x - (coreX + Math.cos(p.angle) * p.radius);
+      const dy = mouse.y - (coreY + Math.sin(p.angle) * p.radius);
+      const dist = Math.sqrt(dx * dx + dy * dy);
+      
+      if (dist < 180) {
+        const force = (180 - dist) / 180;
+        p.radius += (mouse.speed > 2 ? -force * 2.5 : force * 1.5);
+      } else {
+        p.radius += (p.baseRadius - p.radius) * 0.02;
+      }
+
+      const x = coreX + Math.cos(p.angle) * p.radius;
+      const y = coreY + Math.sin(p.angle) * p.radius;
+
+      ctx.beginPath();
+      ctx.arc(x, y, p.size, 0, Math.PI * 2);
+      ctx.fillStyle = p.temp > 0.6 
+        ? `rgba(255, 230, 160, ${0.6 + p.temp * 0.3})`
+        : `rgba(255, ${Math.floor(100 + p.temp * 100)}, 20, 0.7)`;
+      ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  function renderSynthwave(t) {
+    // Synthwave Dark Horizon Void
+    ctx.fillStyle = '#0a0512';
+    ctx.fillRect(0, 0, width, height);
+
+    const horizonY = height * 0.56;
+
+    // Neon Sun on Horizon
+    const sunRadius = Math.min(width, height) * 0.22;
+    const sunGrad = ctx.createLinearGradient(0, horizonY - sunRadius, 0, horizonY);
+    sunGrad.addColorStop(0, '#ffe57f');
+    sunGrad.addColorStop(0.5, '#ff007f');
+    sunGrad.addColorStop(1, '#7900ff');
+
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(width * 0.5, horizonY, sunRadius, Math.PI, 0, false);
+    ctx.fillStyle = sunGrad;
+    ctx.shadowColor = 'rgba(255, 0, 128, 0.6)';
+    ctx.shadowBlur = 40;
+    ctx.fill();
+    ctx.shadowBlur = 0;
+
+    // Sun horizontal scanline cutouts
+    ctx.fillStyle = '#0a0512';
+    for (let y = horizonY - sunRadius + 20; y < horizonY; y += 14) {
+      const barHeight = Math.max(1.5, ((y - (horizonY - sunRadius)) / sunRadius) * 6);
+      ctx.fillRect(width * 0.5 - sunRadius - 10, y, sunRadius * 2 + 20, barHeight);
+    }
+    ctx.restore();
+
+    // Stars in Upper Atmosphere
+    for (let s of synthStars) {
+      ctx.fillStyle = `rgba(255, 255, 255, ${0.2 + Math.sin(t * 0.002 + s.alpha * 10) * 0.4})`;
+      ctx.fillRect(s.x, s.y, s.size, s.size);
+    }
+
+    // Infinite 3D Perspective Grid
+    gridOffset = (gridOffset + 1.2 + mouse.speed * 0.1) % 40;
+    const vanishingX = width * 0.5 + (mouse.x - width * 0.5) * 0.2;
+
+    ctx.lineWidth = 1;
+    ctx.strokeStyle = 'rgba(222, 183, 255, 0.25)';
+
+    // Vertical Perspective Rays
+    const numRays = 26;
+    for (let i = -numRays; i <= numRays; i++) {
+      const bottomX = vanishingX + (i * width * 0.06);
+      ctx.beginPath();
+      ctx.moveTo(vanishingX, horizonY);
+      ctx.lineTo(bottomX, height);
+      ctx.stroke();
+    }
+
+    // Horizontal Lines receding into perspective
+    for (let d = 0; d < 20; d++) {
+      const z = (d * 30 + gridOffset) % 600;
+      const progress = z / 600;
+      const y = horizonY + Math.pow(progress, 2.2) * (height - horizonY);
+
+      const alpha = Math.min(1, Math.pow(progress, 1.5) * 0.8);
+      ctx.strokeStyle = `rgba(0, 240, 210, ${alpha})`;
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(width, y);
+      ctx.stroke();
+    }
+  }
+
+  function renderCalligraphy(t) {
+    // Dark Liquid Obsidian
+    ctx.fillStyle = 'rgba(14, 14, 18, 0.22)';
+    ctx.fillRect(0, 0, width, height);
+
+    // Spawn strokes along cursor path when mouse moves
+    if (mouse.speed > 0.5 && strokes.length < 90) {
+      strokes.push({
+        points: [{ x: mouse.x, y: mouse.y }],
+        maxPoints: 30 + Math.floor(Math.random() * 20),
+        width: Math.min(12, 1.5 + mouse.speed * 0.4),
+        color: Math.random() > 0.4 ? '#c7ffec' : (Math.random() > 0.5 ? '#0df2c9' : '#deb7ff'),
+        vx: (mouse.x - mouse.prevX) * 0.3 + (Math.random() - 0.5) * 2,
+        vy: (mouse.y - mouse.prevY) * 0.3 + (Math.random() - 0.5) * 2,
+        curveSpeed: 0.04,
+        angle: Math.atan2(mouse.vy, mouse.vx) || 0
+      });
+    }
+
+    for (let i = strokes.length - 1; i >= 0; i--) {
+      const s = strokes[i];
+      const head = s.points[s.points.length - 1];
+
+      // Autonomous ribbon physics
+      s.angle += (Math.random() - 0.5) * 0.3;
+      const nextX = head.x + s.vx + Math.cos(s.angle) * 3;
+      const nextY = head.y + s.vy + Math.sin(s.angle) * 3;
+
+      s.points.push({ x: nextX, y: nextY });
+      if (s.points.length > s.maxPoints) {
+        s.points.shift();
+      }
+
+      if (s.points.length > 2) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(s.points[0].x, s.points[0].y);
+        for (let p = 1; p < s.points.length - 1; p++) {
+          const xc = (s.points[p].x + s.points[p + 1].x) * 0.5;
+          const yc = (s.points[p].y + s.points[p + 1].y) * 0.5;
+          ctx.quadraticCurveTo(s.points[p].x, s.points[p].y, xc, yc);
+        }
+
+        ctx.strokeStyle = s.color;
+        ctx.lineWidth = s.width;
+        ctx.lineCap = 'round';
+        ctx.shadowColor = s.color;
+        ctx.shadowBlur = 12;
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      // Natural stroke decay
+      s.vx *= 0.98;
+      s.vy *= 0.98;
+
+      if (s.points.length <= 2 && strokes.length > MAX_STROKES) {
+        strokes.splice(i, 1);
+      }
+    }
+  }
+
+  // -------------------------------------------------------------
+  // ANIMATION LOOP & TELEMETRY
+  // -------------------------------------------------------------
+
+  function animate(t) {
+    // Cursor kinematics calculation
+    mouse.vx = mouse.x - mouse.prevX;
+    mouse.vy = mouse.y - mouse.prevY;
+    mouse.speed = Math.sqrt(mouse.vx * mouse.vx + mouse.vy * mouse.vy);
+    mouse.prevX = mouse.x;
+    mouse.prevY = mouse.y;
+
+    // Render active theme
+    switch (currentTheme) {
+      case 0: renderSolarTheme(t); break;
+      case 1: renderSynthwave(t); break;
+      case 2: renderCalligraphy(t); break;
+    }
+
+    // Frame Rate & Velocity telemetry updates
+    frameCount++;
+    const now = performance.now();
+    if (now - fpsTimer >= 500) {
+      const currentFPS = ((frameCount * 1000) / (now - fpsTimer)).toFixed(1);
+      fpsEl.textContent = `${currentFPS} FPS`;
+      velEl.textContent = `V: ${(mouse.speed * 20).toFixed(0)} PX/S`;
+      frameCount = 0;
+      fpsTimer = now;
+    }
+
+    requestAnimationFrame(animate);
+  }
+
+  requestAnimationFrame(animate);
+
+  // -------------------------------------------------------------
+  // THEME SWITCHER CONTROLS
+  // -------------------------------------------------------------
+
+  themeButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      themeButtons.forEach(b => {
+        b.classList.remove('bg-primary-container', 'text-on-primary-container');
+        b.classList.add('text-on-surface-variant');
+      });
+      btn.classList.add('bg-primary-container', 'text-on-primary-container');
+      btn.classList.remove('text-on-surface-variant');
+
+      currentTheme = parseInt(btn.getAttribute('data-theme'), 10);
+      themeDescEl.textContent = THEME_NAMES[currentTheme];
+      auraEl.style.backgroundColor = THEME_AURAS[currentTheme];
+
+      // Node count display mapping
+      const counts = [SOLAR_COUNT, 400 + 52, MAX_STROKES * 30];
+      nodesEl.textContent = counts[currentTheme].toLocaleString();
+
+      // Clear canvas before transition
+      ctx.clearRect(0, 0, width, height);
+    });
+  });
+
+  // -------------------------------------------------------------
+  // PROCEDURAL AMBIENT AUDIO SYNTHESIZER (Web Audio API)
+  // -------------------------------------------------------------
+  let audioCtx = null;
+  let osc1 = null;
+  let osc2 = null;
+  let masterGain = null;
+  let isPlaying = false;
+
+  synthBtn.addEventListener('click', () => {
+    if (!audioCtx) {
+      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    }
+
+    if (!isPlaying) {
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+
+      masterGain = audioCtx.createGain();
+      masterGain.gain.setValueAtTime(0.08, audioCtx.currentTime);
+      masterGain.connect(audioCtx.destination);
+
+      osc1 = audioCtx.createOscillator();
+      osc2 = audioCtx.createOscillator();
+
+      osc1.type = 'sine';
+      osc2.type = 'triangle';
+
+      osc1.frequency.setValueAtTime(110, audioCtx.currentTime); // A2
+      osc2.frequency.setValueAtTime(164.81, audioCtx.currentTime); // E3
+
+      osc1.connect(masterGain);
+      osc2.connect(masterGain);
+
+      osc1.start();
+      osc2.start();
+
+      isPlaying = true;
+      audioLabel.textContent = 'Ambient Synth: Active';
+      synthBtn.classList.add('text-primary');
+    } else {
+      masterGain.gain.setTargetAtTime(0, audioCtx.currentTime, 0.1);
+      setTimeout(() => {
+        if (osc1) { osc1.stop(); osc1.disconnect(); }
+        if (osc2) { osc2.stop(); osc2.disconnect(); }
+        isPlaying = false;
+        audioLabel.textContent = 'Ambient Synth: Silent';
+        synthBtn.classList.remove('text-primary');
+      }, 150);
+    }
+  });
+})();
+</script></main><footer class="w-full z-40 bg-surface-container-lowest/90 backdrop-blur-xl"><div class="w-full px-gutter-desktop mx-auto py-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm"><div class="flex items-center gap-space-lg"><span class="font-label-micro text-label-micro uppercase text-on-surface-variant tracking-widest">[LATENCY: 12ms]</span><span class="font-label-micro text-label-micro uppercase text-on-surface-variant tracking-widest hidden sm:inline-block">[SYSTEM: SPATIAL CANVAS V4.2]</span><span class="font-label-micro text-label-micro uppercase text-primary-container tracking-widest">[WEBGL: ACTIVE]</span></div><div class="font-label-micro text-label-micro uppercase text-outline tracking-widest text-center">© 2025 COMPUTATIONAL ART LAB — ALL REPOSITORIES INDEXED</div><div class="flex items-center gap-space-md"><a class="font-label-micro text-label-micro uppercase text-on-surface-variant hover:text-on-surface transition-colors tracking-widest" data-path="monograph" href="#">INDEX PROTOCOL</a><span class="text-outline-variant font-label-micro text-label-micro">/</span><a class="font-label-micro text-label-micro uppercase text-on-surface-variant hover:text-on-surface transition-colors tracking-widest" data-path="colophon" href="#">METRICS</a></div></div></footer><script>
+if(new URLSearchParams(location.search).has('embed')){
+  const selectedTheme=Number(new URLSearchParams(location.search).get('theme')||0);
+  requestAnimationFrame(()=>document.querySelectorAll('[data-theme]').item(selectedTheme)?.click());
+}
+</script>
+</body></html>
