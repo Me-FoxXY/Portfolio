@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@100..900&family=Metrophobic:wght@100..900&family=Space+Mono:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverse-surface": "#e4e1e8", "secondary-fixed-dim": "#deb7ff", "tertiary": "#fff0f0", "secondary-fixed": "#f1dbff", "surface": "#131317", "on-primary-fixed": "#002019", "on-secondary-fixed": "#2d0050", "on-error": "#690005", "surface-tint": "#00e0b9", "background": "#131317", "primary-fixed": "#31fed4", "primary": "#c7ffec", "primary-container": "#0df2c9", "surface-container": "#1f1f24", "on-surface-variant": "#b9cac3", "tertiary-fixed": "#ffdadb", "tertiary-fixed-dim": "#ffb2b8", "outline": "#84948e", "on-error-container": "#ffdad6", "inverse-on-surface": "#303035", "surface-bright": "#39393e", "inverse-primary": "#006b58", "surface-container-highest": "#353439", "on-surface": "#e4e1e8", "on-secondary-container": "#d4a5ff", "on-primary-fixed-variant": "#005142", "on-tertiary": "#67001d", "secondary-container": "#6b13af", "error-container": "#93000a", "surface-container-high": "#2a292e", "on-secondary": "#4a007f", "surface-dim": "#131317", "primary-fixed-dim": "#00e0b9", "outline-variant": "#3a4a45", "tertiary-container": "#ffcacd", "secondary": "#deb7ff", "on-tertiary-fixed-variant": "#91002d", "on-primary": "#00382d", "surface-container-lowest": "#0e0e12", "error": "#ffb4ab", "on-primary-container": "#006a56", "on-tertiary-fixed": "#40000f", "on-tertiary-container": "#bc003c", "on-secondary-fixed-variant": "#680eac", "surface-container-low": "#1b1b20", "on-background": "#e4e1e8", "surface-variant": "#353439" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter": "1.5rem", "space-md": "1rem", "space-sm": "0.5rem", "space-lg": "2rem", "space-xl": "3.5rem", "space-xs": "0.25rem", "margin-desktop": "4rem", "space-2xl": "6rem", "gutter-desktop": "3rem", "margin": "1.25rem" }, "fontFamily": { "body-md": ["Metrophobic"], "display-hero-mobile": ["Bodoni Moda"], "display-hero": ["Bodoni Moda"], "headline-sm": ["Metrophobic"], "body-lg": ["Metrophobic"], "headline-md": ["Metrophobic"], "label-md": ["Space Mono"], "body-sm": ["Metrophobic"], "headline-lg-mobile": ["Bodoni Moda"], "label-lg": ["Space Mono"], "label-micro": ["Space Mono"], "headline-lg": ["Bodoni Moda"] }, "fontSize": { "body-md": ["15px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "400" }], "display-hero-mobile": ["52px", { "lineHeight": "54px", "letterSpacing": "-0.03em", "fontWeight": "400" }], "display-hero": ["112px", { "lineHeight": "104px", "letterSpacing": "-0.04em", "fontWeight": "400" }], "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0.02em", "fontWeight": "400" }], "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "400" }], "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "label-md": ["11px", { "lineHeight": "16px", "letterSpacing": "0.14em", "fontWeight": "400" }], "body-sm": ["13px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "400" }], "headline-lg-mobile": ["36px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "400" }], "label-micro": ["9px", { "lineHeight": "12px", "letterSpacing": "0.22em", "fontWeight": "400" }], "headline-lg": ["64px", { "lineHeight": "68px", "letterSpacing": "-0.02em", "fontWeight": "400" }] } } } };</script><script>const introQuery=new URLSearchParams(location.search);if(introQuery.has('embed'))document.documentElement.classList.add('embed-mode');if(introQuery.has('effect')){const effectStyle=document.createElement('style');effectStyle.dataset.portfolioIntroLayer='true';effectStyle.textContent='html,body{width:100%!important;height:100%!important;min-height:0!important;margin:0!important;overflow:hidden!important;background:transparent!important}body *{visibility:hidden!important}body canvas{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;display:block!important;visibility:visible!important;background:transparent!important;pointer-events:none!important}';document.head.append(effectStyle)}</script>
+<style>
+html.embed-mode,html.embed-mode body{overflow:hidden!important}
+html.embed-mode body>header{display:none!important}
+html.embed-mode main{padding-top:0!important;min-height:100vh!important}
+html.embed-mode #local-theme-switcher{display:none!important}
+</style>
+</head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/40 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pointer-events-auto"><div class="h-20 w-full px-margin md:px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm group" data-path="index" href="#"><div class="w-8 h-8 rounded bg-surface-container-high flex items-center justify-center transition-colors group-hover:bg-primary-container"><span class="font-label-md text-label-md text-on-surface group-hover:text-on-primary-container font-bold tracking-widest">◈</span></div><span class="font-label-micro text-label-micro uppercase text-on-surface-variant tracking-[0.2em] hidden sm:inline-block">SYNTAX // v4.2</span></a><div class="hidden lg:flex items-center gap-space-sm pl-space-sm"><div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container-lowest"><span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span><span class="font-label-micro text-label-micro uppercase text-on-surface-variant">SIMULATION : ACTIVE</span></div><span class="font-label-micro text-label-micro text-on-surface-variant/40">60.0 FPS</span></div></div><nav class="flex items-center gap-space-md md:gap-space-lg" data-active-classes="text-primary font-bold"><a aria-current="page" class="uppercase tracking-wider transition-colors text-primary font-bold" data-path="index" href="#">Index</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="repositories" href="#">Repositories</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="manifesto" href="#">Manifesto</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="inquiry" href="#">Inquiry</a></nav><div class="flex items-center gap-space-md"><button class="flex items-center justify-center w-8 h-8 rounded bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Audio Reactive State" type="button"><span class="material-symbols-outlined text-[16px]">graphic_eq</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-5rem)]"><div class="flex flex-col w-full relative select-none overflow-hidden">
+<!-- Interactive Generative Canvas Engine -->
+<div class="fixed inset-0 w-full h-full pointer-events-auto z-0">
+<canvas class="w-full h-full block bg-surface-container-lowest" id="generative-core"></canvas>
+</div>
+<!-- Radial Vignette Overlay for Depth Isolation -->
+<div class="fixed inset-0 pointer-events-none z-10 bg-[radial-gradient(ellipse_at_center,transparent_20%,rgba(14,14,18,0.7)_70%,rgba(14,14,18,0.96)_100%)]"></div>
+<!-- Main Viewport Interface Matrix -->
+<div class="relative z-20 flex flex-col justify-between min-h-[calc(100vh-5rem)] px-margin md:px-margin-desktop py-space-lg pointer-events-none">
+<!-- Top Floating Switcher Bar & Realtime Telemetry HUD -->
+<div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-md w-full">
+<!-- Theme Switcher Floating Console -->
+<div id="local-theme-switcher" class="pointer-events-auto bg-surface-container/70 backdrop-blur-2xl rounded-full p-1.5 flex items-center gap-1 shadow-2xl transition-all duration-500">
+<button class="theme-switch-btn group relative px-space-md py-space-xs rounded-full bg-primary-container text-on-primary-container font-label-micro text-label-micro uppercase tracking-widest transition-all duration-300" data-theme-index="0" type="button">
+<span class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-current animate-ping opacity-75"></span>
+<span>01 Superposition</span>
+</span>
+</button>
+
+<button class="theme-switch-btn group relative px-space-md py-space-xs rounded-full bg-transparent hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-micro text-label-micro uppercase tracking-widest transition-all duration-300" data-theme-index="1" type="button">
+<span>02 Mycelium</span>
+</button>
+<button class="theme-switch-btn group relative px-space-md py-space-xs rounded-full bg-transparent hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-micro text-label-micro uppercase tracking-widest transition-all duration-300" data-theme-index="2" type="button">
+<span>03 Mercury</span>
+</button>
+<button class="theme-switch-btn group relative px-space-md py-space-xs rounded-full bg-transparent hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-micro text-label-micro uppercase tracking-widest transition-all duration-300" data-theme-index="3" type="button">
+<span>04 Kanji Rain</span>
+</button>
+</div>
+<!-- Realtime Telemetry Cluster -->
+<div class="pointer-events-auto hidden sm:flex items-center gap-space-sm bg-surface-container-lowest/80 backdrop-blur-xl px-space-md py-space-xs rounded-full shadow-lg">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[13px] text-primary-container">sensors</span>
+<span class="font-label-micro text-label-micro text-on-surface-variant uppercase tracking-wider">HUD:</span>
+</div>
+<div class="flex items-center gap-3 font-label-micro text-label-micro text-on-surface">
+<span>FPS: <span class="text-primary-container font-mono" id="hud-fps">60.0</span></span>
+<span class="text-on-surface-variant/30">|</span>
+<span>PTR: <span class="text-primary-container font-mono" id="hud-coords">X:000 Y:000</span></span>
+<span class="text-on-surface-variant/30">|</span>
+<span>NODES: <span class="text-primary-container font-mono" id="hud-nodes">1,024</span></span>
+<span class="text-on-surface-variant/30">|</span>
+<div class="flex items-center gap-1.5">
+<span class="text-on-surface-variant">ENTROPY:</span>
+<div class="w-12 h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-primary-container transition-all duration-300 w-3/5" id="hud-entropy-bar"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Monumental Typography & Dynamic Narrative Center -->
+<div class="my-auto py-space-xl flex flex-col items-start max-w-6xl">
+<!-- Coordinate Tagline & Status Pill -->
+<div class="flex flex-wrap items-center gap-space-md mb-space-md">
+<div class="flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-surface-container-high/60 backdrop-blur-md">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse" id="theme-tag-dot"></span>
+<span class="font-label-micro text-label-micro uppercase tracking-[0.25em] text-on-surface" id="theme-tag-label">MODE 01 // QUANTUM PROBABILITY</span>
+</div>
+<span class="font-label-micro text-label-micro text-on-surface-variant uppercase tracking-widest hidden md:inline">
+          LATENT FIELD SIMULATION : ACTIVE
+        </span>
+</div>
+<!-- Monumental Display Serifs with Dual Tone Inversion -->
+<div class="relative group select-none">
+<h1 class="font-display-hero text-display-hero text-on-surface tracking-tighter leading-none transition-all duration-700 hover:text-primary-container" id="hero-title">
+          VALENTIN VEX
+        </h1>
+<div class="font-label-micro text-label-micro tracking-[0.35em] text-primary-container uppercase mt-space-xs">
+          [ ARCHITECTURAL LOGIC // COMPUTATIONAL SCENOGRAPHY ]
+        </div>
+</div>
+<!-- Fluid Manifestos and Subtitle Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-end mt-space-lg w-full">
+<div class="md:col-span-7 flex flex-col gap-space-xs">
+<p class="font-label-lg text-label-lg uppercase tracking-wider text-secondary" id="hero-discipline">
+            Quantum Systems Engineer & Algorithmic Artist
+          </p>
+<p class="font-headline-sm text-headline-sm text-on-surface font-light leading-relaxed max-w-2xl transition-all duration-500" id="hero-manifesto">
+            "Collapsing infinite mathematical states into definitive digital artifacts through spectral spatial computation."
+          </p>
+</div>
+<!-- Magnetic Call-to-Actions & Micro Navigation -->
+<div class="md:col-span-5 flex flex-wrap md:flex-col lg:flex-row items-start md:items-end lg:items-center justify-end gap-space-md pointer-events-auto">
+<a class="group relative px-space-lg py-space-sm rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-widest font-semibold flex items-center gap-2 shadow-xl hover:scale-105 active:scale-95 transition-transform duration-200" href="#">
+<span>Enter Exhibition</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">north_east</span>
+</a>
+<a class="px-space-md py-space-sm rounded-full bg-surface-container/60 hover:bg-surface-container text-on-surface hover:text-primary font-label-md text-label-md uppercase tracking-wider transition-colors duration-200 backdrop-blur-md flex items-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+<span>Initialize Dialogue</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Bottom Spatial HUD & Harmonic Frequency Console -->
+<div class="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-space-lg w-full pt-space-md">
+<!-- Audio Reactive Visualizer Ribbon -->
+<div class="pointer-events-auto flex items-center gap-space-md bg-surface-container-lowest/80 backdrop-blur-xl px-space-md py-space-xs rounded-full shadow-lg">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary-container">equalizer</span>
+<span class="font-label-micro text-label-micro uppercase text-on-surface-variant tracking-wider">SPECTRAL FREQ:</span>
+</div>
+<div class="flex items-end gap-1 h-4 w-28 py-0.5" id="audio-viz-bars">
+<div class="w-1 bg-primary-container/80 rounded-full h-2 transition-all duration-150"></div>
+<div class="w-1 bg-primary-container/80 rounded-full h-3 transition-all duration-150"></div>
+<div class="w-1 bg-primary-container/80 rounded-full h-1 transition-all duration-150"></div>
+<div class="w-1 bg-primary-container/80 rounded-full h-4 transition-all duration-150"></div>
+<div class="w-1 bg-primary-container/80 rounded-full h-2.5 transition-all duration-150"></div>
+<div class="w-1 bg-primary-container/80 rounded-full h-1.5 transition-all duration-150"></div>
+<div class="w-1 bg-primary-container/80 rounded-full h-3.5 transition-all duration-150"></div>
+<div class="w-1 bg-primary-container/80 rounded-full h-2 transition-all duration-150"></div>
+</div>
+<span class="font-label-micro text-label-micro text-on-surface-variant font-mono">432.09 HZ</span>
+</div>
+<!-- Interactive Canvas Controller Pad -->
+<div class="pointer-events-auto flex items-center gap-space-xs bg-surface-container-high/70 backdrop-blur-xl p-1 rounded-full shadow-xl">
+<button class="w-8 h-8 rounded-full bg-surface-container hover:bg-primary-container text-on-surface-variant hover:text-on-primary-container flex items-center justify-center transition-colors" id="ctrl-disperse" title="Quantum Pulse Impulse" type="button">
+<span class="material-symbols-outlined text-[15px]">flare</span>
+</button>
+<button class="w-8 h-8 rounded-full bg-surface-container hover:bg-primary-container text-on-surface-variant hover:text-on-primary-container flex items-center justify-center transition-colors" id="ctrl-invert" title="Invert Spectral Polarity" type="button">
+<span class="material-symbols-outlined text-[15px]">contrast</span>
+</button>
+<button class="w-8 h-8 rounded-full bg-surface-container hover:bg-primary-container text-on-surface-variant hover:text-on-primary-container flex items-center justify-center transition-colors" id="ctrl-density" title="Toggle High Density Grid" type="button">
+<span class="material-symbols-outlined text-[15px]">grid_4x4</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Generative Logic Engine Script -->
+<script>
+    (function() {
+      const canvas = document.getElementById('generative-core');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      // System Telemetry References
+      const hudFps = document.getElementById('hud-fps');
+      const hudCoords = document.getElementById('hud-coords');
+      const hudNodes = document.getElementById('hud-nodes');
+      const hudEntropyBar = document.getElementById('hud-entropy-bar');
+      const audioBars = document.getElementById('audio-viz-bars')?.children;
+
+      // Narrative HUD References
+      const themeTagDot = document.getElementById('theme-tag-dot');
+      const themeTagLabel = document.getElementById('theme-tag-label');
+      const heroTitle = document.getElementById('hero-title');
+      const heroDiscipline = document.getElementById('hero-discipline');
+      const heroManifesto = document.getElementById('hero-manifesto');
+      const themeButtons = document.querySelectorAll('.theme-switch-btn');
+
+      let width = (canvas.width = window.innerWidth);
+      let height = (canvas.height = window.innerHeight);
+
+      // Simulation States & Parameters
+      let currentTheme = 0;
+      let mouse = { x: width / 2, y: height / 2, targetX: width / 2, targetY: height / 2, down: false, radius: 180 };
+      let lastTime = performance.now();
+      let frameCount = 0;
+      let fpsTimer = 0;
+      let time = 0;
+      let inverted = false;
+
+      // Theme Definitions Dataset
+      const themes = [
+        {
+          tag: "MODE 01 // QUANTUM PROBABILITY",
+          name: "VALENTIN VEX",
+          discipline: "Quantum Systems Engineer & Algorithmic Artist",
+          manifesto: "Collapsing infinite mathematical states into definitive digital artifacts through spectral spatial computation.",
+          particleCount: 1024,
+          primaryColor: "#0df2c9",
+          secondaryColor: "#deb7ff"
+        },
+        {
+          tag: "MODE 02 // BIOLUMINESCENT MYCELIUM",
+          name: "HYPHAE PROTOCOL",
+          discipline: "Synthetic Biologist & Generative Ecologist",
+          manifesto: "Cultivating self-organizing organic architectures across digital substrates using living fungal logic.",
+          particleCount: 880,
+          primaryColor: "#0df2c9",
+          secondaryColor: "#31fed4"
+        },
+        {
+          tag: "MODE 03 // HYPER-FLUID MERCURY TORUS",
+          name: "MÖBIUS HYDRO",
+          discipline: "Computational Fluid Physicist & Shader Sculptor",
+          manifesto: "Forging viscous tactile interfaces from raw computational physics and non-Euclidean fluid manifolds.",
+          particleCount: 720,
+          primaryColor: "#c7ffec",
+          secondaryColor: "#84948e"
+        },
+        {
+          tag: "MODE 04 // KINETIC ASCII KANJI MATRIX",
+          name: "NEO SEMIOTICS",
+          discipline: "Radical Typographer & Machine Code Semiotician",
+          manifesto: "Deconstructing typographic semiotics into kinetic machine code and self-assembling glyph rain.",
+          particleCount: 1400,
+          primaryColor: "#31fed4",
+          secondaryColor: "#deb7ff"
+        }
+      ];
+
+      // Resize Listener
+      window.addEventListener('resize', () => {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      });
+
+      // Mouse Dynamics
+      window.addEventListener('mousemove', (e) => {
+        mouse.targetX = e.clientX;
+        mouse.targetY = e.clientY;
+      });
+
+      window.addEventListener('mousedown', () => {
+        mouse.down = true;
+        pulseWave();
+      });
+
+      window.addEventListener('mouseup', () => {
+        mouse.down = false;
+      });
+
+      // Theme 01 Particles (Superposition)
+      const qParticles = [];
+      function initQuantum() {
+        qParticles.length = 0;
+        for (let i = 0; i < 900; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const dist = Math.random() * (Math.min(width, height) * 0.42);
+          qParticles.push({
+            x: width / 2 + Math.cos(angle) * dist,
+            y: height / 2 + Math.sin(angle) * dist,
+            baseAngle: angle,
+            dist: dist,
+            speed: 0.002 + Math.random() * 0.008,
+            orbitalRadius: 15 + Math.random() * 40,
+            phase: Math.random() * Math.PI * 2,
+            size: 0.8 + Math.random() * 2,
+            color: Math.random() > 0.4 ? '#0df2c9' : '#deb7ff'
+          });
+        }
+      }
+
+      // Theme 02 Mycelium Nodes
+      const myceliumNodes = [];
+      function initMycelium() {
+        myceliumNodes.length = 0;
+        const count = 180;
+        for (let i = 0; i < count; i++) {
+          myceliumNodes.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            vx: (Math.random() - 0.5) * 0.8,
+            vy: (Math.random() - 0.5) * 0.8,
+            pulse: Math.random() * Math.PI * 2,
+            connections: []
+          });
+        }
+      }
+
+      // Theme 03 Mercury Springs
+      const mercuryPoints = [];
+      const torusCount = 64;
+      function initMercury() {
+        mercuryPoints.length = 0;
+        for (let i = 0; i < torusCount; i++) {
+          mercuryPoints.push({
+            baseR: Math.min(width, height) * 0.26,
+            currentR: Math.min(width, height) * 0.26,
+            velocity: 0,
+            angle: (i / torusCount) * Math.PI * 2
+          });
+        }
+      }
+
+      // Theme 04 ASCII Kanji Matrix
+      const kanjiGlyphs = ['0', '1', 'Ξ', 'Ψ', 'Ω', '◈', '◇', '永', '零', '虚', '数', '界', '光', '影', 'λ', '∫', '∇', '✦'];
+      const matrixDrops = [];
+      function initKanji() {
+        matrixDrops.length = 0;
+        const columns = Math.floor(width / 24);
+        for (let i = 0; i < columns; i++) {
+          matrixDrops.push({
+            x: i * 24,
+            y: Math.random() * height,
+            speed: 2 + Math.random() * 5,
+            chars: Array.from({ length: 14 }, () => kanjiGlyphs[Math.floor(Math.random() * kanjiGlyphs.length)])
+          });
+        }
+      }
+
+      // Initial Setup
+      initQuantum();
+      initMycelium();
+      initMercury();
+      initKanji();
+
+      function pulseWave() {
+        if (currentTheme === 0) {
+          qParticles.forEach(p => {
+            const dx = p.x - mouse.x;
+            const dy = p.y - mouse.y;
+            const d = Math.sqrt(dx * dx + dy * dy);
+            if (d < 300) {
+              p.x += (dx / (d + 1)) * 120;
+              p.y += (dy / (d + 1)) * 120;
+            }
+          });
+        } else if (currentTheme === 2) {
+          mercuryPoints.forEach(p => {
+            p.velocity += (Math.random() - 0.5) * 28;
+          });
+        }
+      }
+
+      // Switch Theme Handlers
+      function activateTheme(idx) {
+        currentTheme = parseInt(idx, 10);
+        const data = themes[currentTheme];
+
+        // Button states
+        themeButtons.forEach((btn, i) => {
+          if (i === currentTheme) {
+            btn.className = "theme-switch-btn group relative px-space-md py-space-xs rounded-full bg-primary-container text-on-primary-container font-label-micro text-label-micro uppercase tracking-widest transition-all duration-300";
+            btn.innerHTML = `<span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-current animate-ping opacity-75"></span><span>${btn.innerText.trim()}</span></span>`;
+          } else {
+            btn.className = "theme-switch-btn group relative px-space-md py-space-xs rounded-full bg-transparent hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-micro text-label-micro uppercase tracking-widest transition-all duration-300";
+            btn.innerHTML = `<span>${btn.innerText.trim()}</span>`;
+          }
+        });
+
+        // Update Central Titles with smooth transitions
+        if (heroTitle) {
+          heroTitle.style.opacity = '0';
+          heroManifesto.style.opacity = '0';
+          setTimeout(() => {
+            themeTagLabel.innerText = data.tag;
+            heroTitle.innerText = data.name;
+            heroDiscipline.innerText = data.discipline;
+            heroManifesto.innerText = `"${data.manifesto}"`;
+            heroTitle.style.opacity = '1';
+            heroManifesto.style.opacity = '1';
+          }, 200);
+        }
+
+        if (hudNodes) hudNodes.innerText = data.particleCount.toLocaleString();
+      }
+
+      themeButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          activateTheme(btn.dataset.themeIndex);
+        });
+      });
+
+      // Interactive Control Pad
+      document.getElementById('ctrl-disperse')?.addEventListener('click', () => {
+        pulseWave();
+      });
+
+      document.getElementById('ctrl-invert')?.addEventListener('click', () => {
+        inverted = !inverted;
+      });
+
+      document.getElementById('ctrl-density')?.addEventListener('click', () => {
+        initQuantum();
+        initKanji();
+      });
+
+      // Simulation Loop
+      function render(timestamp) {
+        time += 0.016;
+        frameCount++;
+
+        // Smooth Mouse Lerp
+        mouse.x += (mouse.targetX - mouse.x) * 0.08;
+        mouse.y += (mouse.targetY - mouse.y) * 0.08;
+
+        // FPS & Telemetry
+        if (timestamp - fpsTimer > 500) {
+          const fps = Math.round((frameCount * 1000) / (timestamp - fpsTimer));
+          if (hudFps) hudFps.innerText = fps.toFixed(1);
+          if (hudCoords) hudCoords.innerText = `X:${Math.round(mouse.x).toString().padStart(3, '0')} Y:${Math.round(mouse.y).toString().padStart(3, '0')}`;
+          if (hudEntropyBar) {
+            const ent = 40 + Math.sin(time * 3) * 35;
+            hudEntropyBar.style.width = `${ent}%`;
+          }
+          frameCount = 0;
+          fpsTimer = timestamp;
+        }
+
+        // Animate Audio Visualizer
+        if (audioBars) {
+          for (let i = 0; i < audioBars.length; i++) {
+            const h = 4 + Math.abs(Math.sin(time * 4 + i * 0.8)) * 12;
+            audioBars[i].style.height = `${h}px`;
+          }
+        }
+
+        // Clear Canvas with trailing persistence
+        ctx.fillStyle = inverted ? 'rgba(230, 230, 236, 0.22)' : 'rgba(14, 14, 18, 0.24)';
+        ctx.fillRect(0, 0, width, height);
+
+        // Render Current Active Theme
+        switch (currentTheme) {
+          case 0:
+            renderQuantum();
+            break;
+          case 1:
+            renderMycelium();
+            break;
+          case 2:
+            renderMercury();
+            break;
+          case 3:
+            renderKanji();
+            break;
+        }
+
+        requestAnimationFrame(render);
+      }
+
+      // THEME 01: QUANTUM SUPERPOSITION
+      function renderQuantum() {
+        const cx = width / 2;
+        const cy = height / 2;
+
+        // Interference Orbit Rings
+        ctx.lineWidth = 0.5;
+        for (let r = 100; r < Math.min(width, height) * 0.45; r += 70) {
+          ctx.strokeStyle = `rgba(13, 242, 201, ${0.05 + Math.sin(time + r) * 0.03})`;
+          ctx.beginPath();
+          ctx.ellipse(cx, cy, r, r * 0.6, time * 0.1, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+
+        // Probability Particles
+        for (let i = 0; i < qParticles.length; i++) {
+          const p = qParticles[i];
+          p.baseAngle += p.speed;
+          const wobble = Math.sin(time * 2 + p.phase) * p.orbitalRadius;
+          const targetX = cx + Math.cos(p.baseAngle) * (p.dist + wobble);
+          const targetY = cy + Math.sin(p.baseAngle) * (p.dist * 0.65 + wobble);
+
+          // Cursor interactive wave collision
+          const dx = mouse.x - p.x;
+          const dy = mouse.y - p.y;
+          const distMouse = Math.sqrt(dx * dx + dy * dy);
+
+          if (distMouse < mouse.radius) {
+            const force = (1 - distMouse / mouse.radius) * 35;
+            p.x += (targetX - p.x) * 0.04 - (dx / distMouse) * force;
+            p.y += (targetY - p.y) * 0.04 - (dy / distMouse) * force;
+          } else {
+            p.x += (targetX - p.x) * 0.05;
+            p.y += (targetY - p.y) * 0.05;
+          }
+
+          ctx.fillStyle = p.color;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Rare quantum thread entanglement
+          if (i % 28 === 0 && i < qParticles.length - 1) {
+            ctx.strokeStyle = 'rgba(222, 183, 255, 0.15)';
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(qParticles[i + 1].x, qParticles[i + 1].y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      // THEME 02: BIOLUMINESCENT MYCELIUM
+      function renderMycelium() {
+        for (let i = 0; i < myceliumNodes.length; i++) {
+          const n = myceliumNodes[i];
+          n.x += n.vx;
+          n.y += n.vy;
+
+          if (n.x < 0 || n.x > width) n.vx *= -1;
+          if (n.y < 0 || n.y > height) n.vy *= -1;
+
+          // Cursor Attraction Pulse
+          const dx = mouse.x - n.x;
+          const dy = mouse.y - n.y;
+          const distM = Math.sqrt(dx * dx + dy * dy);
+          if (distM < 250) {
+            n.x += (dx / distM) * 1.2;
+            n.y += (dy / distM) * 1.2;
+          }
+
+          n.pulse += 0.04;
+          const glow = 0.3 + Math.sin(n.pulse) * 0.3;
+
+          // Connect Neighbors
+          for (let j = i + 1; j < myceliumNodes.length; j++) {
+            const n2 = myceliumNodes[j];
+            const d = Math.hypot(n.x - n2.x, n.y - n2.y);
+            if (d < 110) {
+              ctx.strokeStyle = `rgba(13, 242, 201, ${(1 - d / 110) * 0.35})`;
+              ctx.lineWidth = (1 - d / 110) * 1.5;
+              ctx.beginPath();
+              ctx.moveTo(n.x, n.y);
+              ctx.lineTo(n2.x, n2.y);
+              ctx.stroke();
+            }
+          }
+
+          // Node Seed
+          ctx.fillStyle = glow > 0.4 ? '#0df2c9' : '#31fed4';
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, 2 + glow * 2, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+
+      // THEME 03: HYPER-FLUID MERCURY TORUS
+      function renderMercury() {
+        const cx = width / 2;
+        const cy = height / 2;
+
+        ctx.save();
+        ctx.translate(cx, cy);
+
+        // Fluid Möbius Contour Physics
+        for (let i = 0; i < mercuryPoints.length; i++) {
+          const p = mercuryPoints[i];
+          const angle = p.angle + time * 0.4;
+          const targetR = p.baseR + Math.sin(angle * 3 + time * 3) * 22;
+
+          // Cursor deformation
+          const px = Math.cos(angle) * p.currentR;
+          const py = Math.sin(angle) * p.currentR;
+          const mdx = (mouse.x - cx) - px;
+          const mdy = (mouse.y - cy) - py;
+          const mdist = Math.sqrt(mdx * mdx + mdy * mdy);
+
+          if (mdist < 140) {
+            p.velocity += (140 - mdist) * 0.15;
+          }
+
+          p.velocity += (targetR - p.currentR) * 0.08;
+          p.velocity *= 0.88;
+          p.currentR += p.velocity;
+        }
+
+        // Draw Liquid Mercury Torus
+        ctx.beginPath();
+        for (let i = 0; i < mercuryPoints.length; i++) {
+          const p = mercuryPoints[i];
+          const angle = p.angle + time * 0.4;
+          const x = Math.cos(angle) * p.currentR;
+          const y = Math.sin(angle) * p.currentR;
+          if (i === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        }
+        ctx.closePath();
+
+        // Metallic Fluid Specular Gradient
+        const grad = ctx.createLinearGradient(-200, -200, 200, 200);
+        grad.addColorStop(0, 'rgba(255, 255, 255, 0.85)');
+        grad.addColorStop(0.3, 'rgba(199, 255, 236, 0.4)');
+        grad.addColorStop(0.6, 'rgba(53, 52, 57, 0.6)');
+        grad.addColorStop(1, 'rgba(13, 242, 201, 0.5)');
+
+        ctx.fillStyle = grad;
+        ctx.fill();
+
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.8)';
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        ctx.restore();
+      }
+
+      // THEME 04: KINETIC ASCII KANJI MATRIX
+      function renderKanji() {
+        ctx.font = '13px "Space Mono", monospace';
+        for (let i = 0; i < matrixDrops.length; i++) {
+          const drop = matrixDrops[i];
+          drop.y += drop.speed;
+          if (drop.y > height + 200) {
+            drop.y = -50;
+            drop.speed = 2 + Math.random() * 5;
+          }
+
+          // Cursor Scatter Effect
+          const dx = mouse.x - drop.x;
+          const dy = mouse.y - drop.y;
+          const d = Math.sqrt(dx * dx + dy * dy);
+          let offsetX = 0;
+          if (d < 180) {
+            offsetX = -(dx / (d + 1)) * 40;
+          }
+
+          for (let j = 0; j < drop.chars.length; j++) {
+            const charY = drop.y - j * 18;
+            if (charY > 0 && charY < height) {
+              const alpha = (1 - j / drop.chars.length);
+              ctx.fillStyle = j === 0 ? '#ffffff' : (j < 3 ? `rgba(13, 242, 201, ${alpha})` : `rgba(222, 183, 255, ${alpha * 0.7})`);
+              ctx.fillText(drop.chars[j], drop.x + offsetX, charY);
+            }
+          }
+        }
+      }
+
+      // Kick off generative animation
+      requestAnimationFrame(render);
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest/80 backdrop-blur-xl pointer-events-auto py-space-md"><div class="w-full px-margin md:px-margin-desktop flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px] text-primary-container">near_me</span><span class="font-label-micro text-label-micro text-on-surface-variant tracking-widest">40.7128° N, 74.0060° W</span></div><span class="text-on-surface-variant/30 text-label-micro font-label-micro">|</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px] text-on-surface-variant">schedule</span><span class="font-label-micro text-label-micro text-on-surface-variant uppercase tracking-widest">UTC+00:00 [STABLE]</span></div></div><div class="flex items-center gap-space-sm"><div class="w-2 h-2 rounded-full bg-primary-container"></div><span class="font-label-micro text-label-micro uppercase text-on-surface tracking-widest">AVAILABLE FOR EXPERIMENTAL COMMISSIONS</span></div><div class="flex items-center gap-space-md"><a class="font-label-micro text-label-micro uppercase text-on-surface-variant hover:text-on-surface tracking-widest transition-colors" href="#">Github</a><a class="font-label-micro text-label-micro uppercase text-on-surface-variant hover:text-on-surface tracking-widest transition-colors" href="#">Lab</a><a class="font-label-micro text-label-micro uppercase text-on-surface-variant hover:text-on-surface tracking-widest transition-colors" href="#">Are.na</a><a class="font-label-micro text-label-micro uppercase text-on-surface-variant hover:text-on-surface tracking-widest transition-colors" href="#">Shadertoy</a></div></div></footer><script>
+if(new URLSearchParams(location.search).has('embed')){
+  const selectedTheme=Number(new URLSearchParams(location.search).get('theme')||0);
+  requestAnimationFrame(()=>document.querySelectorAll('[data-theme-index]').item(selectedTheme)?.click());
+}
+</script>
+</body></html>

@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SYNTAX // V5.0 — Valentin Vex Portfolio</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Metrophobic&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-tint": "#00e0b9",
+            "on-primary-container": "#006a56",
+            "surface-dim": "#131317",
+            "surface-variant": "#353439",
+            "inverse-on-surface": "#303035",
+            "outline": "#84948e",
+            "error": "#ffb4ab",
+            "surface-container-highest": "#353439",
+            "on-primary-fixed-variant": "#005142",
+            "secondary-container": "#6b13af",
+            "surface": "#131317",
+            "surface-container-low": "#1b1b20",
+            "on-surface": "#e4e1e8",
+            "tertiary-fixed": "#ffdadb",
+            "on-error": "#690005",
+            "secondary-fixed": "#f1dbff",
+            "error-container": "#93000a",
+            "tertiary-fixed-dim": "#ffb2b8",
+            "on-surface-variant": "#b9cac3",
+            "on-primary-fixed": "#002019",
+            "primary-fixed-dim": "#00e0b9",
+            "surface-container-lowest": "#0e0e12",
+            "background": "#131317",
+            "outline-variant": "#3a4a45",
+            "on-background": "#e4e1e8",
+            "primary-container": "#0df2c9",
+            "inverse-surface": "#e4e1e8",
+            "surface-container-high": "#2a292e",
+            "inverse-primary": "#006b58",
+            "on-tertiary-fixed-variant": "#91002d",
+            "on-primary": "#00382d",
+            "secondary": "#deb7ff",
+            "surface-bright": "#39393e",
+            "on-secondary-container": "#d4a5ff",
+            "primary": "#c7ffec",
+            "on-tertiary-container": "#bc003c",
+            "surface-container": "#1f1f24",
+            "primary-fixed": "#31fed4",
+            "on-tertiary": "#67001d",
+            "on-secondary-fixed": "#2d0050",
+            "on-error-container": "#ffdad6",
+            "tertiary": "#fff0f0",
+            "on-secondary-fixed-variant": "#680eac",
+            "tertiary-container": "#ffcacd",
+            "secondary-fixed-dim": "#deb7ff",
+            "on-secondary": "#4a007f"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "margin": "1.25rem",
+            "gutter": "1.5rem",
+            "space-sm": "0.5rem",
+            "gutter-desktop": "3rem",
+            "space-lg": "2rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "margin-desktop": "4rem",
+            "space-xl": "3.5rem",
+            "space-2xl": "6rem"
+          },
+          "fontFamily": {
+            "body-md": ["Metrophobic", "sans-serif"],
+            "display-hero": ["Bodoni Moda", "serif"],
+            "headline-md": ["Metrophobic", "sans-serif"],
+            "headline-lg": ["Bodoni Moda", "serif"],
+            "label-md": ["Space Mono", "monospace"],
+            "body-lg": ["Metrophobic", "sans-serif"],
+            "body-sm": ["Metrophobic", "sans-serif"],
+            "headline-sm": ["Metrophobic", "sans-serif"],
+            "headline-lg-mobile": ["Bodoni Moda", "serif"],
+            "label-lg": ["Space Mono", "monospace"],
+            "label-micro": ["Space Mono", "monospace"],
+            "display-hero-mobile": ["Bodoni Moda", "serif"]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    /* Custom Reticle Styles */
+    body {
+      cursor: none;
+      background-color: #0d0f12;
+      overflow-x: hidden;
+    }
+    
+    #cursor-dot {
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      transition: width 0.15s ease, height 0.15s ease, background-color 0.2s ease;
+    }
+
+    #cursor-ring {
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      transition: transform 0.08s ease-out, width 0.25s cubic-bezier(0.2, 0.9, 0.3, 1), height 0.25s cubic-bezier(0.2, 0.9, 0.3, 1), border-color 0.2s ease;
+    }
+
+    /* Metallic iridescence text fill */
+    .hero-text-glow {
+      background: linear-gradient(135deg, #ffffff 0%, #c7ffec 35%, #0df2c9 60%, #deb7ff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 35px rgba(13, 242, 201, 0.25);
+    }
+
+    .glass-panel {
+      background: rgba(19, 19, 23, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(58, 74, 69, 0.45);
+    }
+
+    /* Scanlines and subtle grid */
+    .tech-grid {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    }
+  </style>
+<script>const introQuery=new URLSearchParams(location.search);if(introQuery.has('embed'))document.documentElement.classList.add('embed-mode');if(introQuery.has('effect')){const effectStyle=document.createElement('style');effectStyle.dataset.portfolioIntroLayer='true';effectStyle.textContent='html,body{width:100%!important;height:100%!important;min-height:0!important;margin:0!important;overflow:hidden!important;background:transparent!important}body *{visibility:hidden!important}body canvas{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;display:block!important;visibility:visible!important;background:transparent!important;pointer-events:none!important}';document.head.append(effectStyle)}</script>
+<style>
+html.embed-mode,html.embed-mode body{overflow:hidden!important}
+html.embed-mode body>header{display:none!important}
+html.embed-mode main{padding-top:0!important;min-height:100vh!important}
+html.embed-mode #local-theme-switcher{display:none!important}
+</style>
+</head>
+<body class="bg-background text-on-surface select-none relative min-h-screen flex flex-col justify-between overflow-x-hidden font-body-md">
+<!-- Interactive Dual-Stage Custom Cursor -->
+<div class="fixed top-0 left-0 w-2 h-2 rounded-full bg-primary-container shadow-[0_0_12px_#0df2c9] z-50" id="cursor-dot"></div>
+<div class="fixed top-0 left-0 w-10 h-10 rounded-full border border-primary-container/40 z-50 flex items-center justify-center" id="cursor-ring">
+<div class="w-1.5 h-0.5 bg-primary-container/60 absolute -top-1"></div>
+<div class="w-1.5 h-0.5 bg-primary-container/60 absolute -bottom-1"></div>
+<div class="h-1.5 w-0.5 bg-primary-container/60 absolute -left-1"></div>
+<div class="h-1.5 w-0.5 bg-primary-container/60 absolute -right-1"></div>
+</div>
+<!-- Generative Dynamic Simulation Canvas -->
+<canvas class="fixed inset-0 w-full h-full pointer-events-none z-0" id="generative-canvas"></canvas>
+<div class="fixed inset-0 tech-grid pointer-events-none z-0 opacity-40"></div>
+<!-- VIGNETTE & DEPTH GRADIENT OVERLAY -->
+<div class="fixed inset-0 pointer-events-none bg-gradient-to-t from-background via-transparent to-background/80 z-0"></div>
+<!-- ================= TOP NAVIGATION COMPONENT (MUTABLE WRAPPER AROUND EXACT STRUCTURE) ================= -->
+<div class="relative z-10 w-full flex flex-col">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-12 lg:px-24 flex flex-1 justify-center pt-3 pb-1">
+<div class="layout-content-container flex flex-col w-full max-w-[1440px] flex-1">
+<!-- Shared Header Bar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-outline-variant px-4 lg:px-8 py-3 bg-surface-dim/80 backdrop-blur-md rounded-lg">
+<div class="flex items-center gap-4 text-white">
+<div class="size-4 text-primary-container">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_330)">
+<path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clippath id="clip0_6_330"><rect fill="white" height="48" width="48"></rect></clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] font-label-md">SYNTAX // V5.0</h2>
+</div>
+<div class="flex flex-1 justify-end gap-6 items-center">
+<div class="hidden md:flex items-center gap-7">
+<a class="text-on-surface-variant hover:text-primary-container transition-colors text-sm font-medium leading-normal font-label-md tracking-wider" href="#">INDEX</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors text-sm font-medium leading-normal font-label-md tracking-wider" href="#">CODEX</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors text-sm font-medium leading-normal font-label-md tracking-wider" href="#">MANIFESTO</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors text-sm font-medium leading-normal font-label-md tracking-wider" href="#">INQUIRY</a>
+</div>
+<div class="flex gap-2 items-center">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded h-9 px-4 bg-primary-container text-on-primary text-xs font-bold leading-normal tracking-[0.05em] font-label-md transition-all shadow-[0_0_15px_rgba(13,242,201,0.2)]" id="resonance-status-btn">
+<span class="truncate" id="theme-status-tag">FIELD_RESONANT</span>
+</button>
+<button class="flex min-w-[72px] cursor-pointer items-center justify-center overflow-hidden rounded h-9 px-3 bg-surface-container-high border border-outline-variant text-on-surface text-xs font-bold leading-normal tracking-[0.015em] font-label-md">
+<span class="truncate text-primary-fixed" id="fps-counter">FPS 60.0</span>
+</button>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded h-9 bg-surface-container-high border border-outline-variant text-white hover:text-primary-container gap-2 text-sm font-bold min-w-0 px-2.5 transition-colors" title="Waveform toggle">
+<div class="text-white hover:text-primary-container" data-icon="Waveform" data-size="20px" data-weight="regular">
+<svg fill="currentColor" height="18px" viewbox="0 0 256 256" width="18px" xmlns="http://www.w3.org/2000/svg">
+<path d="M56,96v64a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0ZM88,24a8,8,0,0,0-8,8V224a8,8,0,0,0,16,0V32A8,8,0,0,0,88,24Zm40,32a8,8,0,0,0-8,8V192a8,8,0,0,0,16,0V64A8,8,0,0,0,128,56Zm40,32a8,8,0,0,0-8,8v64a8,8,0,0,0,16,0V96A8,8,0,0,0,168,88Zm40-16a8,8,0,0,0-8,8v96a8,8,0,0,0,16,0V80A8,8,0,0,0,208,72Z"></path>
+</svg>
+</div>
+</button>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded h-9 bg-surface-container-high border border-outline-variant text-white hover:text-primary-container gap-2 text-sm font-bold min-w-0 px-2.5 transition-colors" id="recenter-crosshair" title="Recenter crosshair">
+<div class="text-white hover:text-primary-container" data-icon="Crosshair" data-size="20px" data-weight="regular">
+<svg fill="currentColor" height="18px" viewbox="0 0 256 256" width="18px" xmlns="http://www.w3.org/2000/svg">
+<path d="M232,120h-8.34A96.14,96.14,0,0,0,136,32.34V24a8,8,0,0,0-16,0v8.34A96.14,96.14,0,0,0,32.34,120H24a8,8,0,0,0,0,16h8.34A96.14,96.14,0,0,0,120,223.66V232a8,8,0,0,0,16,0v-8.34A96.14,96.14,0,0,0,223.66,136H232a8,8,0,0,0,0-16Zm-96,87.6V200a8,8,0,0,0-16,0v7.6A80.15,80.15,0,0,1,48.4,136H56a8,8,0,0,0,0-16H48.4A80.15,80.15,0,0,1,120,48.4V56a8,8,0,0,0,16,0V48.4A80.15,80.15,0,0,1,207.6,120H200a8,8,0,0,0,0,16h7.6A80.15,80.15,0,0,1,136,207.6ZM128,88a40,40,0,1,0,40,40A40,40,0,0,0,128,88Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,152Z"></path>
+</svg>
+</div>
+</button>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded h-9 bg-surface-container-high border border-outline-variant text-white hover:text-primary-container gap-2 text-sm font-bold min-w-0 px-2.5 transition-colors" title="Computation units">
+<div class="text-white" data-icon="Cpu" data-size="20px" data-weight="regular">
+<svg fill="currentColor" height="18px" viewbox="0 0 256 256" width="18px" xmlns="http://www.w3.org/2000/svg">
+<path d="M152,96H104a8,8,0,0,0-8,8v48a8,8,0,0,0,8,8h48a8,8,0,0,0,8-8V104A8,8,0,0,0,152,96Zm-8,48H112V112h32Zm88,0H216V112h16a8,8,0,0,0,0-16H216V56a16,16,0,0,0-16-16H160V24a8,8,0,0,0-16,0V40H112V24a8,8,0,0,0-16,0V40H56A16,16,0,0,0,40,56V96H24a8,8,0,0,0,0,16H40v32H24a8,8,0,0,0,0,16H40v40a16,16,0,0,0,16,16H96v16a8,8,0,0,0,16,0V216h32v16a8,8,0,0,0,16,0V216h40a16,16,0,0,0,16-16V160h16a8,8,0,0,0,0-16Zm-32,56H56V56H200v95.87s0,.09,0,.13,0,.09,0,.13V200Z"></path>
+</svg>
+</div>
+</button>
+</div>
+</div>
+</header>
+<!-- 4-THEME INTERACTIVE SELECTOR SWITCHER -->
+<div id="local-theme-switcher" class="flex gap-2.5 py-3.5 px-1 overflow-x-auto no-scrollbar items-center justify-start md:justify-center border-b border-outline-variant/40">
+<!-- Theme 01 -->
+<button class="theme-btn group flex h-8 shrink-0 items-center justify-center gap-x-2 rounded px-3.5 border transition-all duration-200 bg-primary-container text-on-primary border-primary-container shadow-[0_0_12px_rgba(13,242,201,0.25)]" data-theme="0">
+<div class="text-current" data-icon="Waveform" data-size="20px" data-weight="regular">
+<svg fill="currentColor" height="15px" viewbox="0 0 256 256" width="15px" xmlns="http://www.w3.org/2000/svg">
+<path d="M56,96v64a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0ZM88,24a8,8,0,0,0-8,8V224a8,8,0,0,0,16,0V32A8,8,0,0,0,88,24Zm40,32a8,8,0,0,0-8,8V192a8,8,0,0,0,16,0V64A8,8,0,0,0,128,56Zm40,32a8,8,0,0,0-8,8v64a8,8,0,0,0,16,0V96A8,8,0,0,0,168,88Zm40-16a8,8,0,0,0-8,8v96a8,8,0,0,0,16,0V80A8,8,0,0,0,208,72Z"></path>
+</svg>
+</div>
+<p class="text-xs font-semibold tracking-wider font-label-md">01 CHRONO LATTICE</p>
+</button>
+<!-- Theme 02 -->
+<button class="theme-btn group flex h-8 shrink-0 items-center justify-center gap-x-2 rounded px-3.5 border transition-all duration-200 bg-surface-container border-outline-variant text-on-surface-variant hover:text-white hover:border-primary-tint" data-theme="1">
+<div class="text-current" data-icon="Planet" data-size="20px" data-weight="regular">
+<svg fill="currentColor" height="15px" viewbox="0 0 256 256" width="15px" xmlns="http://www.w3.org/2000/svg">
+<path d="M245.11,60.68c-7.65-13.19-27.84-16.16-58.5-8.66A95.93,95.93,0,0,0,32,128a98,98,0,0,0,.78,12.31C5.09,169,5.49,186,10.9,195.32,16,204.16,26.64,208,40.64,208a124.11,124.11,0,0,0,28.79-4A95.93,95.93,0,0,0,224,128a97.08,97.08,0,0,0-.77-12.25c12.5-13,20.82-25.35,23.65-35.92C248.83,72.51,248.24,66.07,245.11,60.68ZM128,48a80.11,80.11,0,0,1,78,62.2c-17.06,16.06-40.15,32.53-62.07,45.13C116.38,171.14,92.48,181,73.42,186.4A79.94,79.94,0,0,1,128,48ZM24.74,187.29c-1.46-2.51-.65-7.24,2.22-13a79.05,79.05,0,0,1,10.29-15.05,96,96,0,0,0,18,31.32C38,193.46,27.24,191.61,24.74,187.29ZM128,208a79.45,79.45,0,0,1-38.56-9.94,370,370,0,0,0,62.43-28.86c21.58-12.39,40.68-25.82,56.07-39.08A80.07,80.07,0,0,1,128,208ZM231.42,75.69c-1.7,6.31-6.19,13.53-12.63,21.13a95.69,95.69,0,0,0-18-31.35c14.21-2.35,27.37-2.17,30.5,3.24C232.19,70.28,232.24,72.63,231.42,75.69Z"></path>
+</svg>
+</div>
+<p class="text-xs font-semibold tracking-wider font-label-md">02 DARK MATTER</p>
+</button>
+<!-- Theme 03 -->
+<button class="theme-btn group flex h-8 shrink-0 items-center justify-center gap-x-2 rounded px-3.5 border transition-all duration-200 bg-surface-container border-outline-variant text-on-surface-variant hover:text-white hover:border-emerald-400" data-theme="2">
+<div class="text-current" data-icon="Flame" data-size="20px" data-weight="regular">
+<svg fill="currentColor" height="15px" viewbox="0 0 256 256" width="15px" xmlns="http://www.w3.org/2000/svg">
+<path d="M173.79,51.48a221.25,221.25,0,0,0-41.67-34.34,8,8,0,0,0-8.24,0A221.25,221.25,0,0,0,82.21,51.48C54.59,80.48,40,112.47,40,144a88,88,0,0,0,176,0C216,112.47,201.41,80.48,173.79,51.48ZM96,184c0-27.67,22.53-47.28,32-54.3,9.48,7,32,26.63,32,54.3a32,32,0,0,1-64,0Zm77.27,15.93A47.8,47.8,0,0,0,176,184c0-44-42.09-69.79-43.88-70.86a8,8,0,0,0-8.24,0C122.09,114.21,80,140,80,184a47.8,47.8,0,0,0,2.73,15.93A71.88,71.88,0,0,1,56,144c0-34.41,20.4-63.15,37.52-81.19A216.21,216.21,0,0,1,128,33.54a215.77,215.77,0,0,1,34.48,29.27C193.49,95.5,200,125,200,144A71.88,71.88,0,0,1,173.27,199.93Z"></path>
+</svg>
+</div>
+<p class="text-xs font-semibold tracking-wider font-label-md">03 AURORA PLASMA</p>
+</button>
+<!-- Theme 04 -->
+<button class="theme-btn group flex h-8 shrink-0 items-center justify-center gap-x-2 rounded px-3.5 border transition-all duration-200 bg-surface-container border-outline-variant text-on-surface-variant hover:text-white hover:border-primary" data-theme="3">
+<div class="text-current" data-icon="Drop" data-size="20px" data-weight="regular">
+<svg fill="currentColor" height="15px" viewbox="0 0 256 256" width="15px" xmlns="http://www.w3.org/2000/svg">
+<path d="M174,47.75a254.19,254.19,0,0,0-41.45-38.3,8,8,0,0,0-9.18,0A254.19,254.19,0,0,0,82,47.75C54.51,79.32,40,112.6,40,144a88,88,0,0,0,176,0C216,112.6,201.49,79.32,174,47.75ZM128,216a72.08,72.08,0,0,1-72-72c0-57.23,55.47-105,72-118,16.53,13,72,60.75,72,118A72.08,72.08,0,0,1,128,216Zm55.89-62.66a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68Z"></path>
+</svg>
+</div>
+<p class="text-xs font-semibold tracking-wider font-label-md">04 FERROFLUID</p>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= MONUMENTAL HERO CENTER CONTENT ================= -->
+<main class="relative z-10 flex-1 flex flex-col items-center justify-center px-4 md:px-12 text-center my-auto py-8">
+<div class="max-w-5xl mx-auto flex flex-col items-center">
+<!-- Subtitle Tag -->
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high/60 border border-outline-variant/60 backdrop-blur-md mb-4 shadow-inner">
+<span class="size-1.5 rounded-full bg-primary-container animate-ping"></span>
+<p class="text-primary text-xs md:text-sm font-label-md font-medium tracking-widest uppercase" id="hero-meta-subtitle">
+          [ NON-EUCLIDEAN SPATIAL TOPOLOGY // QUANTUM TEMPORAL DYNAMICS ]
+        </p>
+</div>
+<!-- Monumental Hero Display Serif Name -->
+<h1 class="font-display-hero text-6xl md:text-8xl lg:text-9xl tracking-tight leading-none uppercase hero-text-glow font-normal select-none my-2 transition-all duration-700">
+        VALENTIN VEX
+      </h1>
+<!-- Dynamic Theme Headline -->
+<h2 class="text-on-surface font-headline-sm md:font-headline-md tracking-tight font-medium max-w-3xl mt-4 mb-3 transition-opacity duration-300" id="dynamic-headline">
+        ARCHITECTURAL TEMPORAL COMPUTATION // RELATIVISTIC INTERFACES
+      </h2>
+<!-- Manifesto / Tagline -->
+<p class="text-on-surface-variant font-body-lg max-w-2xl text-center mb-8 transition-opacity duration-300" id="dynamic-manifesto">
+        Collapsing continuous mathematical manifolds into definitive perceptual artifacts through relativistic spatial computation.
+      </p>
+<!-- Primary & Secondary Interactive Action CTAs -->
+<div class="flex flex-wrap items-center justify-center gap-4 mt-2">
+<a class="group relative flex items-center justify-center gap-2.5 h-12 px-8 rounded bg-primary-container text-on-primary font-label-md font-bold text-sm tracking-wider transition-all duration-300 hover:scale-105 hover:shadow-[0_0_30px_rgba(13,242,201,0.5)] active:scale-95" href="#explore">
+<span>ENTER DIMENSION</span>
+<span class="material-symbols-outlined text-base transition-transform group-hover:translate-x-1 group-hover:-translate-y-1">arrow_outward</span>
+</a>
+<a class="glass-panel flex items-center justify-center gap-2.5 h-12 px-8 rounded text-on-surface hover:text-white hover:border-primary-tint font-label-md font-medium text-sm tracking-wider transition-all duration-300 hover:scale-105 active:scale-95" href="#dialogue">
+<span>INITIALIZE DIALOGUE</span>
+<span class="material-symbols-outlined text-base">mail</span>
+</a>
+</div>
+</div>
+</main>
+<!-- ================= BOTTOM HUD & TELEMETRY FOOTER ================= -->
+<footer class="relative z-10 w-full border-t border-outline-variant/40 bg-surface-dim/85 backdrop-blur-md text-xs font-label-md text-on-surface-variant">
+<div class="max-w-[1440px] mx-auto px-4 lg:px-8 py-3 flex flex-col md:flex-row items-center justify-between gap-4">
+<!-- Left: Audio Resonance Equalizer HUD -->
+<div class="flex items-center gap-3.5 order-2 md:order-1">
+<div class="flex items-end gap-0.5 h-5 px-1 py-0.5 bg-surface-container-high rounded border border-outline-variant/60">
+<span class="w-1 bg-primary-container rounded-xs animate-pulse h-3"></span>
+<span class="w-1 bg-primary-container rounded-xs animate-pulse h-5" style="animation-delay: 0.15s"></span>
+<span class="w-1 bg-primary-container rounded-xs animate-pulse h-2" style="animation-delay: 0.3s"></span>
+<span class="w-1 bg-primary-container rounded-xs animate-pulse h-4" style="animation-delay: 0.45s"></span>
+<span class="w-1 bg-primary-container rounded-xs animate-pulse h-3" style="animation-delay: 0.2s"></span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] text-outline uppercase tracking-wider">HARMONIC RESONANCE</span>
+<span class="text-white text-xs font-mono font-medium" id="frequency-readout">528.00 HZ [SOLFEGGIO]</span>
+</div>
+</div>
+<!-- Center: Relativistic Spatial Telemetry -->
+<div class="hidden lg:flex items-center gap-6 order-2 px-4 py-1.5 rounded-full bg-surface-container/70 border border-outline-variant/50">
+<div class="flex items-center gap-2">
+<span class="size-1.5 rounded-full bg-primary-container"></span>
+<span class="text-white">COORDS: <span class="text-primary">37.7749° N, 122.4194° W</span></span>
+</div>
+<span class="text-outline-variant">|</span>
+<div>LATENCY: <span class="text-primary-fixed" id="telemetry-latency">0.02 MS</span></div>
+<span class="text-outline-variant">|</span>
+<div>TOPOLOGY: <span class="text-white" id="telemetry-topology">3,200 GEODESIC NODES</span></div>
+</div>
+<!-- Right: Pointer Coordinates & Cam State -->
+<div class="flex items-center gap-5 order-3">
+<div class="flex items-center gap-2">
+<span class="text-[10px] text-outline">PTR:</span>
+<span class="text-primary font-mono" id="pointer-coord">X: 0000 | Y: 0000</span>
+</div>
+<div class="hidden sm:block text-[10px] text-outline">
+<span id="utc-time">SYNC 00:00:00 UTC // NODE.04</span>
+</div>
+<div class="flex gap-2">
+<a class="hover:text-primary-container transition-colors" href="#">LAB</a>
+<span class="text-outline-variant">/</span>
+<a class="hover:text-primary-container transition-colors" href="#">GH</a>
+<span class="text-outline-variant">/</span>
+<a class="hover:text-primary-container transition-colors" href="#">ARE.NA</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- ================= GENERATIVE CANVAS ENGINE & THEME CONTROLLER ================= -->
+<script>
+    // Theme Definitions
+    const THEMES = [
+      {
+        id: 0,
+        name: "CHRONO LATTICE",
+        headline: "ARCHITECTURAL TEMPORAL COMPUTATION // RELATIVISTIC INTERFACES",
+        manifesto: "Mapping non-Euclidean spatial topologies into discrete perceptual dimensions and quantum temporal dynamics.",
+        freq: "528.00 HZ [SOLFEGGIO]",
+        nodes: "3,200 GEODESIC NODES",
+        colorAcc: "#0df2c9",
+        colorSec: "#31fed4",
+        status: "FIELD_RESONANT"
+      },
+      {
+        id: 1,
+        name: "DARK MATTER",
+        headline: "GRAVITATIONAL LENSING // CURVATURE TOPOLOGY",
+        manifesto: "Revealing latent mathematical matter through optical curvature and spatial distortion.",
+        freq: "108.00 HZ [SUB-GRAVITON]",
+        nodes: "12,800 SINGULARITIES",
+        colorAcc: "#6b13af",
+        colorSec: "#00e0b9",
+        status: "EINSTEIN_RING_LOCK"
+      },
+      {
+        id: 2,
+        name: "AURORA PLASMA",
+        headline: "IONOSPHERIC MAGNETO-HYDRODYNAMICS // FLUID VORTEX",
+        manifesto: "Harmonizing geomagnetic turbulence with generative interface resonance.",
+        freq: "741.00 HZ [SOLAR_WIND]",
+        nodes: "18,400 PLASMA STREAMERS",
+        colorAcc: "#00e0b9",
+        colorSec: "#deb7ff",
+        status: "AURORAL_EMISSION"
+      },
+      {
+        id: 3,
+        name: "FERROFLUID",
+        headline: "VISCOUS ELECTROMAGNETISM // REACTIVE SPIKE KINETICS",
+        manifesto: "Translating computational electromagnetism into viscous tactile sculpture.",
+        freq: "216.50 HZ [MAGNETO_FLUID]",
+        nodes: "5,120 SPIKE VECTORS",
+        colorAcc: "#31fed4",
+        colorSec: "#ffffff",
+        status: "FLUIDIC_HYSTERESIS"
+      }
+    ];
+
+    let currentThemeIdx = 0;
+
+    // Canvas Setup
+    const canvas = document.getElementById('generative-canvas');
+    const ctx = canvas.getContext('2d');
+    let width, height;
+    let mouse = { x: window.innerWidth / 2, y: window.innerHeight / 2, targetX: window.innerWidth / 2, targetY: window.innerHeight / 2, speed: 0 };
+    let time = 0;
+    let shockwaves = [];
+
+    function resize() {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    // Particle pool for procedural visual simulations
+    const particles = [];
+    const NUM_PARTICLES = 160;
+
+    for (let i = 0; i < NUM_PARTICLES; i++) {
+      particles.push({
+        x: Math.random() * window.innerWidth,
+        y: Math.random() * window.innerHeight,
+        vx: (Math.random() - 0.5) * 1.2,
+        vy: (Math.random() - 0.5) * 1.2,
+        size: Math.random() * 2 + 1,
+        baseAngle: Math.random() * Math.PI * 2,
+        distance: Math.random() * 300 + 40,
+        energy: Math.random()
+      });
+    }
+
+    // Cursor tracking & Lerp
+    const cursorDot = document.getElementById('cursor-dot');
+    const cursorRing = document.getElementById('cursor-ring');
+    const pointerCoord = document.getElementById('pointer-coord');
+
+    let mouseReal = { x: window.innerWidth / 2, y: window.innerHeight / 2 };
+    let mouseLerped = { x: window.innerWidth / 2, y: window.innerHeight / 2 };
+
+    window.addEventListener('mousemove', (e) => {
+      mouseReal.x = e.clientX;
+      mouseReal.y = e.clientY;
+      mouse.targetX = e.clientX;
+      mouse.targetY = e.clientY;
+      
+      cursorDot.style.left = `${e.clientX}px`;
+      cursorDot.style.top = `${e.clientY}px`;
+      
+      const padX = String(Math.floor(e.clientX)).padStart(4, '0');
+      const padY = String(Math.floor(e.clientY)).padStart(4, '0');
+      pointerCoord.textContent = `X: ${padX} | Y: ${padY}`;
+    });
+
+    window.addEventListener('click', (e) => {
+      shockwaves.push({
+        x: e.clientX,
+        y: e.clientY,
+        radius: 5,
+        maxRadius: 260,
+        opacity: 0.9
+      });
+    });
+
+    // Hover effect for cursor
+    const interactiveElements = document.querySelectorAll('button, a, .theme-btn');
+    interactiveElements.forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        cursorRing.style.width = '64px';
+        cursorRing.style.height = '64px';
+        cursorRing.style.borderColor = '#0df2c9';
+        cursorRing.style.backgroundColor = 'rgba(13, 242, 201, 0.08)';
+      });
+      el.addEventListener('mouseleave', () => {
+        cursorRing.style.width = '40px';
+        cursorRing.style.height = '40px';
+        cursorRing.style.borderColor = 'rgba(13, 242, 201, 0.4)';
+        cursorRing.style.backgroundColor = 'transparent';
+      });
+    });
+
+    // FPS Counter
+    let lastTime = performance.now();
+    let frameCount = 0;
+    let fpsVal = 60.0;
+    const fpsBadge = document.getElementById('fps-counter');
+
+    // Theme Switcher Interaction
+    const themeButtons = document.querySelectorAll('.theme-btn');
+    const headlineEl = document.getElementById('dynamic-headline');
+    const manifestoEl = document.getElementById('dynamic-manifesto');
+    const freqEl = document.getElementById('frequency-readout');
+    const statusTag = document.getElementById('theme-status-tag');
+    const topologyEl = document.getElementById('telemetry-topology');
+
+    function applyTheme(index) {
+      currentThemeIdx = index;
+      const theme = THEMES[index];
+
+      // Update button styles
+      themeButtons.forEach((btn, idx) => {
+        if (idx === index) {
+          btn.className = 'theme-btn group flex h-8 shrink-0 items-center justify-center gap-x-2 rounded px-3.5 border transition-all duration-200 bg-primary-container text-on-primary border-primary-container shadow-[0_0_12px_rgba(13,242,201,0.25)]';
+        } else {
+          btn.className = 'theme-btn group flex h-8 shrink-0 items-center justify-center gap-x-2 rounded px-3.5 border transition-all duration-200 bg-surface-container border-outline-variant text-on-surface-variant hover:text-white hover:border-outline';
+        }
+      });
+
+      // Cross-fade text
+      headlineEl.style.opacity = '0';
+      manifestoEl.style.opacity = '0';
+      setTimeout(() => {
+        headlineEl.textContent = theme.headline;
+        manifestoEl.textContent = theme.manifesto;
+        freqEl.textContent = theme.freq;
+        statusTag.textContent = theme.status;
+        topologyEl.textContent = theme.nodes;
+        headlineEl.style.opacity = '1';
+        manifestoEl.style.opacity = '1';
+      }, 150);
+
+      // Trigger visual shockwave on switch
+      shockwaves.push({
+        x: width / 2,
+        y: height / 2,
+        radius: 10,
+        maxRadius: Math.max(width, height) * 0.7,
+        opacity: 0.65
+      });
+    }
+
+    themeButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const themeIndex = parseInt(btn.getAttribute('data-theme'), 10);
+        applyTheme(themeIndex);
+      });
+    });
+
+    // Render Canvas Loop
+    function render(now) {
+      time += 0.018;
+
+      // Lerp mouse
+      mouseLerped.x += (mouseReal.x - mouseLerped.x) * 0.12;
+      mouseLerped.y += (mouseReal.y - mouseLerped.y) * 0.12;
+      cursorRing.style.left = `${mouseLerped.x}px`;
+      cursorRing.style.top = `${mouseLerped.y}px`;
+
+      // FPS calculation
+      frameCount++;
+      if (now - lastTime >= 500) {
+        fpsVal = ((frameCount * 1000) / (now - lastTime)).toFixed(1);
+        fpsBadge.textContent = `FPS ${fpsVal}`;
+        frameCount = 0;
+        lastTime = now;
+      }
+
+      // Background clearing with trail fade
+      ctx.fillStyle = 'rgba(10, 12, 16, 0.22)';
+      ctx.fillRect(0, 0, width, height);
+
+      // Render Themes
+      switch (currentThemeIdx) {
+        case 0: // CHRONO LATTICE (TEMPORAL WARP)
+          renderChronoLattice();
+          break;
+        case 1: // DARK MATTER GRAVITATIONAL LENS
+          renderDarkMatterLens();
+          break;
+        case 2: // AURORA PLASMA
+          renderAuroraPlasma();
+          break;
+        case 3: // FERROFLUID SPIKES
+          renderFerrofluidSpikes();
+          break;
+      }
+
+      // Render Shockwaves
+      for (let i = shockwaves.length - 1; i >= 0; i--) {
+        const sw = shockwaves[i];
+        sw.radius += 8;
+        sw.opacity *= 0.94;
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(sw.x, sw.y, sw.radius, 0, Math.PI * 2);
+        ctx.strokeStyle = `rgba(13, 242, 201, ${sw.opacity})`;
+        ctx.lineWidth = 2.5;
+        ctx.stroke();
+        ctx.restore();
+
+        if (sw.opacity < 0.02 || sw.radius > sw.maxRadius) {
+          shockwaves.splice(i, 1);
+        }
+      }
+
+      requestAnimationFrame(render);
+    }
+
+    // 01 // CHRONO LATTICE
+    function renderChronoLattice() {
+      const cx = width / 2;
+      const cy = height / 2;
+      const rings = 7;
+
+      ctx.save();
+      for (let r = 1; r <= rings; r++) {
+        const radius = r * 55 + Math.sin(time * 2 + r) * 12;
+        const pts = 24 + r * 4;
+
+        ctx.beginPath();
+        for (let i = 0; i <= pts; i++) {
+          const angle = (i / pts) * Math.PI * 2 + (r % 2 === 0 ? time * 0.4 : -time * 0.4);
+          let px = cx + Math.cos(angle) * radius;
+          let py = cy + Math.sin(angle) * radius;
+
+          // Mouse Gravitation Distortion
+          const dx = mouseLerped.x - px;
+          const dy = mouseLerped.y - py;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist < 260) {
+            const pull = (1 - dist / 260) * 45;
+            px += (dx / dist) * pull;
+            py += (dy / dist) * pull;
+          }
+
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.strokeStyle = r % 2 === 0 ? 'rgba(13, 242, 201, 0.28)' : 'rgba(222, 183, 255, 0.22)';
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+      }
+
+      // Particle Constellations
+      particles.forEach((p, idx) => {
+        p.x += p.vx;
+        p.y += p.vy;
+        if (p.x < 0 || p.x > width) p.vx *= -1;
+        if (p.y < 0 || p.y > height) p.vy *= -1;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        ctx.fillStyle = idx % 3 === 0 ? '#0df2c9' : 'rgba(255, 255, 255, 0.7)';
+        ctx.fill();
+
+        // Connect near neighbors
+        for (let j = idx + 1; j < idx + 4 && j < particles.length; j++) {
+          const p2 = particles[j];
+          const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+          if (dist < 90) {
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(p2.x, p2.y);
+            ctx.strokeStyle = `rgba(13, 242, 201, ${(1 - dist / 90) * 0.25})`;
+            ctx.lineWidth = 0.8;
+            ctx.stroke();
+          }
+        }
+      });
+      ctx.restore();
+    }
+
+    // 02 // DARK MATTER GRAVITATIONAL LENS
+    function renderDarkMatterLens() {
+      ctx.save();
+      const mx = mouseLerped.x;
+      const my = mouseLerped.y;
+
+      // Draw Einstein Gravitational Ring around cursor
+      const ringRadius = 140 + Math.sin(time * 3) * 8;
+      const gradient = ctx.createRadialGradient(mx, my, ringRadius * 0.4, mx, my, ringRadius * 1.4);
+      gradient.addColorStop(0, 'rgba(107, 19, 175, 0.4)');
+      gradient.addColorStop(0.5, 'rgba(13, 242, 201, 0.35)');
+      gradient.addColorStop(1, 'transparent');
+
+      ctx.fillStyle = gradient;
+      ctx.beginPath();
+      ctx.arc(mx, my, ringRadius * 1.5, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Warped filament field
+      for (let i = 0; i < 90; i++) {
+        const rad = ((i * 4) + time * 15) % 450 + 20;
+        const angle = (i * 0.25) + time * 0.1;
+        let px = mx + Math.cos(angle) * rad;
+        let py = my + Math.sin(angle) * rad;
+
+        // Gravitational lens bend
+        const d = Math.hypot(px - mx, py - my);
+        const deflection = 8000 / (d + 20);
+        px += Math.cos(angle) * deflection;
+        py += Math.sin(angle) * deflection;
+
+        ctx.beginPath();
+        ctx.arc(px, py, (d < ringRadius ? 2.5 : 1.2), 0, Math.PI * 2);
+        ctx.fillStyle = d < ringRadius ? '#31fed4' : 'rgba(185, 202, 195, 0.4)';
+        ctx.fill();
+      }
+
+      ctx.beginPath();
+      ctx.arc(mx, my, ringRadius, 0, Math.PI * 2);
+      ctx.strokeStyle = 'rgba(13, 242, 201, 0.7)';
+      ctx.lineWidth = 1.5;
+      ctx.setLineDash([4, 6]);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.restore();
+    }
+
+    // 03 // AURORA PLASMA
+    function renderAuroraPlasma() {
+      ctx.save();
+      const bands = 5;
+      for (let b = 0; b < bands; b++) {
+        ctx.beginPath();
+        const baseHeight = height * (0.35 + b * 0.1);
+        ctx.moveTo(0, height);
+
+        for (let x = 0; x <= width; x += 40) {
+          const wave1 = Math.sin((x * 0.003) + time + b) * 90;
+          const wave2 = Math.cos((x * 0.006) - time * 0.8) * 45;
+          const mousePerturb = (1 - Math.min(Math.abs(x - mouseLerped.x) / 300, 1)) * 70;
+          const y = baseHeight + wave1 + wave2 - mousePerturb;
+          ctx.lineTo(x, y);
+        }
+
+        ctx.lineTo(width, height);
+        ctx.closePath();
+
+        const grad = ctx.createLinearGradient(0, baseHeight - 120, 0, height);
+        if (b % 2 === 0) {
+          grad.addColorStop(0, 'rgba(13, 242, 201, 0.18)');
+          grad.addColorStop(0.5, 'rgba(107, 19, 175, 0.12)');
+          grad.addColorStop(1, 'transparent');
+        } else {
+          grad.addColorStop(0, 'rgba(222, 183, 255, 0.16)');
+          grad.addColorStop(0.6, 'rgba(0, 224, 185, 0.08)');
+          grad.addColorStop(1, 'transparent');
+        }
+        ctx.fillStyle = grad;
+        ctx.fill();
+      }
+      ctx.restore();
+    }
+
+    // 04 // FERROFLUID SPIKE KINETICS
+    function renderFerrofluidSpikes() {
+      const cx = width / 2;
+      const cy = height / 2;
+      const baseRadius = 120;
+      const spikes = 64;
+
+      ctx.save();
+      ctx.beginPath();
+
+      for (let i = 0; i <= spikes; i++) {
+        const angle = (i / spikes) * Math.PI * 2;
+        let r = baseRadius;
+
+        // Spikes align towards cursor electromagnetic vector
+        const px = cx + Math.cos(angle) * r;
+        const py = cy + Math.sin(angle) * r;
+        const distToMouse = Math.hypot(mouseLerped.x - px, mouseLerped.y - py);
+        
+        // Spike elongation
+        const spikeFactor = Math.max(0, 1 - distToMouse / 380);
+        const spikeLength = Math.sin(angle * 12 + time * 4) * 20 + (spikeFactor * 130);
+        r += spikeLength;
+
+        const x = cx + Math.cos(angle) * r;
+        const y = cy + Math.sin(angle) * r;
+
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+
+      ctx.closePath();
+      const grad = ctx.createRadialGradient(cx, cy, 30, cx, cy, baseRadius + 110);
+      grad.addColorStop(0, '#0df2c9');
+      grad.addColorStop(0.4, '#005142');
+      grad.addColorStop(0.85, '#131317');
+      grad.addColorStop(1, 'rgba(0, 0, 0, 0.8)');
+
+      ctx.fillStyle = grad;
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(13, 242, 201, 0.6)';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // Magnetic field flux lines
+      for (let l = 0; l < 8; l++) {
+        const ang = (l / 8) * Math.PI * 2 + time * 0.3;
+        ctx.beginPath();
+        ctx.moveTo(cx, cy);
+        ctx.quadraticCurveTo(
+          (cx + mouseLerped.x) / 2 + Math.sin(time + l) * 50,
+          (cy + mouseLerped.y) / 2 + Math.cos(time + l) * 50,
+          mouseLerped.x,
+          mouseLerped.y
+        );
+        ctx.strokeStyle = 'rgba(13, 242, 201, 0.12)';
+        ctx.lineWidth = 1;
+        ctx.stroke();
+      }
+
+      ctx.restore();
+    }
+
+    // Recentering button handler
+    const recenterBtn = document.getElementById('recenter-crosshair');
+    if (recenterBtn) {
+      recenterBtn.addEventListener('click', () => {
+        mouseReal.x = width / 2;
+        mouseReal.y = height / 2;
+        shockwaves.push({
+          x: width / 2,
+          y: height / 2,
+          radius: 10,
+          maxRadius: 280,
+          opacity: 0.95
+        });
+      });
+    }
+
+    // UTC live clock ticker
+    function updateUTC() {
+      const now = new Date();
+      const h = String(now.getUTCHours()).padStart(2, '0');
+      const m = String(now.getUTCMinutes()).padStart(2, '0');
+      const s = String(now.getUTCSeconds()).padStart(2, '0');
+      const utcEl = document.getElementById('utc-time');
+      if (utcEl) {
+        utcEl.textContent = `SYNC ${h}:${m}:${s} UTC // NODE.04`;
+      }
+    }
+    setInterval(updateUTC, 1000);
+    updateUTC();
+
+    // Start simulation loop
+    requestAnimationFrame(render);
+  </script>
+<script>
+if(new URLSearchParams(location.search).has('embed')){
+  const selectedTheme=Number(new URLSearchParams(location.search).get('theme')||0);
+  requestAnimationFrame(()=>document.querySelectorAll('[data-theme]').item(selectedTheme)?.click());
+}
+</script>
+</body></html>

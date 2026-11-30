@@ -1,4 +1,4 @@
-export type ProjectCategory = "fullstack" | "frontend" | "creative" | "cv";
+export type ProjectCategory = "fullstack" | "frontend" | "creative";
 export type ProjectStatus = "live" | "production" | "prototype";
 
 export interface Project {
@@ -20,16 +20,9 @@ export interface Project {
   highlights: string[];
   live?: string;
   code?: string;
+  additionalCode?: { label: string; url: string }[];
   grayscale?: boolean;
 }
-
-// Abstract placeholder art for projects without hosted screenshot
-const ART_SKILLHANCE =
-  "https://lh3.googleusercontent.com/aida-public/AB6AXuDerZmSeTMrviWBlCR9yAlEwcREOE-Rgwu-873e13FRbVBY_LwyggHfXASUCWcQSWNy6n6NQ_R6JtTsbgpaifoGFvT6CWbGihgc9BGvgseR3F5NqBjftM3HA6ju0gE3m7Zt6yWVfba4QY52tDNXS5i50LeilT4Sc-4BPE-LWYcXQTpHOFz-kUvr53txZT2zWOEwhoPpDznk8J91Mn3KD7JN7yd4AnO1gRpM6ybIwM1FA3KJYTzCKct_3JzDuoG7Qmcy3ZlMwbqUeJY3";
-const ART_MEDICORE =
-  "https://lh3.googleusercontent.com/aida-public/AB6AXuDlZ35sD1-guISflDLtKA6yjH4zHyLhM8J8KOuyyeFZ2YSunj3KveFnvJ5hIzcHohyBvkr42D5NJTPYHcvzsV3PrdQrrDKcIQ3bByI8zpLLz9skctVizsujH71IJw4Ti_CQYmRyuAZ9dIosDyk7wcc09OA26fwVk-8kzVTRBUkgeo_vztbzkHmz0AIuHuqki4QUY6j7E5C2E-3GvWH0G9D_89CebdAjrr_KQtjb7xaZT49apt3bJZHbZvg6pjAwgDZNn_-DVBdHmnVC";
-const ART_GESTURE =
-  "https://lh3.googleusercontent.com/aida-public/AB6AXuDAZ-DpXNM95w-cDQea3QnUq3riMflWFhj3wbk33pmORyjq-osnVge3vGWDUwfpc1gA76EhSOeAUvLllKf72sWKWm8vKZPOTxE5JQjRpYj0DVgvNsFnD4UhXH-nrsPvS_40yKWbBUmPxQLqKRcbssUuer2f7xhR3qzityAGaHcohaxTGbJ7Z_B0FqP5lkpsV1cE30V9GFpczFFwBoM-b02N-dOJD8olN2dGhKHLlgjw6rgyD-2lgJw9YmEGl-y6-rWkQF6jz5IQyjFX";
 
 export const projects: Project[] = [
   {
@@ -85,98 +78,119 @@ export const projects: Project[] = [
     code: "https://github.com/Me-FoxXY/Constellations",
   },
   {
-    id: "verdanta",
-    title: "Verdanta",
-    shortDesc: "Nature-inspired Discord perks marketplace with OAuth checkout & anti-fraud queue.",
-    description:
-      "A nature-themed Discord perks store featuring Discord OAuth2 checkout, a manual UPI QR payment flow, and an administrative approval queue with UTR duplicate detection.",
-    image: "thumbs/verdanta.jpg",
-    imageAlt: "Verdanta — Discord perks storefront hero",
+    id: "discord-community-platform",
+    title: "Discord Community Platform",
+    shortDesc: "A multi-server home for community storefronts, member perks and trusted operations.",
+    description: "A Discord connected platform for community-owned storefronts, UPI checkout, staff workflows and recoverable role delivery. Each server manages its own products, staff and settings, while onboarding and public discovery remain approval based.",
+    image: "thumbs/discord-community-platform.webp",
+    imageAlt: "Discord Community Platform forest storefront preview",
     tagA: "Full Stack",
-    tagB: "Next.js 15",
+    tagB: "Discord Platform",
     categories: ["fullstack"],
-    year: "2025",
+    featured: true,
+    year: "2026",
     role: "Full Stack Developer",
-    status: "live",
-    metric: "Instant Discord Role Delivery",
-    technologies: ["Next.js", "React", "Discord API", "Tailwind CSS", "PostgreSQL"],
-    highlights: [
-      "Discord OAuth2 single sign-on with automatic guild membership verification.",
-      "Custom UPI QR payment pipeline with real-time UTR transaction duplicate filtering.",
-      "Protected admin moderation portal for instant perk activation and audit logging.",
-      "Responsive glassmorphic UI with emerald aesthetic and micro-interactions."
-    ],
-    live: "https://discord-package-amber.vercel.app/",
-    code: "https://github.com/Me-FoxXY/Discord-Package",
-  },
-  {
-    id: "skillhance",
-    title: "Skillhance LMS",
-    shortDesc: "Enterprise training analytics dashboard with dynamic reporting and progress tracking.",
-    description:
-      "Interactive enterprise training management platform delivering deep performance analytics, curriculum progress visualizations, and automated compliance tracking.",
-    image: ART_SKILLHANCE,
-    imageAlt: "Skillhance — training management dashboard",
-    tagA: "Enterprise Platform",
-    tagB: "Analytics Suite",
-    categories: ["fullstack"],
-    year: "2025",
-    role: "Frontend Architect",
-    status: "production",
-    metric: "Multi-tenant Enterprise Flow",
-    technologies: ["React", "TypeScript", "Chart.js", "REST APIs", "Tailwind CSS"],
-    highlights: [
-      "Real-time learner analytics dashboards with multi-tier organization drilldowns.",
-      "Modular course authoring interface with rich media embedding and quizzes.",
-      "Automated PDF certificate generator and compliance progress tracker.",
-      "Role-based access control with granular instructor and admin permissions."
-    ],
-  },
-  {
-    id: "medicore",
-    title: "MediCore HIS",
-    shortDesc: "Hospital Information System for unified patient records & clinical workflows.",
-    description:
-      "High-reliability hospital information system providing streamlined patient records, clinical section configuration, scheduling, and diagnostic imaging integration.",
-    image: ART_MEDICORE,
-    imageAlt: "MediCore — hospital information system",
-    tagA: "Healthcare Platform",
-    tagB: "Clinical Workflows",
-    categories: ["frontend", "fullstack"],
-    year: "2025",
-    role: "Senior Frontend Engineer",
-    status: "production",
-    metric: "HIPAA Compliant Workflows",
-    technologies: ["Angular", "TypeScript", "RxJS", "SCSS", "DICOM / HL7"],
-    highlights: [
-      "Ultra-responsive electronic health record (EHR) forms with dynamic validation.",
-      "Interactive appointment scheduler and clinical doctor consultation queue.",
-      "Custom section configuration system for multi-specialty departmental forms.",
-      "Built with strict accessibility, high contrast themes, and keyboard navigation."
-    ],
-    grayscale: true,
-  },
-  {
-    id: "hand-gesture-mouse",
-    title: "Hand Gesture Mouse",
-    shortDesc: "Touchless cursor control via real-time computer vision and hand landmark tracking.",
-    description:
-      "Converts natural hand gestures to precise desktop cursor controls and click actions using advanced browser-based computer vision and neural landmark detection.",
-    image: ART_GESTURE,
-    imageAlt: "Hand Gesture Mouse — computer-vision interaction",
-    tagA: "Experimental Interaction",
-    tagB: "Computer Vision",
-    categories: ["cv", "creative"],
-    year: "2024",
-    role: "ML / CV Engineer",
     status: "prototype",
-    metric: "Sub-20ms Gesture Latency",
-    technologies: ["Python", "OpenCV", "MediaPipe", "NumPy", "PyAutoGUI"],
+    metric: "Manual Verification · Recoverable Delivery",
+    technologies: ["Next.js 15", "TypeScript", "Discord OAuth", "PostgreSQL", "Prisma"],
     highlights: [
-      "21-point hand landmark estimation running in real-time on standard webcams.",
-      "Adaptive exponential smoothing algorithm eliminating cursor jitter during gestures.",
-      "Multi-gesture mapping: pinch to click, palm raise to scroll, fist to drag.",
-      "Calibrated sensitivity zone supporting variable screen resolutions."
+      "Isolated storefront, products, coupons, orders, staff and settings per Discord server.",
+      "Community hosted bot workers keep Discord bot tokens out of the website.",
+      "Manual payment review is saved before role assignment, with retryable delivery failures.",
+      "Approval based onboarding and reviewed community discovery."
+    ],
+    code: "https://github.com/Me-FoxXY/Discord-Community-Platform",
+  },
+  {
+    id: "virtual-atham",
+    title: "Virtual Atham",
+    shortDesc: "One community pookkalam, painted together through a Discord bot and a shared 3D canvas.",
+    description: "Virtual Atham brings the community around one collaborative Onam pookkalam. Members can colour petals through guided Discord slash commands, or sign in on the shared web canvas, choose a flower colour and add a confirmed petal. The bot renders updated images while the web experience presents the shared artwork as a live 3D scene.",
+    image: "thumbs/virtual-atham-pookkalam.svg",
+    imageAlt: "Virtual Atham collaborative pookkalam preview",
+    tagA: "Community Project",
+    tagB: "Discord + Shared Canvas",
+    categories: ["fullstack", "creative"],
+    year: "2026",
+    role: "Bot Developer",
+    status: "live",
+    metric: "One community · one shared pookkalam",
+    technologies: ["TypeScript", "Discord Interactions", "React", "Three.js", "React Three Fiber", "Prisma", "PostgreSQL", "Vercel"],
+    highlights: [
+      "Discord slash commands and buttons let members collaboratively colour petals.",
+      "A serverless interaction endpoint and custom image renderer update the bot's shared pookkalam.",
+      "The companion web canvas uses Discord sign-in, confirmed contributions and shared server-backed state.",
+      "The same floral artwork is presented as an interactive 3D scene on the web."
+    ],
+    live: "https://virtual-pookkalam-gray.vercel.app/",
+    code: "https://github.com/Me-FoxXY/Discord-Pookkalam-Bot",
+    additionalCode: [{ label: "Shared canvas source", url: "https://github.com/Me-FoxXY/virtual-pookkalam" }],
+  },
+  {
+    id: "cosmic-observatory",
+    title: "Cosmic Observatory",
+    shortDesc: "Explore a 3D solar system, investigate distant worlds and record discoveries.",
+    description: "An interactive astronomy atlas that takes visitors from a 3D solar-system overview to planetary surfaces, guided tours and a world builder, with a local journal for discoveries.",
+    image: "thumbs/cosmic-observatory.jpg",
+    imageAlt: "Cosmic Observatory solar system view",
+    tagA: "Interactive 3D",
+    tagB: "Astronomy",
+    categories: ["frontend", "creative"],
+    year: "2026",
+    role: "Creative Developer",
+    status: "live",
+    metric: "Planetary Explorer & World Builder",
+    technologies: ["React", "TypeScript", "Three.js", "TanStack Start", "WebGL"],
+    highlights: [
+      "Orbit and zoom around the solar system, then inspect planetary surfaces, atmospheres and moons.",
+      "Guided tours, missions and a discovery journal support structured exploration.",
+      "A world builder lets visitors experiment with planetary conditions."
+    ],
+    live: "https://stellar-journal-voyage.vercel.app/",
+    code: "https://github.com/Me-FoxXY/stellar-journal-voyage",
+  },
+  {
+    id: "etere-fashion-commerce",
+    title: "ÉTÈRE",
+    shortDesc: "An editorial fashion showroom connected to the catalogue and atelier behind it.",
+    description: "A fashion-commerce portfolio pairing a customer showroom with an operations studio. Visitors discover garments through a proportion map, compose saved looks and follow simulated invoice orders; staff manage catalogue, stock and fulfillment in the Atelier.",
+    image: "thumbs/etere-cover.svg",
+    imageAlt: "ÉTÈRE editorial fashion proportion map artwork",
+    tagA: "Commerce Platform",
+    tagB: "Showroom & Operations",
+    categories: ["fullstack", "frontend"],
+    year: "2026",
+    role: "Full Stack Developer",
+    status: "prototype",
+    metric: "Customer Showroom + Atelier Studio",
+    technologies: ["Next.js 16", "React 19", "TypeScript", "Prisma", "PostgreSQL"],
+    highlights: [
+      "A proportion map and garment dossiers shape the customer discovery flow.",
+      "Saved looks, cart, checkout and order tracking connect through a single purchase journey.",
+      "Atelier Studio handles catalogue publishing, stock movements, staff permissions and fulfillment history.",
+      "Purchases and payments are simulated; the public deployment is still pending."
+    ],
+  },
+  {
+    id: "noir-ledger",
+    title: "Noir Ledger",
+    shortDesc: "An offline-first Android finance tracker with budgets, privacy and dependable backups.",
+    description: "A native Android expense tracker for recording income and spending, managing accounts and budgets, reviewing exact totals and keeping a personal financial journal available without a network connection.",
+    image: "thumbs/noir-ledger-dashboard.png",
+    imageAlt: "Noir Ledger home dashboard design",
+    tagA: "Android App",
+    tagB: "Offline-first Finance",
+    categories: ["frontend", "fullstack"],
+    year: "2026",
+    role: "Android Developer",
+    status: "prototype",
+    metric: "Offline-first · No Account Required",
+    technologies: ["Kotlin", "Jetpack Compose", "Room", "DataStore", "Android Biometric APIs"],
+    highlights: [
+      "Transactions, accounts, transfers, categories and monthly budgets are stored locally.",
+      "Charts use exact integer minor-unit calculations for financial totals.",
+      "CSV and PDF export plus encrypted JSON backup and restore support data portability.",
+      "Biometric or device-credential app lock is available; app lock does not encrypt the Room database."
     ],
   },
 ];
@@ -191,5 +205,4 @@ export const filters: Filter[] = [
   { label: "Full Stack", value: "fullstack" },
   { label: "Frontend & UI", value: "frontend" },
   { label: "Creative & 3D", value: "creative" },
-  { label: "Computer Vision", value: "cv" },
 ];

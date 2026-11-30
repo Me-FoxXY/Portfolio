@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { initHeroWebGL } from "../three/heroWebGL";
 import { initHeroParticles } from "../three/heroParticles";
+import type { IntroConcept, IntroVariant } from "../data/introConcepts";
+import IntroEffectLayer from "./IntroEffectLayer";
 import WordReveal from "./WordReveal";
 
 /** Hero: dual animated backgrounds (WebGL noise + Three.js letter particles). */
-export default function Hero() {
+export default function Hero({ introEffect }: { introEffect?: { concept: IntroConcept; variant: IntroVariant } }) {
   const sectionRef = useRef<HTMLElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const threeRef = useRef<HTMLDivElement>(null);
@@ -21,7 +23,7 @@ export default function Hero() {
     const section = sectionRef.current;
     const canvas = canvasRef.current;
     const three = threeRef.current;
-    if (!section || !canvas || !three) return;
+    if (!section || !canvas || !three || introEffect) return;
 
     // Pause both render loops while the hero is off-screen.
     const io = new IntersectionObserver(
@@ -41,14 +43,15 @@ export default function Hero() {
       disposeGL();
       disposeParticles();
     };
-  }, []);
+  }, [introEffect?.variant.id]);
 
   return (
     <section
-      className={"section reveal-section" + (shown ? " is-revealed" : "")}
+      className={"section reveal-section" + (shown ? " is-revealed" : "") + (introEffect ? " hero-has-intro" : "")}
       id="home"
       ref={sectionRef}
     >
+      {introEffect && <IntroEffectLayer concept={introEffect.concept} variant={introEffect.variant} className="hero-intro-effect" loading="eager" />}
       <div className="hero-bg">
         <canvas id="hero-canvas" ref={canvasRef} />
       </div>

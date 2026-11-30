@@ -162,6 +162,11 @@ export default function ProjectCard({
                   Code <span className="arr">↗</span>
                 </a>
               )}
+              {project.additionalCode?.map((source) => (
+                <a key={source.url} className="proj-link hov" href={source.url} target="_blank" rel="noopener noreferrer" aria-label={`${source.label} for ${project.title}`}>
+                  {source.label} <span className="arr">↗</span>
+                </a>
+              ))}
               {project.live && (
                 <a
                   className="proj-link is-primary hov"

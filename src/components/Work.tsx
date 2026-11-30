@@ -10,6 +10,7 @@ export default function Work() {
   const [activeCategory, setActiveCategory] = useState<"all" | ProjectCategory>("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+  const [projectStyle, setProjectStyle] = useState<"bento" | "editorial">("bento");
   const [sectionRef, inView] = useInView<HTMLElement>();
 
   // Filtered projects count computation
@@ -58,12 +59,18 @@ export default function Work() {
             </h2>
           </div>
 
-          <div className="work-stats-badge">
-            <span className="stats-dot" />
-            <span className="stats-text">
-              Showing <strong>{filteredProjects.length}</strong> of{" "}
-              <strong>{projects.length}</strong> Systems
-            </span>
+          <div className="work-header-tools">
+            <div className="work-stats-badge">
+              <span className="stats-dot" />
+              <span className="stats-text">
+                Showing <strong>{filteredProjects.length}</strong> of{" "}
+                <strong>{projects.length}</strong> Projects
+              </span>
+            </div>
+            <div className="project-view-switch" role="group" aria-label="Project display style">
+              <button type="button" aria-pressed={projectStyle === "bento"} className={projectStyle === "bento" ? "is-active" : ""} onClick={() => setProjectStyle("bento")}>Bento</button>
+              <button type="button" aria-pressed={projectStyle === "editorial"} className={projectStyle === "editorial" ? "is-active" : ""} onClick={() => setProjectStyle("editorial")}>Editorial</button>
+            </div>
           </div>
         </div>
 
@@ -115,8 +122,8 @@ export default function Work() {
 
         {/* Bento Grid */}
         {filteredProjects.length > 0 ? (
-          <div className="bento-grid">
-            {projects.map((p, idx) => (
+          <div className={`bento-grid${projectStyle === "editorial" ? " project-grid-editorial" : ""}`}>
+            {filteredProjects.map((p, idx) => (
               <ProjectCard
                 key={p.id}
                 project={p}
