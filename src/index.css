@@ -1788,7 +1788,7 @@ header {
   gap: 4rem;
   align-items: center;
 }
-@media (min-width: 768px) {
+@media (min-width: 980px) {
   .about-grid {
     grid-template-columns: 5fr 7fr;
     gap: 5rem;
@@ -1796,6 +1796,11 @@ header {
 }
 .portrait-wrap {
   position: relative;
+  width: min(100%, 28rem);
+  margin-inline: auto;
+}
+@media (min-width: 980px) {
+  .portrait-wrap { width: auto; margin-inline: 0; }
 }
 .portrait-frame {
   aspect-ratio: 4/5;
@@ -1808,6 +1813,7 @@ header {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 40%;
   opacity: 0.8;
   filter: grayscale(1);
   transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94), opacity 0.7s, filter 0.7s;
@@ -1826,25 +1832,20 @@ header {
 }
 .polaroid {
   position: absolute;
-  bottom: -1.5rem;
-  right: -1.5rem;
-  width: 12rem;
+  bottom: -2rem;
+  right: -1rem;
+  width: clamp(8rem, 25vw, 12rem);
   background: var(--surface-top);
   padding: 0.65rem 0.65rem 2.5rem 0.65rem;
   border: 1px solid rgba(255, 255, 255, 0.1);
   box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.7);
   transform: rotate(-3deg);
-  display: none;
-}
-@media (min-width: 768px) {
-  .polaroid {
-    display: block;
-  }
 }
 .polaroid img {
   width: 100%;
   aspect-ratio: 1;
   object-fit: cover;
+  object-position: 35% 80%;
   margin-bottom: 0.5rem;
   filter: grayscale(1);
   transition: filter 0.5s;
@@ -1855,7 +1856,7 @@ header {
 .polaroid-txt {
   font-family: var(--font-c);
   font-size: 1.1rem;
-  color: #000;
+  color: var(--text);
   line-height: 1.2;
   font-weight: 700;
 }

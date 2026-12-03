@@ -8,14 +8,9 @@ export const profile = {
   github: "https://github.com/Me-FoxXY",
   githubUsername: "Me-FoxXY",
 
-  // TODO(rahul): replace with your real LinkedIn profile URL
-  // (e.g. https://www.linkedin.com/in/rahul-rm). Until then it is hidden
-  // from the UI by `linkedinReady` below rather than shipping a dead link.
-  linkedin: "https://www.linkedin.com/in/your-handle",
+  linkedin: "https://www.linkedin.com/in/rahul-r-m-as4548/",
 
-  // TODO(rahul): replace with your real Instagram URL, then flip
-  // `instagramReady` below. Hidden until then rather than a dead link.
-  instagram: "https://www.instagram.com/your-handle",
+  instagram: "https://instagram.com/rx_hul_r_m",
 
   // Drop your CV at public/downloads/rahul-rm-resume.pdf, then flip
   // `resumeReady` to true to surface the download in the nav, contact
@@ -23,11 +18,9 @@ export const profile = {
   resume: "/downloads/rahul-rm-resume.pdf",
 } as const;
 
-/** Flip to true once a real LinkedIn URL is set above. */
-export const linkedinReady = false;
+export const linkedinReady = true;
 
-/** Flip to true once a real Instagram URL is set above. */
-export const instagramReady = false;
+export const instagramReady = true;
 
 /** Flip to true once public/downloads/rahul-rm-resume.pdf exists. */
 export const resumeReady = false;
