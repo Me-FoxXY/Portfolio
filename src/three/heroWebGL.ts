@@ -1,4 +1,5 @@
 import { heroColors } from "../theme/themes";
+import { prefersReducedMotion } from "../lib/motion";
 
 /**
  * Full-screen animated value-noise background (raw WebGL, no library).
@@ -99,9 +100,9 @@ export function initHeroWebGL(
   const uBlobLoc = gl.getUniformLocation(prog, "uBlob");
 
   let raf = 0;
-  const draw = (ts: number) => {
-    raf = requestAnimationFrame(draw);
-    if (!isActive() || document.hidden) return;
+  // Draw a single frame at time `ts`. Used both by the animation loop and, under
+  // reduced-motion, once on its own so the hero shows a static noise field.
+  const renderFrame = (ts: number) => {
     if (
       canvas.width !== (canvas.clientWidth || window.innerWidth) ||
       canvas.height !== (canvas.clientHeight || window.innerHeight)
@@ -118,7 +119,18 @@ export function initHeroWebGL(
     gl.uniform3fv(uBlobLoc, heroColors.blob);
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
   };
-  raf = requestAnimationFrame(draw);
+  const draw = (ts: number) => {
+    raf = requestAnimationFrame(draw);
+    if (!isActive() || document.hidden) return;
+    renderFrame(ts);
+  };
+
+  if (prefersReducedMotion()) {
+    // Honour "reduce motion": paint one static frame, never start the rAF loop.
+    renderFrame(0);
+  } else {
+    raf = requestAnimationFrame(draw);
+  }
 
   // NOTE: cleanup intentionally does NOT call loseContext(). This canvas is a
   // persistent DOM node; under React StrictMode the effect runs mount → cleanup

@@ -1,4 +1,5 @@
 import * as THREE from "three";
+import { prefersReducedMotion } from "../lib/motion";
 
 /**
  * Three.js field of 500 "R"/"M" letter sprites with cursor repulsion and a
@@ -29,6 +30,7 @@ export function initHeroParticles(
     obj: THREE.Sprite;
     basePos: THREE.Vector3;
     velocity: THREE.Vector3;
+    drift: THREE.Vector3;
   }[] = [];
   const group = new THREE.Group();
   scene.add(group);
@@ -62,10 +64,19 @@ export function initHeroParticles(
       (Math.random() - 0.5) * 5,
     );
     sprite.scale.set(0.15, 0.15, 1);
+    // Per-particle dispersal vector: scatter outward from centre, lift upward,
+    // and drift slightly toward the camera so the field "flies past" and
+    // dissolves as the hero scrolls away into the Work grid.
+    const outward = sprite.position.clone().normalize();
+    if (!Number.isFinite(outward.x)) outward.set(0, 1, 0);
+    const drift = outward
+      .multiplyScalar(4 + Math.random() * 6)
+      .add(new THREE.Vector3(0, 2 + Math.random() * 4, 1 + Math.random() * 3));
     particles.push({
       obj: sprite,
       basePos: sprite.position.clone(),
       velocity: new THREE.Vector3(),
+      drift,
     });
     group.add(sprite);
   }
@@ -95,6 +106,21 @@ export function initHeroParticles(
   };
   window.addEventListener("resize", onResize);
 
+  // Scroll-continuity: 0 while the hero fills the viewport, → 1 as it scrolls
+  // out of the top. Drives the particle dispersal/fade below.
+  const hero = container.closest<HTMLElement>("#home");
+  let scrollProgress = 0;
+  const updateProgress = () => {
+    if (!hero) return;
+    const r = hero.getBoundingClientRect();
+    scrollProgress = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height)));
+  };
+  window.addEventListener("scroll", updateProgress, { passive: true });
+  updateProgress();
+
+  const tmpTarget = new THREE.Vector3();
+  const origin = new THREE.Vector3(0, 0, 0);
+
   let raf = 0;
   const animate = () => {
     raf = requestAnimationFrame(animate);
@@ -111,19 +137,33 @@ export function initHeroParticles(
         .normalize();
       if (dist < 3) p.velocity.add(dir.multiplyScalar(force));
 
-      const target = isClicked ? new THREE.Vector3(0, 0, 0) : p.basePos;
+      // Target = rest position, pulled toward the dispersal point as the hero
+      // scrolls out (or to the origin while the pointer is held / imploding).
+      if (isClicked) {
+        tmpTarget.copy(origin);
+      } else {
+        tmpTarget.copy(p.basePos).addScaledVector(p.drift, scrollProgress);
+      }
       const spring = new THREE.Vector3()
-        .subVectors(target, p.obj.position)
+        .subVectors(tmpTarget, p.obj.position)
         .multiplyScalar(0.02);
       p.velocity.add(spring);
       p.velocity.multiplyScalar(0.95);
       p.obj.position.add(p.velocity);
-      p.obj.material.opacity = Math.max(0.2, 0.6 - dist * 0.1);
+      // Fade out as the field disperses so the exit feels continuous.
+      const base = Math.max(0.2, 0.6 - dist * 0.1);
+      p.obj.material.opacity = base * (1 - scrollProgress);
     }
 
     renderer.render(scene, camera);
   };
-  animate();
+
+  if (prefersReducedMotion()) {
+    // Honour "reduce motion": render the letter field once at rest, no loop.
+    renderer.render(scene, camera);
+  } else {
+    animate();
+  }
 
   return () => {
     cancelAnimationFrame(raf);
@@ -131,6 +171,7 @@ export function initHeroParticles(
     window.removeEventListener("mousedown", onDown);
     window.removeEventListener("mouseup", onUp);
     window.removeEventListener("resize", onResize);
+    window.removeEventListener("scroll", updateProgress);
     texR.dispose();
     texM.dispose();
     particles.forEach((p) => p.obj.material.dispose());

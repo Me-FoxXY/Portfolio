@@ -1,12 +1,11 @@
 import WordReveal from "./WordReveal";
 import { useInView } from "../hooks/useInView";
 
-// NOTE: portrait + polaroid use the original placeholder images. Drop a real
-// portrait into /public and swap these two src values when ready.
-const PORTRAIT =
-  "https://lh3.googleusercontent.com/aida-public/AB6AXuAA3Quo7Nzfx1mJvNSyiNaIgz8ConyaEv6bP0FX5-Gb7dTh7Gw_ABcP-0xskSUxd376JbI09elJPARdKooKWjnUnI_ZTDsBCwZOEa03iHBpi6eSzbzVcmsiusYgvn3HOxykQEL2tjJwy48OPGPwSLUprN7Rs1fBhPIrxnY8Ortb9Gx_gz5hJUVFOcN_5UgoWixPfyV24e7lIHWOPGPwbVkmm_Lzt0M5WhhfVI6_w3CpR_CEvhaKOOcXVf3oL-YfU_ReNeh21Zt18UZO";
-const POLAROID =
-  "https://lh3.googleusercontent.com/aida-public/AB6AXuAyWsFT0-l5f5RpL78Ux5WG1lFQEENtcXifyfxtH7XTmynRO_nYI634kszgQApELC_MRCTdrAyY8Hjtu90BmR3OV3YaooEFMNEAWw1ygesTGwO8jHiRPaEGXofkwlvnpBI3fLmtZ41VsTjpSPJTMGnLJAbsV1LVKb0fOrikSS0bLXvMY8QtYZLZb86-56z22gAzoTyZKI-_FTRK5mhEhVbHu49jHdeghS_5b0Jh9HYMPCbvexjtw6LhpqybRiT--vL1A37RGdE-b_3Y";
+// Self-hosted, on-brand placeholders (no external hotlink, no stand-in face).
+// TODO(rahul): drop your real portrait + a candid/lens shot into /public and
+// point these at them, e.g. "/portrait.jpg" and "/polaroid.jpg".
+const PORTRAIT = "/portrait-placeholder.svg";
+const POLAROID = "/polaroid-placeholder.svg";
 
 /** About / manifesto section. */
 export default function About() {

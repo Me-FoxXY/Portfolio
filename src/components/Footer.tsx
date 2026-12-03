@@ -1,6 +1,5 @@
 import { useInView } from "../hooks/useInView";
-
-const GITHUB = "https://github.com/Me-FoxXY";
+import { profile, linkedinReady, instagramReady } from "../data/profile";
 
 const marquee = [
   "React",
@@ -34,15 +33,19 @@ export default function Footer() {
       <div className="footer-row">
         <p className="footer-copy">© 2026 Rahul R.M. — Engineered for the Fun Web</p>
         <div className="footer-links">
-          <a href={GITHUB} className="hov magnetic" target="_blank" rel="noopener noreferrer">
+          <a href={profile.github} className="hov magnetic" target="_blank" rel="noopener noreferrer">
             Github
           </a>
-          <a href="#" className="hov magnetic">
-            LinkedIn
-          </a>
-          <a href="#" className="hov magnetic">
-            Instagram
-          </a>
+          {linkedinReady && (
+            <a href={profile.linkedin} className="hov magnetic" target="_blank" rel="noopener noreferrer">
+              LinkedIn
+            </a>
+          )}
+          {instagramReady && (
+            <a href={profile.instagram} className="hov magnetic" target="_blank" rel="noopener noreferrer">
+              Instagram
+            </a>
+          )}
         </div>
       </div>
     </footer>

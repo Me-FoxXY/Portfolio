@@ -6,8 +6,10 @@ import Nav from "./components/Nav";
 import ThemeSelector from "./components/ThemeSelector";
 import Hero from "./components/Hero";
 import Work from "./components/Work";
+import CommandPalette from "./components/CommandPalette";
 import IntroShowcase from "./components/IntroShowcase";
 import TechStack from "./components/TechStack";
+import GitHubActivity from "./components/GitHubActivity";
 import About from "./components/About";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -75,15 +77,18 @@ export default function App() {
 
   return (
     <>
+      <a className="skip-link" href="#work">Skip to content</a>
       <Overlays />
       <Cursor />
       <Nav />
       <ThemeSelector />
-      <main>
+      <CommandPalette />
+      <main id="main">
         <Hero introEffect={applied} />
         <Work />
         <IntroShowcase appliedIntro={appliedIntro} onApply={applyIntro} />
         <TechStack />
+        <GitHubActivity />
         <About />
         <Contact />
       </main>

@@ -8,6 +8,13 @@ export interface Project {
   description: string;
   image: string;
   imageAlt: string;
+  /**
+   * Optional muted screen-capture (webp/mp4) shown on card hover/focus as a
+   * live demo reel. Falls back to the static `image` when absent or under
+   * reduced-motion. Drop captures in /public/thumbs and set e.g.
+   * `preview: "thumbs/constellations-preview.webm"`.
+   */
+  preview?: string;
   tagA: string;
   tagB: string;
   categories: ProjectCategory[];
@@ -192,6 +199,30 @@ export const projects: Project[] = [
       "CSV and PDF export plus encrypted JSON backup and restore support data portability.",
       "Biometric or device-credential app lock is available; app lock does not encrypt the Room database."
     ],
+  },
+  {
+    id: "bike-price-tracker",
+    title: "Bike Price Tracker",
+    shortDesc: "A full-stack Android tracker for real bike & car prices, with on-road estimates by state.",
+    description:
+      "A vehicle price tracker for bikes and cars: a seeded catalogue with daily real-price scraping, plus client-side on-road price estimates from a per-state road-tax model. A Kotlin Android client backed by a Cloudflare Workers + D1 API and TypeScript scrapers.",
+    image: "thumbs/bike-price-tracker.svg",
+    imageAlt: "Bike Price Tracker — price trend preview",
+    tagA: "Full Stack",
+    tagB: "Android + Workers API",
+    categories: ["fullstack", "frontend"],
+    year: "2026",
+    role: "Full Stack Developer",
+    status: "prototype",
+    metric: "In progress · Bikes & cars",
+    technologies: ["Kotlin", "Jetpack Compose", "Cloudflare Workers", "D1 (SQLite)", "TypeScript"],
+    highlights: [
+      "Kotlin Android client backed by a Cloudflare Workers + D1 API and TypeScript scrapers.",
+      "Hand-seeded SQL-migration catalogue of bikes and cars; a weekly crawl discovers new models.",
+      "Real on-road prices scraped on demand and via a daily cron (BikeWale / CarWale).",
+      "Client-side on-road price estimates from a per-state road-tax model.",
+    ],
+    code: "https://github.com/Me-FoxXY/Bike-price-tracker",
   },
 ];
 
