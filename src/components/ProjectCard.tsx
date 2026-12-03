@@ -1,6 +1,7 @@
 import React, { useRef } from "react";
 import type { Project, ProjectCategory } from "../data/projects";
 import { useInView } from "../hooks/useInView";
+import { prefersReducedMotion } from "../lib/motion";
 
 interface ProjectCardProps {
   project: Project;
@@ -53,6 +54,17 @@ export default function ProjectCard({
 
   const num = String(index + 1).padStart(2, "0");
 
+  // Live preview reel: only when a capture exists and motion is allowed.
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const showPreview = Boolean(project.preview) && !prefersReducedMotion();
+  const playPreview = () => videoRef.current?.play().catch(() => {});
+  const pausePreview = () => {
+    const v = videoRef.current;
+    if (!v) return;
+    v.pause();
+    v.currentTime = 0;
+  };
+
   return (
     <article
       ref={inViewRef}
@@ -68,6 +80,10 @@ export default function ProjectCard({
         ref={cardRef}
         className="bento-card spotlight-card hov"
         onMouseMove={handleMouseMove}
+        onMouseEnter={showPreview ? playPreview : undefined}
+        onMouseLeave={showPreview ? pausePreview : undefined}
+        onFocusCapture={showPreview ? playPreview : undefined}
+        onBlurCapture={showPreview ? pausePreview : undefined}
         onClick={() => onOpenDetails(project)}
       >
         {/* Spotlight Glow Highlight */}
@@ -98,6 +114,18 @@ export default function ProjectCard({
               decoding="async"
               referrerPolicy="no-referrer"
             />
+            {showPreview && (
+              <video
+                ref={videoRef}
+                className="bento-thumb-video"
+                src={project.preview}
+                muted
+                loop
+                playsInline
+                preload="none"
+                aria-hidden="true"
+              />
+            )}
             <div className="bento-thumb-overlay" />
           </div>
 

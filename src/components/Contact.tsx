@@ -1,8 +1,9 @@
 import { useRef, useState } from "react";
 import { useInView } from "../hooks/useInView";
+import { profile, linkedinReady, resumeReady } from "../data/profile";
 
-const GITHUB = "https://github.com/Me-FoxXY";
-const EMAIL = "rmrahul735@gmail.com";
+const GITHUB = profile.github;
+const EMAIL = profile.email;
 
 // Web3Forms access key from .env file (VITE_WEB3FORMS_ACCESS_KEY)
 const ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY as string | undefined;
@@ -137,14 +138,26 @@ export default function Contact() {
               >
                 Github ↗
               </a>
-              <a
-                href="https://linkedin.com"
-                className="hov"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                LinkedIn ↗
-              </a>
+              {linkedinReady && (
+                <a
+                  href={profile.linkedin}
+                  className="hov"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  LinkedIn ↗
+                </a>
+              )}
+              {resumeReady && (
+                <a
+                  href={profile.resume}
+                  className="hov"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Résumé ↗
+                </a>
+              )}
             </div>
           </div>
 

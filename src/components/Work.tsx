@@ -1,17 +1,29 @@
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import { filters, projects, type Project, type ProjectCategory } from "../data/projects";
 import ProjectCard from "./ProjectCard";
 import ProjectModal from "./ProjectModal";
 import WordReveal from "./WordReveal";
 import { useInView } from "../hooks/useInView";
+import { OPEN_PROJECT_EVENT } from "./CommandPalette";
 
 /** Selected Projects — Modern Bento Grid with Spotlight Glow, Search & Interactive Case Studies. */
 export default function Work() {
   const [activeCategory, setActiveCategory] = useState<"all" | ProjectCategory>("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
-  const [projectStyle, setProjectStyle] = useState<"bento" | "editorial">("bento");
+  const [projectStyle, setProjectStyle] = useState<"bento" | "editorial" | "gallery">("gallery");
   const [sectionRef, inView] = useInView<HTMLElement>();
+
+  // Let the command palette open a case study by project id.
+  useEffect(() => {
+    const onOpen = (e: Event) => {
+      const id = (e as CustomEvent<string>).detail;
+      const match = projects.find((p) => p.id === id);
+      if (match) setSelectedProject(match);
+    };
+    window.addEventListener(OPEN_PROJECT_EVENT, onOpen);
+    return () => window.removeEventListener(OPEN_PROJECT_EVENT, onOpen);
+  }, []);
 
   // Filtered projects count computation
   const filteredProjects = useMemo(() => {
@@ -70,6 +82,7 @@ export default function Work() {
             <div className="project-view-switch" role="group" aria-label="Project display style">
               <button type="button" aria-pressed={projectStyle === "bento"} className={projectStyle === "bento" ? "is-active" : ""} onClick={() => setProjectStyle("bento")}>Bento</button>
               <button type="button" aria-pressed={projectStyle === "editorial"} className={projectStyle === "editorial" ? "is-active" : ""} onClick={() => setProjectStyle("editorial")}>Editorial</button>
+              <button type="button" aria-pressed={projectStyle === "gallery"} className={projectStyle === "gallery" ? "is-active" : ""} onClick={() => setProjectStyle("gallery")}>Gallery</button>
             </div>
           </div>
         </div>
@@ -122,7 +135,7 @@ export default function Work() {
 
         {/* Bento Grid */}
         {filteredProjects.length > 0 ? (
-          <div className={`bento-grid${projectStyle === "editorial" ? " project-grid-editorial" : ""}`}>
+          <div className={`bento-grid${projectStyle === "editorial" ? " project-grid-editorial" : projectStyle === "gallery" ? " project-grid-gallery" : ""}`}>
             {filteredProjects.map((p, idx) => (
               <ProjectCard
                 key={p.id}

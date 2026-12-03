@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Rahul R.M. — Full Stack Developer & Creative Technologist">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161616"/>
+      <stop offset="1" stop-color="#0d0d0d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="30%" r="55%">
+      <stop offset="0" stop-color="#ff4d3a" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ff4d3a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- Monogram -->
+  <g transform="translate(905 150)" opacity="0.9">
+    <circle cx="90" cy="110" r="118" fill="none" stroke="#ff4d3a" stroke-opacity="0.35" stroke-width="2"/>
+    <circle cx="90" cy="110" r="150" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+    <text x="90" y="110" font-family="Playfair Display, Georgia, serif" font-size="150" font-weight="700"
+          fill="#e5e2e1" text-anchor="middle" dominant-baseline="central">R<tspan fill="#ff4d3a">·</tspan>M</text>
+  </g>
+
+  <!-- Eyebrow -->
+  <text x="90" y="250" font-family="JetBrains Mono, monospace" font-size="24" letter-spacing="6"
+        fill="#ff4d3a" fill-opacity="0.9">PORTFOLIO · 2026</text>
+
+  <!-- Name -->
+  <text x="86" y="360" font-family="Playfair Display, Georgia, serif" font-size="120" font-weight="700"
+        fill="#e5e2e1">Rahul R.M.</text>
+
+  <!-- Title -->
+  <text x="90" y="430" font-family="Space Grotesk, sans-serif" font-size="38" font-weight="500"
+        fill="#c9c6c4">Full Stack Developer &amp; Creative Technologist</text>
+
+  <!-- Stack chips -->
+  <g font-family="JetBrains Mono, monospace" font-size="22" fill="#adcfb0">
+    <text x="90" y="520">React</text>
+    <text x="210" y="520" fill="#6a6a6a">/</text>
+    <text x="235" y="520">Three.js</text>
+    <text x="385" y="520" fill="#6a6a6a">/</text>
+    <text x="410" y="520">WebGL</text>
+    <text x="530" y="520" fill="#6a6a6a">/</text>
+    <text x="555" y="520">TypeScript</text>
+    <text x="745" y="520" fill="#6a6a6a">/</text>
+    <text x="770" y="520">Next.js</text>
+  </g>
+
+  <rect x="90" y="556" width="1020" height="1" fill="#ffffff" fill-opacity="0.08"/>
+  <text x="90" y="595" font-family="JetBrains Mono, monospace" font-size="20" fill="#969085">rahul-rm.vercel.app</text>
+</svg>

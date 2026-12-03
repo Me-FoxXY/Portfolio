@@ -1,9 +1,15 @@
 import { useEffect, useState } from "react";
+import { OPEN_CMDK_EVENT } from "./CommandPalette";
+import { profile, resumeReady } from "../data/profile";
+
+const openPalette = () =>
+  window.dispatchEvent(new CustomEvent(OPEN_CMDK_EVENT));
 
 const links = [
   { href: "#work", label: "Work" },
   { href: "#intro-lab", label: "Intro Lab" },
   { href: "#stack", label: "Stack" },
+  { href: "#activity", label: "Activity" },
   { href: "#about", label: "About" },
   { href: "#contact", label: "Contact" },
 ];
@@ -13,6 +19,7 @@ const curtainLinks = [
   { href: "#work", label: "Work" },
   { href: "#intro-lab", label: "Intro Lab" },
   { href: "#stack", label: "Stack" },
+  { href: "#activity", label: "Activity" },
   { href: "#about", label: "Archive" },
   { href: "#contact", label: "Contact" },
 ];
@@ -42,7 +49,23 @@ export default function Nav() {
               </a>
             </li>
           ))}
+          {resumeReady && (
+            <li>
+              <a href={profile.resume} className="hov magnetic" target="_blank" rel="noopener noreferrer">
+                Résumé
+              </a>
+            </li>
+          )}
         </ul>
+        <button
+          className="nav-cmdk hov magnetic"
+          aria-label="Open command palette"
+          title="Command palette (⌘K)"
+          onClick={openPalette}
+        >
+          <span aria-hidden="true">⌘</span>
+          <span className="nav-cmdk-key">K</span>
+        </button>
         <button
           className="menu-toggle hov magnetic"
           aria-label="Open navigation"
