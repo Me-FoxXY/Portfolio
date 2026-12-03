@@ -25,6 +25,7 @@ export interface Project {
   metric?: string;
   technologies: string[];
   highlights: string[];
+  caseStudy?: { challenge: string; approach: string; result: string };
   live?: string;
   code?: string;
   additionalCode?: { label: string; url: string }[];
@@ -47,14 +48,19 @@ export const projects: Project[] = [
     year: "2026",
     role: "Lead Creative Technologist",
     status: "live",
-    metric: "60 FPS Organic Flight Paths",
+    metric: "Flight simulation · generative audio",
     technologies: ["React", "TypeScript", "Web Audio API", "SVG Morphing", "Tailwind CSS"],
     highlights: [
       "Procedural flocking algorithms and Bezier flight trajectory calculations.",
       "Custom Web Audio API synthesizer generating dynamic biophilic ambient tones.",
       "Interactive 4-stage metamorphosis timeline with fluid micro-animations.",
-      "Zero external physics library dependencies for lightweight sub-50ms paint."
+      "Flight movement is built without a separate physics engine."
     ],
+    caseStudy: {
+      challenge: "Make an educational butterfly sanctuary feel alive without turning it into a passive animation.",
+      approach: "I built procedural flight paths, an interactive metamorphosis timeline, a habitat garden, and a synthesized Web Audio soundscape around direct visitor input.",
+      result: "Visitors can explore species, shape a habitat, and experience the lifecycle through interaction. The live demo and source show the complete implementation."
+    },
     live: "https://butterflies.vercel.app/",
     code: "https://github.com/Me-FoxXY/Butterflies",
   },
@@ -69,7 +75,7 @@ export const projects: Project[] = [
     tagA: "WebGL / 3D",
     tagB: "Custom Shaders",
     categories: ["frontend", "creative"],
-    featured: true,
+    featured: false,
     year: "2026",
     role: "Graphics & Frontend Engineer",
     status: "live",
@@ -77,7 +83,7 @@ export const projects: Project[] = [
     technologies: ["Three.js", "GLSL Shaders", "TypeScript", "HYG Astronomical Data", "Vite"],
     highlights: [
       "Custom GLSL point-sprite shaders computing blackbody radiation temperature colors.",
-      "Optimized binary point-cloud buffer geometry achieving solid 60 FPS rendering.",
+      "Optimized binary point-cloud buffer geometry for dense star rendering.",
       "Smooth quaternion-interpolated camera choreography along constellation paths.",
       "Real-time celestial coordinate search and interactive magnitude filtering."
     ],
@@ -89,8 +95,8 @@ export const projects: Project[] = [
     title: "Discord Community Platform",
     shortDesc: "A multi-server home for community storefronts, member perks and trusted operations.",
     description: "A Discord connected platform for community-owned storefronts, UPI checkout, staff workflows and recoverable role delivery. Each server manages its own products, staff and settings, while onboarding and public discovery remain approval based.",
-    image: "thumbs/discord-community-platform.webp",
-    imageAlt: "Discord Community Platform forest storefront preview",
+    image: "thumbs/discord-community-platform.svg",
+    imageAlt: "Illustration of the Discord Community Platform review and role delivery workflow",
     tagA: "Full Stack",
     tagB: "Discord Platform",
     categories: ["fullstack"],
@@ -106,6 +112,11 @@ export const projects: Project[] = [
       "Manual payment review is saved before role assignment, with retryable delivery failures.",
       "Approval based onboarding and reviewed community discovery."
     ],
+    caseStudy: {
+      challenge: "Community perks often span disconnected payment evidence, staff decisions, and Discord role changes.",
+      approach: "I separated storefront data by server, kept bot tokens with community-hosted workers, and recorded manual payment approval before attempting role delivery.",
+      result: "The prototype keeps payment review and role delivery as distinct, traceable states; staff can retry failed delivery. The repository documents the operational boundaries."
+    },
     code: "https://github.com/Me-FoxXY/Discord-Community-Platform",
   },
   {
@@ -188,6 +199,7 @@ export const projects: Project[] = [
     tagA: "Android App",
     tagB: "Offline-first Finance",
     categories: ["frontend", "fullstack"],
+    featured: true,
     year: "2026",
     role: "Android Developer",
     status: "prototype",
@@ -199,6 +211,11 @@ export const projects: Project[] = [
       "CSV and PDF export plus encrypted JSON backup and restore support data portability.",
       "Biometric or device-credential app lock is available; app lock does not encrypt the Room database."
     ],
+    caseStudy: {
+      challenge: "Keep a personal ledger useful without an account or network connection while preserving exact totals and portable data.",
+      approach: "I used Room for local records, integer minor units for calculations, and Android's document picker for CSV, PDF, and passphrase-protected JSON backup and restore.",
+      result: "The native Android app supports offline budgeting and data export. App lock protects access to the UI; the Room database itself is not encrypted. Physical-device visual and accessibility review is still pending."
+    },
   },
   {
     id: "bike-price-tracker",

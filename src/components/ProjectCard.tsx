@@ -84,7 +84,6 @@ export default function ProjectCard({
         onMouseLeave={showPreview ? pausePreview : undefined}
         onFocusCapture={showPreview ? playPreview : undefined}
         onBlurCapture={showPreview ? pausePreview : undefined}
-        onClick={() => onOpenDetails(project)}
       >
         {/* Spotlight Glow Highlight */}
         <div className="spotlight-glow" />
@@ -136,9 +135,6 @@ export default function ProjectCard({
             </div>
           )}
 
-          <div className="bento-hover-prompt">
-            <span>Explore Case Study ↗</span>
-          </div>
         </div>
 
         {/* Card Body */}
@@ -152,14 +148,14 @@ export default function ProjectCard({
 
           {/* Tech tags preview */}
           <div className="bento-tech-cloud">
-            {project.technologies.slice(0, project.featured ? 5 : 4).map((tech) => (
+            {project.technologies.slice(0, 3).map((tech) => (
               <span key={tech} className="tech-badge">
                 {tech}
               </span>
             ))}
-            {project.technologies.length > (project.featured ? 5 : 4) && (
+            {project.technologies.length > 3 && (
               <span className="tech-badge tech-badge-more">
-                +{project.technologies.length - (project.featured ? 5 : 4)}
+                +{project.technologies.length - 3}
               </span>
             )}
           </div>
@@ -169,6 +165,7 @@ export default function ProjectCard({
             <button
               type="button"
               className="bento-detail-trigger hov"
+              aria-label={`Read the ${project.title} case study`}
               onClick={(e) => {
                 e.stopPropagation();
                 onOpenDetails(project);

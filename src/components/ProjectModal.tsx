@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
 import type { Project } from "../data/projects";
 
@@ -8,11 +8,22 @@ interface ProjectModalProps {
 }
 
 export default function ProjectModal({ project, onClose }: ProjectModalProps) {
+  const dialogRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!project) return;
+    const previouslyFocused = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    const dialog = dialogRef.current;
+    dialog?.querySelector<HTMLButtonElement>(".modal-close-btn")?.focus();
 
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
+      if (e.key !== "Tab" || !dialog) return;
+      const focusable = Array.from(dialog.querySelectorAll<HTMLElement>('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')).filter((element) => element.getClientRects().length > 0);
+      if (!focusable.length) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     };
 
     // Lock background scroll
@@ -23,6 +34,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
     return () => {
       document.body.style.overflow = origOverflow;
       window.removeEventListener("keydown", handleKeyDown);
+      previouslyFocused?.focus();
     };
   }, [project, onClose]);
 
@@ -37,6 +49,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
 
   const modalContent = (
     <div
+      ref={dialogRef}
       className="modal-backdrop"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
@@ -151,6 +164,14 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                 <h3 className="modal-subtitle">Overview</h3>
                 <p className="modal-desc">{project.description}</p>
               </div>
+
+              {project.caseStudy && (
+                <div className="modal-case-study">
+                  <div className="modal-section"><h3 className="modal-subtitle">Challenge</h3><p className="modal-desc">{project.caseStudy.challenge}</p></div>
+                  <div className="modal-section"><h3 className="modal-subtitle">My approach</h3><p className="modal-desc">{project.caseStudy.approach}</p></div>
+                  <div className="modal-section"><h3 className="modal-subtitle">Result & current status</h3><p className="modal-desc">{project.caseStudy.result}</p></div>
+                </div>
+              )}
 
               {project.highlights && project.highlights.length > 0 && (
                 <div className="modal-section">

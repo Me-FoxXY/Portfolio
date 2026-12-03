@@ -28,6 +28,7 @@ export default function Work() {
   // Filtered projects count computation
   const filteredProjects = useMemo(() => {
     const q = searchQuery.toLowerCase().trim();
+    const featuredOrder = ["noir-ledger", "butterfly-bloom", "discord-community-platform"];
     return projects.filter((p) => {
       const matchesCat =
         activeCategory === "all" || p.categories.includes(activeCategory);
@@ -40,6 +41,10 @@ export default function Work() {
         p.tagB.toLowerCase().includes(q);
 
       return matchesCat && matchesSearch;
+    }).sort((a, b) => {
+      const aRank = featuredOrder.indexOf(a.id);
+      const bRank = featuredOrder.indexOf(b.id);
+      return (aRank === -1 ? featuredOrder.length : aRank) - (bRank === -1 ? featuredOrder.length : bRank);
     });
   }, [activeCategory, searchQuery]);
 
@@ -65,7 +70,7 @@ export default function Work() {
         {/* Section Header */}
         <div className="work-header">
           <div className="work-header-left">
-            <p className="section-eyebrow">Craft & Engineering / 2024–2026</p>
+            <p className="section-eyebrow">Selected work / 2024–2026</p>
             <h2 className={"section-heading focus-text" + (inView ? " is-in-focus" : "")}>
               <WordReveal words={[{ text: "Featured" }, { text: "Creations" }]} />
             </h2>
@@ -134,6 +139,9 @@ export default function Work() {
         </div>
 
         {/* Bento Grid */}
+        {activeCategory === "all" && !searchQuery.trim() && (
+          <p className="work-project-intro">Start with three detailed case studies: Noir Ledger, Butterfly Bloom, and Discord Community Platform. Browse the remaining experiments and products below.</p>
+        )}
         {filteredProjects.length > 0 ? (
           <div className={`bento-grid${projectStyle === "editorial" ? " project-grid-editorial" : projectStyle === "gallery" ? " project-grid-gallery" : ""}`}>
             {filteredProjects.map((p, idx) => (

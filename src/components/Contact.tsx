@@ -8,7 +8,7 @@ const EMAIL = profile.email;
 // Web3Forms access key from .env file (VITE_WEB3FORMS_ACCESS_KEY)
 const ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY as string | undefined;
 
-type Status = "idle" | "sending" | "sent" | "error";
+type Status = "idle" | "sending" | "sent" | "draft" | "error";
 
 export default function Contact() {
   const [status, setStatus] = useState<Status>("idle");
@@ -54,8 +54,7 @@ export default function Contact() {
       )}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
       window.open(mailtoUrl, "_blank");
 
-      setStatus("sent");
-      form.reset();
+      setStatus("draft");
       window.setTimeout(() => setStatus("idle"), 5000);
       return;
     }
@@ -96,6 +95,8 @@ export default function Contact() {
   const buttonLabel =
     status === "sending"
       ? "Sending Message…"
+      : status === "draft"
+      ? "Email Draft Opened"
       : status === "sent"
       ? "Message Sent Successfully ✓"
       : "Send Message →";
@@ -227,6 +228,10 @@ export default function Contact() {
               <p className="form-note form-note-success">
                 Thank you! Your message has been sent. I'll get back to you shortly.
               </p>
+            )}
+
+            {status === "draft" && (
+              <p className="form-note" role="status">Your email app opened a draft. Send it there to complete your message.</p>
             )}
 
             {status === "error" && (

@@ -35,8 +35,10 @@ export default function Hero({ introEffect }: { introEffect?: { concept: IntroCo
     io.observe(section);
 
     const isActive = () => activeRef.current;
-    const disposeGL = initHeroWebGL(canvas, isActive);
-    const disposeParticles = initHeroParticles(three, isActive);
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const narrowScreen = window.matchMedia("(max-width: 760px)").matches;
+    const disposeGL = !reduceMotion && !narrowScreen ? initHeroWebGL(canvas, isActive) : () => {};
+    const disposeParticles = !reduceMotion ? initHeroParticles(three, isActive) : () => {};
 
     return () => {
       io.disconnect();
@@ -67,9 +69,9 @@ export default function Hero({ introEffect }: { introEffect?: { concept: IntroCo
             <div className="hero-typewriter-wrap">
               <p
                 className="hero-type"
-                aria-label="Full Stack Developer & Frontend Designer"
+                aria-label="Full Stack Developer and Part-time Photographer"
               >
-                Full Stack Developer &amp; Frontend Designer
+                Full Stack Developer &amp; Part-time Photographer
               </p>
             </div>
           </div>

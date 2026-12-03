@@ -23,7 +23,8 @@ export default function IntroShowcase({ appliedIntro, onApply }: IntroShowcasePr
           <div>
             <p className="section-eyebrow">Five concepts / Twenty-one visual modes</p>
             <h2 className="section-heading">Intro <span>Lab</span></h2>
-            <p className="intro-lab-copy">Each concept below previews its original artwork. Choose a mode to preview its animation, then apply that visual layer behind Rahul R.M. and the existing intro copy.</p>
+            <p className="intro-lab-copy">A reusable collection of intros I designed and built. Preview a mode, apply it to this portfolio, or download the standalone HTML collection for your own project.</p>
+            <p className="intro-lab-steps">01 Preview a mode <span>→</span> 02 Apply it here <span>→</span> 03 Download and adapt</p>
           </div>
           <a className="intro-download hov magnetic" href="/downloads/portfolio-intro-showcase.zip" download>
             <span>Download intro collection</span><small>ZIP · 5 concepts · standalone HTML</small>
@@ -63,25 +64,15 @@ export default function IntroShowcase({ appliedIntro, onApply }: IntroShowcasePr
             </button>
           </div>
           <div className="intro-frame-wrap intro-effect-preview">
-            {appliedIntro === activeId ? (
-              <div className="intro-applied-preview">
-                <p className="section-eyebrow">This visual effect is active on the portfolio hero</p>
-                <h2>Rahul R.M.</h2>
-                <a href="#home">View applied intro ↑</a>
-              </div>
-            ) : (
-              <>
-                <IntroEffectLayer concept={active.concept} variant={active.variant} className="intro-preview-effect" />
-                <div className="hero-fg">
-                  <div className="hero-content-grid">
-                    <div className="hero-text-col">
-                      <h1 className="hero-name">Rahul R.M.</h1>
-                      <div className="hero-typewriter-wrap"><p className="hero-type">Full Stack Developer &amp; Frontend Designer</p></div>
-                    </div>
-                  </div>
+            <IntroEffectLayer concept={active.concept} variant={active.variant} className="intro-preview-effect" />
+            <div className="hero-fg">
+              <div className="hero-content-grid">
+                <div className="hero-text-col">
+                  <h1 className="hero-name">Rahul R.M.</h1>
+                  <div className="hero-typewriter-wrap"><p className="hero-type">Full Stack Developer &amp; Part-time Photographer</p></div>
                 </div>
-              </>
-            )}
+              </div>
+            </div>
           </div>
           {appliedIntro && <div className="intro-after-apply"><a className="intro-reset-link" href="#home">View applied intro ↑</a><button className="intro-reset-link" type="button" onClick={() => window.dispatchEvent(new CustomEvent("portfolio-intro-reset"))}>Restore the original portfolio opening</button></div>}
           </div>

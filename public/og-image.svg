@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Rahul R.M. — Full Stack Developer & Creative Technologist">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Rahul R.M. — Full Stack Developer & Part-time Photographer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#161616"/>
@@ -35,7 +35,7 @@
 
   <!-- Title -->
   <text x="90" y="430" font-family="Space Grotesk, sans-serif" font-size="38" font-weight="500"
-        fill="#c9c6c4">Full Stack Developer &amp; Creative Technologist</text>
+        fill="#c9c6c4">Full Stack Developer &amp; Part-time Photographer</text>
 
   <!-- Stack chips -->
   <g font-family="JetBrains Mono, monospace" font-size="22" fill="#adcfb0">

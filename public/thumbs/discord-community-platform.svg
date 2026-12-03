@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Discord Community Platform</title>
+  <desc id="desc">A diagram of community storefronts, payment review, and role delivery.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c31"/><stop offset="1" stop-color="#0a1121"/></linearGradient>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#1c3050"/><stop offset="1" stop-color="#12243c"/></linearGradient>
+    <linearGradient id="accent" x2="1" y2="0"><stop stop-color="#7b8dff"/><stop offset="1" stop-color="#5fe0ca"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#afc5ff" stroke-opacity=".06"/></pattern>
+    <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#020615" flood-opacity=".45"/></filter>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect width="1200" height="760" fill="url(#grid)"/>
+  <circle cx="1100" cy="40" r="270" fill="#6678ec" opacity=".09"/>
+  <circle cx="60" cy="740" r="250" fill="#35d7c4" opacity=".07"/>
+  <g font-family="Inter,Arial,sans-serif" fill="#f0f5ff">
+    <text x="70" y="90" font-size="19" font-weight="700" letter-spacing="5" fill="#79e2d1">DISCORD COMMUNITY PLATFORM</text>
+    <text x="70" y="145" font-size="42" font-weight="700">Community operations, connected.</text>
+    <text x="71" y="184" font-size="20" fill="#a9b8d3">Storefronts · payment decisions · reliable role delivery</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="70" y="238" width="1060" height="455" rx="24" fill="#101f35" stroke="#7185af" stroke-opacity=".36"/>
+    <rect x="70" y="238" width="1060" height="61" rx="24" fill="#1b2d49"/>
+    <path d="M70 275h1060" stroke="#7185af" stroke-opacity=".25"/>
+    <circle cx="105" cy="268" r="7" fill="#f47989"/><circle cx="128" cy="268" r="7" fill="#e5b45d"/><circle cx="151" cy="268" r="7" fill="#63d9bd"/>
+    <text x="202" y="275" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#d9e6fb">COMMUNITY CONTROL CENTER</text>
+    <rect x="93" y="322" width="262" height="348" rx="16" fill="#172b45" stroke="#8ea6ca" stroke-opacity=".22"/>
+    <text x="115" y="362" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#86a6cf">COMMUNITY STOREFRONTS</text>
+    <rect x="111" y="387" width="226" height="74" rx="12" fill="#253b5a"/>
+    <circle cx="144" cy="423" r="17" fill="#6b7eef"/>
+    <text x="176" y="419" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" fill="#f0f5ff">Server A</text>
+    <text x="176" y="440" font-family="Inter,Arial,sans-serif" font-size="13" fill="#aec2dc">Products · staff · settings</text>
+    <rect x="111" y="473" width="226" height="74" rx="12" fill="#253b5a"/>
+    <circle cx="144" cy="509" r="17" fill="#40baa9"/>
+    <text x="176" y="505" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" fill="#f0f5ff">Server B</text>
+    <text x="176" y="526" font-family="Inter,Arial,sans-serif" font-size="13" fill="#aec2dc">Own storefront &amp; members</text>
+    <text x="115" y="608" font-family="Inter,Arial,sans-serif" font-size="15" fill="#92b1d2">Isolated by community</text>
+    <path d="M387 501h38" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/><path d="m417 493 10 8-10 8" fill="none" stroke="#75d8d5" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="445" y="352" width="293" height="270" rx="18" fill="url(#panel)" stroke="#899dce" stroke-opacity=".35"/>
+    <rect x="467" y="377" width="145" height="27" rx="13" fill="#a78b39" fill-opacity=".24"/>
+    <text x="484" y="396" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffdc7b">STEP 01 · REVIEW</text>
+    <text x="467" y="447" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" fill="#f1f5ff">Payment evidence</text>
+    <text x="467" y="484" font-family="Inter,Arial,sans-serif" font-size="16" fill="#aec2dc">A staff member checks the</text>
+    <text x="467" y="510" font-family="Inter,Arial,sans-serif" font-size="16" fill="#aec2dc">order before approval.</text>
+    <rect x="467" y="548" width="128" height="42" rx="9" fill="#39bfa7"/>
+    <text x="494" y="575" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#0b2630">APPROVED</text>
+    <path d="M755 501h38" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/><path d="m785 493 10 8-10 8" fill="none" stroke="#75d8d5" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="813" y="352" width="293" height="270" rx="18" fill="url(#panel)" stroke="#899dce" stroke-opacity=".35"/>
+    <rect x="835" y="377" width="160" height="27" rx="13" fill="#43b8ad" fill-opacity=".2"/>
+    <text x="852" y="396" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#75e5d4">STEP 02 · DELIVER</text>
+    <text x="835" y="447" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" fill="#f1f5ff">Discord role</text>
+    <text x="835" y="484" font-family="Inter,Arial,sans-serif" font-size="16" fill="#aec2dc">Community bot assigns the</text>
+    <text x="835" y="510" font-family="Inter,Arial,sans-serif" font-size="16" fill="#aec2dc">perk with a retryable state.</text>
+    <rect x="835" y="548" width="173" height="42" rx="9" fill="#5266c8"/>
+    <text x="859" y="575" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#f3f4ff">ROLE DELIVERED</text>
+  </g>
+</svg>

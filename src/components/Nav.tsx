@@ -91,7 +91,7 @@ export default function Nav() {
           ✕
         </button>
         <p className="curtain-name">RAHUL R.M.</p>
-        <p className="curtain-sub">Developer &amp; Photographer</p>
+        <p className="curtain-sub">Full Stack Developer &amp; Part-time Photographer</p>
         <ul className="curtain-nav">
           {curtainLinks.map((l, i) => (
             <li key={l.href}>
