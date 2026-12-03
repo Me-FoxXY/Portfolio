@@ -1,11 +1,7 @@
 import WordReveal from "./WordReveal";
 import { useInView } from "../hooks/useInView";
 
-// Self-hosted, on-brand placeholders (no external hotlink, no stand-in face).
-// TODO(rahul): drop your real portrait + a candid/lens shot into /public and
-// point these at them, e.g. "/portrait.jpg" and "/polaroid.jpg".
-const PORTRAIT = "/portrait-placeholder.svg";
-const POLAROID = "/polaroid-placeholder.svg";
+const PORTRAIT = "/about-portrait.png";
 
 /** About / manifesto section. */
 export default function About() {
@@ -15,11 +11,11 @@ export default function About() {
     <section className={"section reveal-section" + rev} id="about" ref={ref}>
       <div className="wrap">
         <div className="about-grid">
-          <div className={"portrait-wrap tilt-card-wrapper reveal-section" + rev}>
-            <div className="portrait-frame tilt-card hov">
+          <div className={"portrait-wrap reveal-section" + rev}>
+            <div className="portrait-frame hov">
               <img
                 src={PORTRAIT}
-                alt="Stylized monochrome portrait"
+                alt="Rahul R.M. outdoors beside a motorcycle"
                 loading="lazy"
                 decoding="async"
                 referrerPolicy="no-referrer"
@@ -27,10 +23,10 @@ export default function About() {
               <div className="portrait-overlay" />
             </div>
 
-            <div className={"polaroid reveal-section reveal-d2" + rev}>
+            <div className="polaroid">
               <img
-                src={POLAROID}
-                alt="Vintage camera lens"
+                src={PORTRAIT}
+                alt="Detail of Rahul R.M. with his motorcycle"
                 loading="lazy"
                 decoding="async"
                 referrerPolicy="no-referrer"
