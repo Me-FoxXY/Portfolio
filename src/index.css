@@ -973,23 +973,14 @@ header {
   background: #2ed573;
   box-shadow: 0 0 6px #2ed573;
 }
-.status-production {
+.status-completed {
   background: color-mix(in srgb, var(--secondary) 15%, transparent);
   color: var(--secondary);
   border: 1px solid color-mix(in srgb, var(--secondary) 30%, transparent);
 }
-.status-production .status-dot {
+.status-completed .status-dot {
   background: var(--secondary);
   box-shadow: 0 0 6px var(--secondary);
-}
-.status-prototype {
-  background: rgba(255, 171, 0, 0.12);
-  color: #ffab00;
-  border: 1px solid rgba(255, 171, 0, 0.3);
-}
-.status-prototype .status-dot {
-  background: #ffab00;
-  box-shadow: 0 0 6px #ffab00;
 }
 .status-dot {
   width: 5px;

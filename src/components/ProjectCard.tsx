@@ -45,12 +45,7 @@ export default function ProjectCard({
     cardRef.current.style.setProperty("--mouse-y", `${y}px`);
   };
 
-  const statusLabel =
-    project.status === "live"
-      ? "Live"
-      : project.status === "production"
-      ? "Production"
-      : "Prototype";
+  const statusLabel = project.status === "live" ? "Live" : "Completed";
 
   const num = String(index + 1).padStart(2, "0");
 

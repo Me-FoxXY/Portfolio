@@ -68,8 +68,8 @@ export default function GitHubActivity() {
 
     return {
       owned,
-      current: owned[0] ?? null,
-      recent: owned.slice(1, 7),
+      latest: owned[0] ?? null,
+      recent: owned.filter((r) => r.name !== profile.currentProject.repo).slice(0, 6),
       languages,
       langTotal: owned.filter((r) => r.language).length,
       repoCount: user?.public_repos ?? owned.length,
@@ -102,6 +102,22 @@ export default function GitHubActivity() {
           </a>
         </div>
 
+        <a
+          className="gh-current hov"
+          href={profile.currentProject.url}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span className="gh-current-badge">
+            <span className="gh-pulse" /> Currently building
+          </span>
+          <span className="gh-current-name">{profile.currentProject.name}</span>
+          <span className="gh-current-desc">{profile.currentProject.description}</span>
+          <span className="gh-current-meta">
+            <span className="gh-lang">{profile.currentProject.stack}</span>
+          </span>
+        </a>
+
         {status === "loading" && (
           <div className="gh-skeleton" aria-hidden="true">
             {Array.from({ length: 4 }).map((_, i) => (
@@ -131,41 +147,11 @@ export default function GitHubActivity() {
               <Stat value={String(data.repoCount)} label="Public repos" />
               <Stat value={String(data.langTotal ? data.languages.length : 0)} label="Languages" />
               <Stat
-                value={data.current ? timeAgo(data.current.pushed_at) : "—"}
+                value={data.latest ? timeAgo(data.latest.pushed_at) : "—"}
                 label="Last push"
               />
-              <Stat value={`${data.activeThisYear}`} label={`Shipped in ${data.thisYear}`} />
+              <Stat value={`${data.activeThisYear}`} label={`Updated in ${data.thisYear}`} />
             </div>
-
-            {/* Currently building */}
-            {data.current && (
-              <a
-                className="gh-current hov"
-                href={data.current.html_url}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span className="gh-current-badge">
-                  <span className="gh-pulse" /> Currently building
-                </span>
-                <span className="gh-current-name">{data.current.name}</span>
-                {data.current.description && (
-                  <span className="gh-current-desc">{data.current.description}</span>
-                )}
-                <span className="gh-current-meta">
-                  {data.current.language && (
-                    <span className="gh-lang">
-                      <span
-                        className="gh-lang-dot"
-                        style={{ background: langColor(data.current.language) }}
-                      />
-                      {data.current.language}
-                    </span>
-                  )}
-                  <span className="gh-updated">updated {timeAgo(data.current.pushed_at)}</span>
-                </span>
-              </a>
-            )}
 
             {/* Language breadth */}
             {data.languages.length > 0 && (

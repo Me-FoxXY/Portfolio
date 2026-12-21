@@ -7,6 +7,13 @@ export const profile = {
   email: "rmrahul735@gmail.com",
   github: "https://github.com/Me-FoxXY",
   githubUsername: "Me-FoxXY",
+  currentProject: {
+    name: "Kinetic Vehicle Lab",
+    repo: "kinetic-vehicle-lab",
+    url: "https://github.com/Me-FoxXY/kinetic-vehicle-lab",
+    description: "A physics-driven 3D engine and vehicle simulator with live telemetry, a dyno, and an interactive workshop.",
+    stack: "Three.js · WebGL · vehicle simulation",
+  },
 
   linkedin: "https://www.linkedin.com/in/rahul-r-m-as4548/",
 

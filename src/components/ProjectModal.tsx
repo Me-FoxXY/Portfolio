@@ -40,12 +40,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
 
   if (!project) return null;
 
-  const statusLabel =
-    project.status === "live"
-      ? "Live & Deployed"
-      : project.status === "production"
-      ? "Production System"
-      : "Prototype / R&D";
+  const statusLabel = project.status === "live" ? "Live & Deployed" : "Completed Project";
 
   const modalContent = (
     <div
