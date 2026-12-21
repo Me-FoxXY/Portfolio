@@ -1,5 +1,5 @@
 export type ProjectCategory = "fullstack" | "frontend" | "creative";
-export type ProjectStatus = "live" | "production" | "prototype";
+export type ProjectStatus = "live" | "completed";
 
 export interface Project {
   id: string;
@@ -103,7 +103,7 @@ export const projects: Project[] = [
     featured: true,
     year: "2026",
     role: "Full Stack Developer",
-    status: "prototype",
+    status: "completed",
     metric: "Manual Verification · Recoverable Delivery",
     technologies: ["Next.js 15", "TypeScript", "Discord OAuth", "PostgreSQL", "Prisma"],
     highlights: [
@@ -179,14 +179,14 @@ export const projects: Project[] = [
     categories: ["fullstack", "frontend"],
     year: "2026",
     role: "Full Stack Developer",
-    status: "prototype",
+    status: "completed",
     metric: "Customer Showroom + Atelier Studio",
     technologies: ["Next.js 16", "React 19", "TypeScript", "Prisma", "PostgreSQL"],
     highlights: [
       "A proportion map and garment dossiers shape the customer discovery flow.",
       "Saved looks, cart, checkout and order tracking connect through a single purchase journey.",
       "Atelier Studio handles catalogue publishing, stock movements, staff permissions and fulfillment history.",
-      "Purchases and payments are simulated; the public deployment is still pending."
+      "Purchases and payments are simulated; no public deployment is linked."
     ],
   },
   {
@@ -202,7 +202,7 @@ export const projects: Project[] = [
     featured: true,
     year: "2026",
     role: "Android Developer",
-    status: "prototype",
+    status: "completed",
     metric: "Offline-first · No Account Required",
     technologies: ["Kotlin", "Jetpack Compose", "Room", "DataStore", "Android Biometric APIs"],
     highlights: [
@@ -214,7 +214,7 @@ export const projects: Project[] = [
     caseStudy: {
       challenge: "Keep a personal ledger useful without an account or network connection while preserving exact totals and portable data.",
       approach: "I used Room for local records, integer minor units for calculations, and Android's document picker for CSV, PDF, and passphrase-protected JSON backup and restore.",
-      result: "The native Android app supports offline budgeting and data export. App lock protects access to the UI; the Room database itself is not encrypted. Physical-device visual and accessibility review is still pending."
+      result: "The native Android app supports offline budgeting and data export. App lock protects access to the UI; the Room database itself is not encrypted."
     },
   },
   {
@@ -230,8 +230,8 @@ export const projects: Project[] = [
     categories: ["fullstack", "frontend"],
     year: "2026",
     role: "Full Stack Developer",
-    status: "prototype",
-    metric: "In progress · Bikes & cars",
+    status: "completed",
+    metric: "Bikes & cars · on-road estimates",
     technologies: ["Kotlin", "Jetpack Compose", "Cloudflare Workers", "D1 (SQLite)", "TypeScript"],
     highlights: [
       "Kotlin Android client backed by a Cloudflare Workers + D1 API and TypeScript scrapers.",
